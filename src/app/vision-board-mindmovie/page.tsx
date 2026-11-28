@@ -107,7 +107,7 @@ export default function VisionBoardMindMoviePage() {
                 <p className="text-xs sm:text-sm font-bold text-[#8E6D38] mb-1.5 tracking-tight">
                   # {CLASS_CONFIG.subtitle}
                 </p>
-                <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
                   {CLASS_CONFIG.titleMain} <br className="hidden sm:inline" />
                   <span className="text-[#8E6D38]">{CLASS_CONFIG.titleSub}</span>
                 </h1>
@@ -241,7 +241,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#0D0B0A]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               RESULT PREVIEW
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -339,7 +339,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#14100E]">
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               WHY VISION BOARD & MIND MOVIE?
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep leading-snug">
@@ -390,7 +390,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#0D0B0A]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               DESIGN YOUR LIFE VISION
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -481,7 +481,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#14100E]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               SIX DIMENSIONS OF LIFE
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -570,7 +570,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#0D0B0A]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               TRANSFORMATION
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -633,7 +633,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#14100E]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               CREATE YOUR VISION
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -672,7 +672,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#0D0B0A]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               AI VISION PROMPT SKILL
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -755,7 +755,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#14100E]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               DIGITAL VISION BOARD
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -828,7 +828,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#0D0B0A]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               AFFIRMATION & INNER NARRATIVE
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -894,7 +894,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#14100E]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               CREATE YOUR MIND MOVIE
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -972,7 +972,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#0D0B0A]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               MIND MOVIE STORYBOARD
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -1052,7 +1052,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#14100E]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               FROM VISION TO ACTION
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -1116,7 +1116,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#0D0B0A]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               CURRICULUM
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -1182,7 +1182,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#14100E]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               CLASS KIT & BENEFITS
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -1222,7 +1222,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#0D0B0A]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               ONE DAY DELIVERABLES
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -1265,7 +1265,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#14100E]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               RECOMMENDED FOR
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -1299,7 +1299,7 @@ export default function VisionBoardMindMoviePage() {
       <section className="py-20 border-b border-[#2A211B] bg-[#0D0B0A]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               FREQUENTLY ASKED QUESTIONS
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold mt-2 text-[#EDE6DC] break-keep">
@@ -1353,7 +1353,7 @@ export default function VisionBoardMindMoviePage() {
       <section id="apply" className="py-20 border-b border-[#2A211B] bg-[#14100E] scroll-mt-20">
         <div className="site-container">
           <div className="max-w-xl mx-auto text-center space-y-6">
-            <span className="text-xs font-bold text-[#C6A66B] tracking-widest uppercase">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
               RESERVATION
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold text-[#EDE6DC] break-keep">

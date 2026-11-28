@@ -75,7 +75,7 @@ export default function AiBrandingMasterCoursePage() {
           {/* 상단 라벨 */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#B89B6A]/10 border border-[#B89B6A]/30">
             <span className="w-2 h-2 rounded-full bg-[#B89B6A] animate-pulse" />
-            <span className="text-xs font-bold tracking-[0.25em] text-[#E6C99B] uppercase">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase">
               {AI_BRANDING_MASTER_CONFIG.category}
             </span>
           </div>
@@ -174,7 +174,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               Empathy & Challenge
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep leading-snug">
@@ -222,7 +222,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5">
         <CourseDetailContainer className="space-y-14">
           <div className="text-center space-y-4">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               Core Achievements
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep">
@@ -284,7 +284,7 @@ export default function AiBrandingMasterCoursePage() {
         <CourseDetailContainer className="space-y-14">
           {/* 섹션 헤더 (지침 3번 요구사항) */}
           <div className="text-center space-y-4 max-w-3xl mx-auto">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               {SERVICE_SECTION_HEADER.badge}
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep leading-tight">
@@ -485,7 +485,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               6-Step Blueprint
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep">
@@ -527,7 +527,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
         <CourseDetailContainer className="space-y-14">
           <div className="text-center space-y-4">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               Curriculum Roadmap
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep">
@@ -591,7 +591,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               Proven Case Studies
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep leading-tight">
@@ -648,7 +648,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               Tangible Assets
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep leading-tight">
@@ -685,7 +685,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               How It Works
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep">
@@ -731,7 +731,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               Official Certification
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep">
@@ -792,7 +792,7 @@ export default function AiBrandingMasterCoursePage() {
         <CourseDetailContainer className="space-y-12 relative z-10">
           {/* 섹션 헤더 */}
           <div className="text-center space-y-4">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               {CAREER_EXPANSION_DATA.badge}
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep leading-tight">
@@ -885,7 +885,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               Student Projects & Feedback
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep">
@@ -954,7 +954,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               Recommended For
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep">
@@ -989,7 +989,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               Course Comparison
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep leading-tight">
@@ -1030,7 +1030,7 @@ export default function AiBrandingMasterCoursePage() {
         <CourseDetailContainer>
           <div className="max-w-2xl mx-auto text-center space-y-8">
             <div className="space-y-3">
-              <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+              <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
                 Enrollment & Pricing
               </span>
               <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep">
@@ -1092,7 +1092,7 @@ export default function AiBrandingMasterCoursePage() {
       <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
-            <span className="text-xs font-bold tracking-[0.25em] text-[#B89B6A] uppercase block">
+            <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
               Frequently Asked Questions
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep">

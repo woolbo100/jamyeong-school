@@ -95,7 +95,7 @@ export default function MotionGraphicsPage() {
                 <p className="text-xs sm:text-sm font-bold text-[#8E6D38] mb-1.5 tracking-tight">
                   # {CLASS_CONFIG.subtitle}
                 </p>
-                <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
                   {CLASS_CONFIG.titleMain} <br className="hidden sm:inline" />
                   <span className="text-[#8E6D38]">{CLASS_CONFIG.titleSub}</span>
                 </h1>
@@ -242,7 +242,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 WHY EMOTIONAL MOTION?
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-5 leading-tight break-keep max-w-3xl mx-auto">
@@ -313,7 +313,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 TRANSFORMATION
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -400,7 +400,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-16">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 TWO CREATIVE STYLES
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -534,7 +534,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 ONE DAY RESULT
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -604,7 +604,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-16">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 HOW IT WORKS
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -672,7 +672,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-16">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 CLASS CURRICULUM
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -811,7 +811,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="max-w-3xl mx-auto text-center space-y-6">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase block">
                 PREREQUISITES
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] break-keep">
@@ -870,7 +870,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 CLASS KIT
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -908,7 +908,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 RECOMMENDED FOR
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -945,7 +945,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 CREATIVE EXPANSION
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -984,7 +984,7 @@ export default function MotionGraphicsPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 FREQUENTLY ASKED QUESTIONS
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -1049,7 +1049,7 @@ export default function MotionGraphicsPage() {
 
           <div className="site-container relative z-10">
             <div className="max-w-3xl mx-auto text-center space-y-6">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.25em] text-[#C6A66B] uppercase block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase block">
                 ONE SENTENCE TO MOTION
               </span>
               <h2 className="text-3xl sm:text-5xl font-extrabold text-[#FAF7F2] leading-tight break-keep">

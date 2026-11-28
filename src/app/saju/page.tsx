@@ -126,7 +126,7 @@ export default function SajuClassPage() {
                   {SAJU_CLASS_CONFIG.heroHookText || "“AI로 사주 사이트를 만드는 것보다 중요한 것은, 정확하게 작동하는 만세력입니다.”"}
                 </p>
                 {/* 메인 제목 (H1) & 서브 제목 */}
-                <h1 className="text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
                   {SAJU_CLASS_CONFIG.heroTitleLine1} <br />
                   <span className="text-[#8E6D38]">
                     {SAJU_CLASS_CONFIG.heroTitleLine2}

@@ -124,7 +124,7 @@ export default function TarotClassPage() {
               </div>
 
               {/* 메인 제목 (H1) */}
-              <h1 className="text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
                 {TAROT_CLASS_CONFIG.heroTitleLine1} <br />
                 <span className="text-[#8E6D38]">
                   {TAROT_CLASS_CONFIG.heroTitleLine2}

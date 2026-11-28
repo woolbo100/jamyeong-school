@@ -116,7 +116,7 @@ export default function PicturebookPage() {
               </div>
 
               {/* 메인 제목 (페이지 유일 H1) */}
-              <h1 className="text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
                 {PICTUREBOOK_CLASS_CONFIG.heroMainTitleLine1} <br />
                 <span className="text-[#8E6D38]">
                   {PICTUREBOOK_CLASS_CONFIG.heroMainTitleLine2}
@@ -357,7 +357,7 @@ export default function PicturebookPage() {
           <div className="site-container">
             <div className="p-6 sm:p-8 md:p-10 rounded-3xl bg-[#15110E] border border-[#2E241D] shadow-lg space-y-6">
               <div className="space-y-3">
-                <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase block">
+                <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase block">
                   ABOUT AI PICTURE BOOK
                 </span>
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#FAF7F2] leading-tight break-keep">
@@ -405,7 +405,7 @@ export default function PicturebookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 WHY YOUR FIRST BOOK?
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-5 leading-tight break-keep">
@@ -463,7 +463,7 @@ export default function PicturebookPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 TRANSFORMATION
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -514,7 +514,7 @@ export default function PicturebookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 ONE DAY RESULT
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -611,7 +611,7 @@ export default function PicturebookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 YOUR STORY, YOUR BOOK
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 leading-tight break-keep">
@@ -687,7 +687,7 @@ export default function PicturebookPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-16">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 HOW IT WORKS
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 leading-tight break-keep">
@@ -774,7 +774,7 @@ export default function PicturebookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-16">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 CLASS KIT
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 leading-tight break-keep">
@@ -854,7 +854,7 @@ export default function PicturebookPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 REAL EXPERIENCE
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-5 leading-tight break-keep">
@@ -930,7 +930,7 @@ export default function PicturebookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-12">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 YOUR FIRST BOOK
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-5 leading-tight break-keep">
@@ -976,7 +976,7 @@ export default function PicturebookPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 RECOMMENDED FOR
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -1008,7 +1008,7 @@ export default function PicturebookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 AUTHOR BRANDING
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 leading-tight break-keep">
@@ -1121,7 +1121,7 @@ export default function PicturebookPage() {
         >
           <div className="site-container">
             <div className="text-center mb-12">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-2.5 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-2.5 block">
                 CLASS INFO
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#FAF7F2] mb-3 break-keep">
@@ -1304,7 +1304,7 @@ export default function PicturebookPage() {
 
           <div className="site-container relative z-10">
             <div className="max-w-3xl mx-auto text-center">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.25em] text-[#C6A66B] uppercase mb-4 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-4 block">
                 FROM YOUR STORY TO YOUR BOOK
               </span>
               <h2 className="text-3xl sm:text-5xl font-extrabold text-[#FAF7F2] mb-6 leading-tight break-keep">

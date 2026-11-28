@@ -95,7 +95,7 @@ export default function HealingPlaylistPage() {
                 <p className="text-xs sm:text-sm font-bold text-[#8E6D38] mb-1.5 tracking-tight">
                   # {CLASS_CONFIG.subtitle}
                 </p>
-                <h1 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
                   {CLASS_CONFIG.titleMain} <br className="hidden sm:inline" />
                   <span className="text-[#8E6D38]">{CLASS_CONFIG.titleSub}</span>
                 </h1>

@@ -124,7 +124,7 @@ export default function AidramaPage() {
               </div>
 
               {/* 2) 강의 제목 — 페이지에서 가장 눈에 띄게 */}
-              <h1 className="text-2xl sm:text-4xl lg:text-[40px] font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
                 {CLASS_CONFIG.titleMain} <br />
                 {CLASS_CONFIG.titleSub}
                 <span className="block text-lg sm:text-2xl font-bold text-[#8E6D38] mt-2">
@@ -302,7 +302,7 @@ export default function AidramaPage() {
           {/* 1. 제작 흐름 5단계 (PROCESS OVERVIEW) */}
           <div className="mb-14 md:mb-16">
             <div className="text-center mb-10 md:mb-12">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-2.5 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-2.5 block">
                 PROCESS OVERVIEW
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#FAF7F2] mb-3 break-keep">
@@ -582,7 +582,7 @@ export default function AidramaPage() {
         <section className="w-full py-16 md:py-20 border-b border-[#26201B]">
           <div className="site-container">
           <div className="text-center mb-10 md:mb-12">
-            <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-2.5 block">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-2.5 block">
               RECOMMENDED FOR
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#FAF7F2] mb-3 break-keep">
@@ -635,7 +635,7 @@ export default function AidramaPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
           <div className="text-center mb-14">
-            <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
               REAL STRUGGLES
             </span>
             <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -711,7 +711,7 @@ export default function AidramaPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 YOUR RESULT
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -812,7 +812,7 @@ export default function AidramaPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
           <div className="text-center mb-14">
-            <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
               DIFFERENCE
             </span>
             <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -885,7 +885,7 @@ export default function AidramaPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-16">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 1DAY CURRICULUM
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -997,7 +997,7 @@ export default function AidramaPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
           <div className="text-center mb-16">
-            <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
               CORE LEARNING ASSETS
             </span>
             <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -1116,7 +1116,7 @@ export default function AidramaPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-12">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 STUDENT SHOWCASE & REVIEWS
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -1241,7 +1241,7 @@ export default function AidramaPage() {
         <section className="w-full py-20 md:py-24 border-b border-[#26201B]">
           <div className="site-container">
           <div className="text-center mb-12">
-            <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-2.5 block">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-2.5 block">
               PREPARATION & NOTICE
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#FAF7F2] mb-3 break-keep">
@@ -1381,7 +1381,7 @@ export default function AidramaPage() {
 
           <div className="site-container relative z-10">
             <div className="max-w-3xl mx-auto text-center">
-            <span className="text-xs md:text-sm font-semibold tracking-[0.25em] text-[#C6A66B] uppercase mb-4 block">
+            <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-4 block">
               ONE DAY, ONE RESULT
             </span>
             <h2 className="text-3xl sm:text-5xl font-extrabold text-[#FAF7F2] mb-6 leading-tight break-keep">

@@ -57,7 +57,7 @@ export default function KdmcaClientView() {
             aria-hidden="true"
           />
 
-          <div className="max-w-[1200px] mx-auto px-5 sm:px-8 w-full relative z-10">
+          <div className="max-w-[1280px] mx-auto px-5 sm:px-8 w-full relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
               {/* 좌측 약 65% 타이포그래피 영역 */}
               <div className="lg:col-span-8 space-y-6">
@@ -172,7 +172,7 @@ export default function KdmcaClientView() {
             2. 협회소개 (화이트 / 맑은 Off White: #FFFFFF)
         ========================================================================= */}
         <section id="about" className="w-full bg-[#FFFFFF] border-b border-[#E7E5DF] py-24 sm:py-32 scroll-mt-18">
-          <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+          <div className="max-w-[1280px] mx-auto px-5 sm:px-8">
             {/* 섹션 번호 및 국문 타이틀 */}
             <div className="mb-12">
               <span className="text-xs font-mono tracking-[0.2em] text-[#B59A68] uppercase font-semibold block mb-2">
@@ -231,7 +231,7 @@ export default function KdmcaClientView() {
             3. 등록 민간자격 (아주 연한 Blue Gray: #F2F5F7)
         ========================================================================= */}
         <section id="qualifications" className="w-full bg-[#F2F5F7] border-b border-[#E2E6EA] py-24 sm:py-32 scroll-mt-18">
-          <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+          <div className="max-w-[1280px] mx-auto px-5 sm:px-8">
             <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-12 gap-6">
               <div>
                 <span className="text-xs font-mono tracking-[0.2em] text-[#B59A68] uppercase font-semibold block mb-2">
@@ -325,7 +325,7 @@ export default function KdmcaClientView() {
             4. 자격 취득 절차 (다시 화이트로 명확한 시각적 전환: #FFFFFF)
         ========================================================================= */}
         <section id="process" className="w-full bg-[#FFFFFF] border-b border-[#E7E5DF] py-24 sm:py-32 scroll-mt-18">
-          <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+          <div className="max-w-[1280px] mx-auto px-5 sm:px-8">
             <div className="mb-14">
               <span className="text-xs font-mono tracking-[0.2em] text-[#B59A68] uppercase font-semibold block mb-2">
                 03 — PROCESS
@@ -366,7 +366,7 @@ export default function KdmcaClientView() {
             5. 자격 관리 안내 (아주 연한 Navy Tint: #F1F3F6)
         ========================================================================= */}
         <section id="management" className="w-full bg-[#F1F3F6] border-b border-[#E2E6EA] py-20 sm:py-24 scroll-mt-18">
-          <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+          <div className="max-w-[1280px] mx-auto px-5 sm:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
               {/* 좌측: 타이틀 및 개요 */}
               <div className="lg:col-span-4 space-y-3">
@@ -413,7 +413,7 @@ export default function KdmcaClientView() {
             6. 교육과정 안내 (화이트: #FFFFFF)
         ========================================================================= */}
         <section className="w-full bg-[#FFFFFF] border-b border-[#E7E5DF] py-16 sm:py-20">
-          <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+          <div className="max-w-[1280px] mx-auto px-5 sm:px-8">
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 bg-[#FAF9F6] border border-[#D5D3CC] p-7 sm:p-10">
               <div className="space-y-2 max-w-2xl">
                 <span className="text-[11px] font-mono tracking-widest text-[#B59A68] uppercase font-semibold block">
@@ -444,7 +444,7 @@ export default function KdmcaClientView() {
             7. 협회 정보 / 공식 직인 (따뜻한 Cream / Ivory: #F7F3EB)
         ========================================================================= */}
         <section id="info" className="w-full bg-[#F7F3EB] border-b border-[#E8E2D5] py-24 sm:py-32 scroll-mt-18">
-          <div className="max-w-[1200px] mx-auto px-5 sm:px-8">
+          <div className="max-w-[1280px] mx-auto px-5 sm:px-8">
             <div className="mb-12">
               <span className="text-xs font-mono tracking-[0.2em] text-[#B59A68] uppercase font-semibold block mb-2">
                 04 — OFFICIAL INFORMATION
@@ -544,7 +544,7 @@ export default function KdmcaClientView() {
             8. 민간자격 안내 (단정한 공식 법령 고지)
         ========================================================================= */}
         <section className="w-full bg-[#FAF9F6] py-12 border-b border-[#E7E5DF]">
-          <div className="max-w-[1200px] mx-auto px-5 sm:px-8 text-center text-xs text-[#6B7280] space-y-1.5">
+          <div className="max-w-[1280px] mx-auto px-5 sm:px-8 text-center text-xs text-[#6B7280] space-y-1.5">
             <h4 className="font-bold text-[#14253D] text-xs uppercase tracking-wider">
               민간자격 안내
             </h4>

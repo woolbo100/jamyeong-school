@@ -115,7 +115,7 @@ export default function PaperbookPage() {
 
               {/* 과정명 (메인 H1) & 메인 부제 */}
               <div className="space-y-2">
-                <h1 className="text-2xl sm:text-4xl lg:text-[42px] font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-[#2E2723] leading-tight break-keep">
                   {PAPERBOOK_CLASS_CONFIG.heroMainTitleLine1}
                 </h1>
                 <p className="text-lg sm:text-2xl font-bold text-[#8E6D38] leading-snug break-keep">
@@ -247,7 +247,7 @@ export default function PaperbookPage() {
           <div className="site-container">
             <div className="p-6 sm:p-8 md:p-10 rounded-3xl bg-[#15110E] border border-[#2E241D] shadow-lg space-y-6">
               <div className="space-y-3">
-                <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase block">
+                <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase block">
                   {PUBLISHER_DIRECT_SECTION.label}
                 </span>
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#FAF7F2] leading-tight break-keep whitespace-pre-line">
@@ -286,7 +286,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-12">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 {FIRST_HOOK_SECTION.english}
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-5 leading-tight break-keep whitespace-pre-line">
@@ -405,7 +405,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 WHY PAPER BOOK?
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 leading-tight break-keep">
@@ -479,7 +479,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 YOUR BOOK STYLE
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 leading-tight break-keep">
@@ -544,7 +544,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 {PUBLISHING_CHECK_SECTION.english}
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 leading-tight break-keep">
@@ -592,7 +592,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 ONE DAY RESULT
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -655,7 +655,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 TRANSFORMATION
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -706,7 +706,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-16">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 HOW IT WORKS
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 leading-tight break-keep">
@@ -758,7 +758,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 TIME SCHEDULE
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-3 break-keep">
@@ -805,7 +805,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-16">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 CLASS KIT
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 leading-tight break-keep">
@@ -852,7 +852,7 @@ export default function PaperbookPage() {
           <div className="site-container">
             <div className="p-6 sm:p-8 md:p-10 rounded-3xl bg-[#16120F] border border-[#2E241D] shadow-lg space-y-6">
               <div className="space-y-3">
-                <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase block">
+                <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase block">
                   {SELF_PUBLISHING_SECTION.english}
                 </span>
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-[#FAF7F2] leading-tight break-keep whitespace-pre-line">
@@ -902,7 +902,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 AUTHOR BRANDING
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 leading-tight break-keep whitespace-pre-line">
@@ -942,7 +942,7 @@ export default function PaperbookPage() {
         <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
           <div className="site-container">
             <div className="text-center mb-14">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-3 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
                 RECOMMENDED FOR
               </span>
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-4 break-keep">
@@ -978,7 +978,7 @@ export default function PaperbookPage() {
         >
           <div className="site-container">
             <div className="text-center mb-12">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.2em] text-[#C6A66B] uppercase mb-2.5 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-2.5 block">
                 CLASS INFO
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#FAF7F2] mb-3 break-keep">
@@ -1136,7 +1136,7 @@ export default function PaperbookPage() {
 
           <div className="site-container relative z-10">
             <div className="max-w-3xl mx-auto text-center">
-              <span className="text-xs md:text-sm font-semibold tracking-[0.25em] text-[#C6A66B] uppercase mb-4 block">
+              <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-4 block">
                 {FINAL_CTA_SECTION.headerBadge}
               </span>
               <h2 className="text-3xl sm:text-5xl font-extrabold text-[#FAF7F2] mb-6 leading-tight break-keep whitespace-pre-line">
