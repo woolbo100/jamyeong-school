@@ -132,13 +132,13 @@ export default function SajuClassPage() {
                     {SAJU_CLASS_CONFIG.heroTitleLine2}
                   </span>
                 </h1>
-                <p className="text-base sm:text-lg font-bold text-[#6E5A4D] break-keep pt-1">
+                <p className="text-lg md:text-xl font-bold text-[#6E5A4D] break-keep pt-1">
                   {SAJU_CLASS_CONFIG.heroSubTitle}
                 </p>
               </div>
 
               {/* 설명 본문 */}
-              <p className="text-sm sm:text-base text-[#4A3F35] leading-relaxed break-keep">
+              <p className="text-base md:text-lg text-[#4A3F35] leading-[1.8] break-keep">
                 {SAJU_CLASS_CONFIG.heroDescription}
               </p>
 
@@ -480,7 +480,7 @@ export default function SajuClassPage() {
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
               {SAJU_CORE_BENEFITS.titleMain}
             </h2>
-            <p className="text-sm sm:text-base text-[#A8988B] leading-relaxed break-keep pt-2">
+            <p className="text-base md:text-lg text-[#A8988B] leading-[1.8] break-keep pt-2">
               {SAJU_CORE_BENEFITS.description}
             </p>
           </div>
@@ -504,7 +504,7 @@ export default function SajuClassPage() {
                   <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep group-hover:text-[#D6C6A8] transition-colors">
                     {card.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {card.desc}
                   </p>
                 </div>
@@ -514,7 +514,7 @@ export default function SajuClassPage() {
 
           {/* 하단 투명 안내 문구 */}
           <div className="mt-8 p-4 rounded-xl bg-[#15110E] border border-[#2B211A] text-center max-w-3xl mx-auto">
-            <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+            <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
               {SAJU_CORE_BENEFITS.notice}
             </p>
           </div>
@@ -552,7 +552,7 @@ export default function SajuClassPage() {
                   <h3 className="text-base font-extrabold text-[#FAF7F2] break-keep">
                     {step.title}
                   </h3>
-                  <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {step.desc}
                   </p>
                 </div>
@@ -656,7 +656,7 @@ export default function SajuClassPage() {
                     {card.title}
                   </h3>
                 </div>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {card.description}
                 </p>
               </div>
@@ -761,7 +761,7 @@ export default function SajuClassPage() {
                   <h3 className="text-lg sm:text-xl font-extrabold text-[#FAF7F2] break-keep">
                     {card.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {card.description}
                   </p>
                 </div>
@@ -814,7 +814,7 @@ export default function SajuClassPage() {
                 <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep">
                   {item.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {item.description}
                 </p>
               </div>
@@ -1139,7 +1139,7 @@ export default function SajuClassPage() {
                 <h3 className="text-lg font-extrabold text-[#FAF7F2] break-keep">
                   {kit.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {kit.description}
                 </p>
               </div>
@@ -1194,7 +1194,7 @@ export default function SajuClassPage() {
                     <h3 className="text-base font-extrabold text-[#FAF7F2] break-keep">
                       {item.title}
                     </h3>
-                    <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                    <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                       {item.description}
                     </p>
                   </div>
@@ -1302,7 +1302,7 @@ export default function SajuClassPage() {
                 <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep">
                   {idea.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {idea.description}
                 </p>
               </div>
@@ -1509,7 +1509,7 @@ export default function SajuClassPage() {
                 이제 직접 완성해보세요.
               </span>
             </h2>
-            <p className="text-sm sm:text-base text-[#A8988B] leading-relaxed break-keep max-w-xl mx-auto">
+            <p className="text-base md:text-lg text-[#A8988B] leading-[1.8] break-keep max-w-xl mx-auto">
               사주를 몰라서, 코딩을 몰라서 미뤄두었던 아이디어. <br className="hidden sm:inline" />
               기본 템플릿과 AI를 활용해 생년월일 입력부터 결과 확인까지 이어지는 서비스로 만들어봅니다.
             </p>

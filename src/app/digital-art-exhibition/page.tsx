@@ -264,10 +264,10 @@ export default function DigitalArtExhibitionPage() {
               </div>
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mb-2">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                     01. 내면의 풍경
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     말로 표현하기 어려웠던 감정과 마음의 움직임을 색채, 빛, 자연, 상징으로 표현하는 감성아트 작품입니다.
                   </p>
                 </div>
@@ -292,10 +292,10 @@ export default function DigitalArtExhibitionPage() {
               </div>
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mb-2">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                     02. 나만의 작품 세계
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     하나의 주제와 스타일을 중심으로 여러 작품을 연결하고 자신만의 예술적 세계관을 구성합니다.
                   </p>
                 </div>
@@ -320,10 +320,10 @@ export default function DigitalArtExhibitionPage() {
               </div>
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mb-2">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                     03. 나의 첫 디지털 전시회
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     직접 제작한 작품과 작가노트를 하나의 공간에 배치하고 다른 사람과 공유할 수 있는 온라인 전시관으로 완성합니다.
                   </p>
                 </div>
@@ -444,7 +444,7 @@ export default function DigitalArtExhibitionPage() {
                   <h4 className="text-xs sm:text-sm font-bold text-[#E0A96D] mb-3 break-keep leading-snug">
                     {item.q}
                   </h4>
-                  <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {item.desc}
                   </p>
                 </div>
@@ -479,8 +479,8 @@ export default function DigitalArtExhibitionPage() {
                   <span className="text-[11px] font-bold text-[#8E6D38] uppercase tracking-wider block mb-1">
                     {item.concept}
                   </span>
-                  <h4 className="text-lg font-bold text-[#EDE6DC] mb-3">{item.title}</h4>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-3">{item.title}</h4>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {item.desc}
                   </p>
                 </div>
@@ -522,7 +522,7 @@ export default function DigitalArtExhibitionPage() {
                 <span className="text-xs font-bold text-[#8E6D38] uppercase tracking-wider block mb-1">
                   TYPE 01
                 </span>
-                <h3 className="text-lg font-bold text-[#EDE6DC] mb-4">감정 표현 아트</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-4">감정 표현 아트</h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#A8988B]">
                   <li className="flex items-start gap-2">
                     <span className="text-[#C6A66B]">▪</span>
@@ -554,7 +554,7 @@ export default function DigitalArtExhibitionPage() {
                 <span className="text-xs font-bold text-[#8E6D38] uppercase tracking-wider block mb-1">
                   TYPE 02
                 </span>
-                <h3 className="text-lg font-bold text-[#EDE6DC] mb-4">상징적 스토리 아트</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-4">상징적 스토리 아트</h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#A8988B]">
                   <li className="flex items-start gap-2">
                     <span className="text-[#C6A66B]">▪</span>
@@ -586,7 +586,7 @@ export default function DigitalArtExhibitionPage() {
                 <span className="text-xs font-bold text-[#8E6D38] uppercase tracking-wider block mb-1">
                   TYPE 03
                 </span>
-                <h3 className="text-lg font-bold text-[#EDE6DC] mb-4">감성 파인아트</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-4">감성 파인아트</h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#A8988B]">
                   <li className="flex items-start gap-2">
                     <span className="text-[#C6A66B]">▪</span>
@@ -773,7 +773,7 @@ export default function DigitalArtExhibitionPage() {
               <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block mb-2">
                 STEP 03. RESULT
               </span>
-              <h4 className="text-base sm:text-lg font-bold text-[#EDE6DC] mb-2">
+              <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                 AI 이미지 생성 도구에 활용할 수 있는 구조화된 작품 제작 프롬프트 완성
               </h4>
               <p className="text-xs text-[#A8988B]">
@@ -959,8 +959,8 @@ export default function DigitalArtExhibitionPage() {
                   <span className="text-xs font-bold text-[#C6A66B] font-mono block mb-2">
                     0{idx + 1}
                   </span>
-                  <h3 className="text-base font-bold text-[#EDE6DC] mb-2">{card.title}</h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">{card.title}</h3>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {card.desc}
                   </p>
                 </div>
@@ -1034,7 +1034,7 @@ export default function DigitalArtExhibitionPage() {
                   <span className="text-xs font-bold text-[#8E6D38] uppercase tracking-wider block">
                     {c.part}
                   </span>
-                  <h3 className="text-base sm:text-lg font-bold text-[#EDE6DC]">{c.title}</h3>
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{c.title}</h3>
                   <p className="text-xs sm:text-sm text-[#A8988B]">{c.desc}</p>
                 </div>
                 <div className="text-xs px-3 py-1.5 rounded-lg bg-[#1C1512] border border-[#2E221B] text-[#C6A66B] self-start sm:self-center shrink-0">
@@ -1075,7 +1075,7 @@ export default function DigitalArtExhibitionPage() {
                 </span>
                 <div>
                   <span className="text-[10px] text-[#8E6D38] font-bold block mb-0.5">제공 예정 자료</span>
-                  <h4 className="text-sm font-bold text-[#EDE6DC]">{b.title}</h4>
+                  <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{b.title}</h4>
                 </div>
               </div>
             ))}
@@ -1211,7 +1211,7 @@ export default function DigitalArtExhibitionPage() {
                 </div>
                 <div className="flex items-start gap-3 pl-0 sm:pl-6">
                   <span className="text-sm font-bold text-[#A8988B] font-mono hidden sm:inline">A.</span>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">{faq.a}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">{faq.a}</p>
                 </div>
               </div>
             ))}
@@ -1244,7 +1244,7 @@ export default function DigitalArtExhibitionPage() {
             <div className="bg-[#14100E] border border-[#2A211B] p-6 sm:p-8 rounded-2xl shadow-xl max-w-md mx-auto">
               <div className="text-center mb-6">
                 <span className="text-xs text-[#8C7A6B] block">모집 상태</span>
-                <span className="text-lg font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
+                <span className="text-lg md:text-xl font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
                 <span className="text-xs text-[#A8988B] block mt-1">
                   일정과 세부 사항이 확정되면 가장 먼저 안내해 드립니다.
                 </span>

@@ -275,10 +275,10 @@ export default function OracleGoodsPage() {
               </div>
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mb-2">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                     01. 나를 위한 마음 메시지 카드
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     자기수용, 용기, 감사, 긍정적인 자기대화를 주제로 나에게 필요한 메시지를 담은 카드입니다.
                   </p>
                 </div>
@@ -302,10 +302,10 @@ export default function OracleGoodsPage() {
               </div>
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mb-2">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                     02. 나만의 감성 오라클 카드 덱
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     상징적인 이미지와 의미 있는 문장을 결합하여 일관된 세계관을 가진 감성 카드 컬렉션을 제작합니다.
                   </p>
                 </div>
@@ -329,10 +329,10 @@ export default function OracleGoodsPage() {
               </div>
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mb-2">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                     03. 마음을 전하는 감성 굿즈
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     카드에 담긴 이미지와 메시지를 엽서, 노트, 배경화면, 포스터 등 다양한 창작 굿즈로 확장합니다.
                   </p>
                 </div>
@@ -453,7 +453,7 @@ export default function OracleGoodsPage() {
                   <h4 className="text-xs sm:text-sm font-bold text-[#E0A96D] mb-3 break-keep leading-snug">
                     {item.q}
                   </h4>
-                  <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {item.desc}
                   </p>
                 </div>
@@ -488,8 +488,8 @@ export default function OracleGoodsPage() {
                   <span className="text-[11px] font-bold text-[#8E6D38] uppercase tracking-wider block mb-1">
                     {item.concept}
                   </span>
-                  <h4 className="text-lg font-bold text-[#EDE6DC] mb-3">{item.title}</h4>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-3">{item.title}</h4>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {item.desc}
                   </p>
                 </div>
@@ -530,7 +530,7 @@ export default function OracleGoodsPage() {
                 <span className="text-xs font-bold text-[#8E6D38] uppercase tracking-wider block mb-1">
                   TYPE 01
                 </span>
-                <h3 className="text-lg font-bold text-[#EDE6DC] mb-4">긍정확언 카드</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-4">긍정확언 카드</h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#A8988B]">
                   <li className="flex items-start gap-2">
                     <span className="text-[#C6A66B]">▪</span>
@@ -562,7 +562,7 @@ export default function OracleGoodsPage() {
                 <span className="text-xs font-bold text-[#8E6D38] uppercase tracking-wider block mb-1">
                   TYPE 02
                 </span>
-                <h3 className="text-lg font-bold text-[#EDE6DC] mb-4">상징형 오라클 카드</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-4">상징형 오라클 카드</h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#A8988B]">
                   <li className="flex items-start gap-2">
                     <span className="text-[#C6A66B]">▪</span>
@@ -594,7 +594,7 @@ export default function OracleGoodsPage() {
                 <span className="text-xs font-bold text-[#8E6D38] uppercase tracking-wider block mb-1">
                   TYPE 03
                 </span>
-                <h3 className="text-lg font-bold text-[#EDE6DC] mb-4">마음 실천 카드</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-4">마음 실천 카드</h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#A8988B]">
                   <li className="flex items-start gap-2">
                     <span className="text-[#C6A66B]">▪</span>
@@ -781,7 +781,7 @@ export default function OracleGoodsPage() {
               <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block mb-2">
                 STEP 03. RESULT
               </span>
-              <h4 className="text-base sm:text-lg font-bold text-[#EDE6DC] mb-2">
+              <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                 AI 이미지 생성 도구에 활용할 수 있는 구조화된 카드 제작 프롬프트와 메시지 초안 완성
               </h4>
               <p className="text-xs text-[#A8988B]">
@@ -935,8 +935,8 @@ export default function OracleGoodsPage() {
                   <span className="text-xs font-bold text-[#8E6D38] font-mono block mb-1">
                     {goods.num}
                   </span>
-                  <h3 className="text-base font-bold text-[#EDE6DC] mb-2">{goods.title}</h3>
-                  <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">{goods.title}</h3>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {goods.desc}
                   </p>
                 </div>
@@ -1034,8 +1034,8 @@ export default function OracleGoodsPage() {
                   <span className="text-xs font-bold text-[#C6A66B] font-mono block mb-2">
                     0{idx + 1}
                   </span>
-                  <h3 className="text-base font-bold text-[#EDE6DC] mb-2">{card.title}</h3>
-                  <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">{card.title}</h3>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {card.desc}
                   </p>
                 </div>
@@ -1109,7 +1109,7 @@ export default function OracleGoodsPage() {
                   <span className="text-xs font-bold text-[#8E6D38] uppercase tracking-wider block">
                     {c.part}
                   </span>
-                  <h3 className="text-base sm:text-lg font-bold text-[#EDE6DC]">{c.title}</h3>
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{c.title}</h3>
                   <p className="text-xs sm:text-sm text-[#A8988B]">{c.desc}</p>
                 </div>
                 <div className="text-xs px-3 py-1.5 rounded-lg bg-[#14100E] border border-[#2A211B] text-[#C6A66B] self-start sm:self-center shrink-0">
@@ -1150,7 +1150,7 @@ export default function OracleGoodsPage() {
                 </span>
                 <div>
                   <span className="text-[10px] text-[#8E6D38] font-bold block mb-0.5">제공 예정 자료</span>
-                  <h4 className="text-sm font-bold text-[#EDE6DC]">{b.title}</h4>
+                  <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{b.title}</h4>
                 </div>
               </div>
             ))}
@@ -1292,7 +1292,7 @@ export default function OracleGoodsPage() {
                 </div>
                 <div className="flex items-start gap-3 pl-0 sm:pl-6">
                   <span className="text-sm font-bold text-[#A8988B] font-mono hidden sm:inline">A.</span>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">{faq.a}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">{faq.a}</p>
                 </div>
               </div>
             ))}
@@ -1325,7 +1325,7 @@ export default function OracleGoodsPage() {
             <div className="bg-[#14100E] border border-[#2A211B] p-6 sm:p-8 rounded-2xl shadow-xl max-w-md mx-auto">
               <div className="text-center mb-6">
                 <span className="text-xs text-[#8C7A6B] block">모집 상태</span>
-                <span className="text-lg font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
+                <span className="text-lg md:text-xl font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
                 <span className="text-xs text-[#A8988B] block mt-1">
                   일정과 세부 사항이 확정되면 가장 먼저 안내해 드립니다.
                 </span>

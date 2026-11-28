@@ -107,7 +107,7 @@ export default function MotionGraphicsPage() {
               </div>
 
               {/* 소개 본문 */}
-              <p className="text-sm sm:text-base text-[#4A3F35] leading-relaxed break-keep">
+              <p className="text-base md:text-lg text-[#4A3F35] leading-[1.8] break-keep">
                 {CLASS_CONFIG.description}
               </p>
 
@@ -267,8 +267,8 @@ export default function MotionGraphicsPage() {
               <div className="p-6 md:p-7 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
                 <div>
                   <span className="text-xs font-bold text-[#C6A66B] mb-2 block">장벽 01</span>
-                  <h3 className="text-lg font-bold text-[#FAF7F2] mb-3">복잡한 툴의 피로감</h3>
-                  <p className="text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3">복잡한 툴의 피로감</h3>
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     타임라인과 키프레임, 복잡한 영상 편집 툴의 메뉴를 익히느라 정작 담고 싶었던 메시지는 시작도 못 하셨나요?
                   </p>
                 </div>
@@ -277,8 +277,8 @@ export default function MotionGraphicsPage() {
               <div className="p-6 md:p-7 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
                 <div>
                   <span className="text-xs font-bold text-[#C6A66B] mb-2 block">장벽 02</span>
-                  <h3 className="text-lg font-bold text-[#FAF7F2] mb-3">정적 이미지의 한계</h3>
-                  <p className="text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3">정적 이미지의 한계</h3>
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     깊은 울림을 주는 좋은 글귀와 영감이 멈춰 있는 카드뉴스 한 장에 갇혀 사람들의 시선을 끌지 못했나요?
                   </p>
                 </div>
@@ -287,8 +287,8 @@ export default function MotionGraphicsPage() {
               <div className="p-6 md:p-7 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
                 <div>
                   <span className="text-xs font-bold text-[#C6A66B] mb-2 block">장벽 03</span>
-                  <h3 className="text-lg font-bold text-[#FAF7F2] mb-3">재현하기 힘든 움직임</h3>
-                  <p className="text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3">재현하기 힘든 움직임</h3>
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     마음에 드는 감성 모션 영상을 보아도, 어떻게 만들어졌는지 원리를 몰라 내 콘텐츠로 바꿀 수 없었나요?
                   </p>
                 </div>
@@ -549,8 +549,8 @@ export default function MotionGraphicsPage() {
               {/* 01 */}
               <div className="p-6 rounded-2xl bg-[#17120F] border border-[#2B221B] space-y-2">
                 <span className="text-xs font-mono font-bold text-[#C6A66B] block">01</span>
-                <h4 className="text-base font-bold text-[#FAF7F2]">메시지 선택</h4>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2]">메시지 선택</h4>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   나만의 성장·위로·감성 문구 정하기
                 </p>
               </div>
@@ -558,8 +558,8 @@ export default function MotionGraphicsPage() {
               {/* 02 */}
               <div className="p-6 rounded-2xl bg-[#17120F] border border-[#2B221B] space-y-2">
                 <span className="text-xs font-mono font-bold text-[#C6A66B] block">02</span>
-                <h4 className="text-base font-bold text-[#FAF7F2]">모션 스타일 선택</h4>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2]">모션 스타일 선택</h4>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   타이포그래피, 이미지, 캐릭터 등 표현 방식 선택
                 </p>
               </div>
@@ -567,8 +567,8 @@ export default function MotionGraphicsPage() {
               {/* 03 */}
               <div className="p-6 rounded-2xl bg-[#17120F] border border-[#2B221B] space-y-2">
                 <span className="text-xs font-mono font-bold text-[#C6A66B] block">03</span>
-                <h4 className="text-base font-bold text-[#FAF7F2]">AI와 모션 제작</h4>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2]">AI와 모션 제작</h4>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   Codex와 Remotion으로 원하는 움직임 제작 및 수정
                 </p>
               </div>
@@ -576,8 +576,8 @@ export default function MotionGraphicsPage() {
               {/* 04 */}
               <div className="p-6 rounded-2xl bg-[#17120F] border border-[#2B221B] space-y-2">
                 <span className="text-xs font-mono font-bold text-[#C6A66B] block">04</span>
-                <h4 className="text-base font-bold text-[#FAF7F2]">영상 완성</h4>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2]">영상 완성</h4>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   미리보기 확인 후 MP4로 렌더링하고 저장
                 </p>
               </div>
@@ -651,8 +651,8 @@ export default function MotionGraphicsPage() {
                     {item.step}
                   </span>
                   <div className="flex-1 min-w-0">
-                    <h4 className="text-base font-bold text-[#FAF7F2] mb-0.5">{item.title}</h4>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep font-light">
+                    <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-0.5">{item.title}</h4>
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep font-light">
                       {item.desc}
                     </p>
                   </div>
@@ -689,7 +689,7 @@ export default function MotionGraphicsPage() {
                 <span className="text-xs font-mono font-bold text-[#C6A66B] px-2.5 py-0.5 rounded bg-[#C6A66B]/15">
                   PART 01
                 </span>
-                <h3 className="text-lg font-bold text-[#FAF7F2]">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">
                   영상 콘셉트와 레퍼런스 이해
                 </h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#9E8B7C] leading-relaxed">
@@ -713,7 +713,7 @@ export default function MotionGraphicsPage() {
                 <span className="text-xs font-mono font-bold text-[#C6A66B] px-2.5 py-0.5 rounded bg-[#C6A66B]/15">
                   PART 02
                 </span>
-                <h3 className="text-lg font-bold text-[#FAF7F2]">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">
                   제작 환경 및 프로젝트 실행
                 </h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#9E8B7C] leading-relaxed">
@@ -741,7 +741,7 @@ export default function MotionGraphicsPage() {
                 <span className="text-xs font-mono font-bold text-[#C6A66B] px-2.5 py-0.5 rounded bg-[#C6A66B]/15">
                   PART 03
                 </span>
-                <h3 className="text-lg font-bold text-[#FAF7F2]">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">
                   모션그래픽 실습
                 </h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#9E8B7C] leading-relaxed">
@@ -769,7 +769,7 @@ export default function MotionGraphicsPage() {
                 <span className="text-xs font-mono font-bold text-[#C6A66B] px-2.5 py-0.5 rounded bg-[#C6A66B]/15">
                   PART 04
                 </span>
-                <h3 className="text-lg font-bold text-[#FAF7F2]">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">
                   나만의 영상 완성
                 </h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#9E8B7C] leading-relaxed">
@@ -798,7 +798,7 @@ export default function MotionGraphicsPage() {
               <strong className="text-xs sm:text-sm text-[#D6C6A8] block font-bold">
                 ⚠️ 클래스 운영 원칙
               </strong>
-              <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep font-light">
+              <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep font-light">
                 이번 클래스에서는 바이브코딩 기초 환경 설치를 처음부터 상세하게 반복 교육하지 않습니다. 기본 환경을 이해한 수강생을 대상으로 실제 작품 제작에 집중합니다.
               </p>
             </div>
@@ -894,8 +894,8 @@ export default function MotionGraphicsPage() {
                   <div className="w-8 h-8 rounded-lg bg-[#C6A66B]/10 border border-[#C6A66B]/20 flex items-center justify-center text-xs font-mono text-[#C6A66B] font-bold">
                     0{idx + 1}
                   </div>
-                  <h4 className="text-base font-bold text-[#FAF7F2]">{kit.title}</h4>
-                  <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep font-light">{kit.desc}</p>
+                  <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2]">{kit.title}</h4>
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep font-light">{kit.desc}</p>
                 </div>
               ))}
             </div>
@@ -1020,11 +1020,11 @@ export default function MotionGraphicsPage() {
                 },
               ].map((faq, idx) => (
                 <div key={idx} className="p-6 md:p-7 rounded-2xl bg-[#14100E] border border-[#2A211B] space-y-2.5">
-                  <h4 className="text-base sm:text-lg font-bold text-[#FAF7F2] flex items-start gap-2.5">
+                  <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2] flex items-start gap-2.5">
                     <span className="text-[#C6A66B] font-mono">Q.</span>
                     <span>{faq.q}</span>
                   </h4>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep pl-6">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep pl-6">
                     {faq.a}
                   </p>
                 </div>

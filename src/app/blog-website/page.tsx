@@ -128,13 +128,13 @@ export default function BlogWebsiteClassPage() {
                     {BLOG_WEBSITE_CLASS_CONFIG.heroTitleLine2}
                   </span>
                 </h1>
-                <p className="text-base sm:text-lg font-bold text-[#6E5A4D] break-keep">
+                <p className="text-lg md:text-xl font-bold text-[#6E5A4D] break-keep">
                   {BLOG_WEBSITE_CLASS_CONFIG.heroSubTitle}
                 </p>
               </div>
 
               {/* 설명 본문 */}
-              <p className="text-sm sm:text-base text-[#4A3F35] leading-relaxed break-keep">
+              <p className="text-base md:text-lg text-[#4A3F35] leading-[1.8] break-keep">
                 전문성이 돋보이는 메인 이미지와{" "}
                 <br className="hidden sm:inline" />
                 소개·상품·수업·문의로 이어지는 배너.{" "}
@@ -401,7 +401,7 @@ export default function BlogWebsiteClassPage() {
                     {card.title}
                   </h3>
                 </div>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {card.description}
                 </p>
               </div>
@@ -541,7 +541,7 @@ export default function BlogWebsiteClassPage() {
                   <h3 className="text-lg sm:text-xl font-extrabold text-[#FAF7F2] break-keep">
                     {card.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {card.description}
                   </p>
                 </div>
@@ -593,7 +593,7 @@ export default function BlogWebsiteClassPage() {
                 <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep">
                   {item.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {item.description}
                 </p>
               </div>
@@ -919,7 +919,7 @@ export default function BlogWebsiteClassPage() {
                 <h3 className="text-lg font-extrabold text-[#FAF7F2] break-keep">
                   {kit.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {kit.description}
                 </p>
               </div>
@@ -973,7 +973,7 @@ export default function BlogWebsiteClassPage() {
                     <h3 className="text-base font-extrabold text-[#FAF7F2] break-keep">
                       {item.title}
                     </h3>
-                    <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                    <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                       {item.description}
                     </p>
                   </div>
@@ -1267,7 +1267,7 @@ export default function BlogWebsiteClassPage() {
                 이제 직접 만들어보세요.
               </span>
             </h2>
-            <p className="text-sm sm:text-base text-[#A8988B] leading-relaxed break-keep max-w-xl mx-auto">
+            <p className="text-base md:text-lg text-[#A8988B] leading-[1.8] break-keep max-w-xl mx-auto">
               전문성이 보이는 메인 이미지, 필요한 정보로 이어지는 배너, 내 브랜드의 분위기를 담은 디자인. 하루 3~4시간, 방문자에게 보여주고 싶은 나만의 공간을 완성합니다.
             </p>
           </div>

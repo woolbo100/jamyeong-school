@@ -86,7 +86,7 @@ export default function MiniappPage() {
               </h1>
 
               {/* 3) 서브 카피 */}
-              <p className="text-sm sm:text-base text-[#4A3F35] leading-relaxed break-keep">
+              <p className="text-base md:text-lg text-[#4A3F35] leading-[1.8] break-keep">
                 {CLASS_CONFIG.description}
               </p>
 
@@ -205,7 +205,7 @@ export default function MiniappPage() {
                       <span className="text-[10px] text-[#A8988B]">모바일 실행 화면</span>
                     </div>
 
-                    <h3 className="text-sm font-bold text-[#FAF7F2]">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">
                       오늘의 루모라 타로 리딩
                     </h3>
                     <p className="text-[11px] text-[#9E8B7C] leading-snug">
@@ -329,10 +329,10 @@ export default function MiniappPage() {
                   <div className="w-10 h-10 rounded-xl bg-[#C6A66B]/10 border border-[#C6A66B]/25 flex items-center justify-center text-lg">
                     ✨
                   </div>
-                  <h3 className="text-lg font-bold text-[#FAF7F2] leading-snug">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] leading-snug">
                     ① 하루를 밝히는 명상·확언 앱
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     하루의 시작과 끝에 따뜻한 문장을 건네는 작은 마음돌봄 공간
                   </p>
                 </div>
@@ -348,10 +348,10 @@ export default function MiniappPage() {
                   <div className="w-10 h-10 rounded-xl bg-[#C6A66B]/10 border border-[#C6A66B]/25 flex items-center justify-center text-lg">
                     📖
                   </div>
-                  <h3 className="text-lg font-bold text-[#FAF7F2] leading-snug">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] leading-snug">
                     ② 나를 알아가는 감성일기 앱
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     오늘의 마음을 기록하고 돌아보며 자신을 조금 더 이해하는 공간
                   </p>
                 </div>
@@ -367,10 +367,10 @@ export default function MiniappPage() {
                   <div className="w-10 h-10 rounded-xl bg-[#C6A66B]/10 border border-[#C6A66B]/25 flex items-center justify-center text-lg">
                     🌿
                   </div>
-                  <h3 className="text-lg font-bold text-[#FAF7F2] leading-snug">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] leading-snug">
                     ③ 마음에 쉼을 주는 힐링 배경화면 앱
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     나에게 위로와 영감을 주는 이미지와 문장을 담은 작은 갤러리
                   </p>
                 </div>
@@ -406,10 +406,10 @@ export default function MiniappPage() {
               <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block">
                 ABOUT APP IN TOSS
               </span>
-              <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2]">
+              <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">
                 앱인토스 미니앱이란?
               </h3>
-              <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+              <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                 토스 앱 안에서 이용하는 작은 서비스입니다. 별도의 앱을 설치하는 방식과 달리, 토스 안에서 사용자가 서비스를 실행합니다. 이번 수업에서는 추천·테스트·카드형 콘텐츠 등 작은 기능을 가진 첫 미니앱을 제작합니다.
               </p>
             </div>
@@ -448,8 +448,8 @@ export default function MiniappPage() {
             <div className="p-6 md:p-7 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
               <div>
                 <span className="text-xs font-bold text-[#C6A66B] mb-2 block">장벽 01</span>
-                <h3 className="text-lg font-bold text-[#FAF7F2] mb-3">코딩의 막막함</h3>
-                <p className="text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3">코딩의 막막함</h3>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   언어 문법과 복잡한 프레임워크를 배우느라 정작 만들고 싶었던 아이디어는 시작도 못 하셨나요?
                 </p>
               </div>
@@ -458,8 +458,8 @@ export default function MiniappPage() {
             <div className="p-6 md:p-7 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
               <div>
                 <span className="text-xs font-bold text-[#C6A66B] mb-2 block">장벽 02</span>
-                <h3 className="text-lg font-bold text-[#FAF7F2] mb-3">개발자 & 외주 비용</h3>
-                <p className="text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3">개발자 & 외주 비용</h3>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   작은 테스트나 재미있는 도구 하나 만들고 싶은데 수백만 원 개발 비용을 쓸 수도 없어 포기하셨나요?
                 </p>
               </div>
@@ -468,8 +468,8 @@ export default function MiniappPage() {
             <div className="p-6 md:p-7 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
               <div>
                 <span className="text-xs font-bold text-[#C6A66B] mb-2 block">장벽 03</span>
-                <h3 className="text-lg font-bold text-[#FAF7F2] mb-3">스토어 등록의 벽</h3>
-                <p className="text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3">스토어 등록의 벽</h3>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   구글 플레이와 앱스토어의 복잡한 개발자 계정과 까다로운 심사 기준에 지쳐 끝나버리셨나요?
                 </p>
               </div>
@@ -578,11 +578,11 @@ export default function MiniappPage() {
                 <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block mb-2">
                   01 · IDEA
                 </span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-3 break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3 break-keep">
                   내 아이디어를 <br />
                   앱 구조로 바꾸기
                 </h3>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   막연한 아이디어를 실제로 구현 가능한 앱의 기능과 화면으로 정리합니다.
                 </p>
               </div>
@@ -597,11 +597,11 @@ export default function MiniappPage() {
                 <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block mb-2">
                   02 · BUILD
                 </span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-3 break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3 break-keep">
                   AI와 함께 <br />
                   직접 앱 만들기
                 </h3>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   ChatGPT와 Codex를 활용해 복잡한 코드를 직접 작성하지 않고 앱을 제작합니다.
                 </p>
               </div>
@@ -616,11 +616,11 @@ export default function MiniappPage() {
                 <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block mb-2">
                   03 · TEST
                 </span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-3 break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3 break-keep">
                   직접 실행하고 <br />
                   테스트하기
                 </h3>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   브라우저와 모바일 환경에서 내 앱이 제대로 작동하는지 확인합니다.
                 </p>
               </div>
@@ -635,11 +635,11 @@ export default function MiniappPage() {
                 <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block mb-2">
                   04 · LAUNCH
                 </span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-3 break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3 break-keep">
                   앱인토스 등록 <br />
                   과정 경험하기
                 </h3>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   앱 정보, 로고, 스크린샷, 주요 기능 등을 준비해 실제 서비스 등록 과정을 경험합니다.
                 </p>
               </div>
@@ -669,7 +669,7 @@ export default function MiniappPage() {
                   <h4 className="text-sm sm:text-base font-bold text-[#FAF7F2] mb-1">
                     실시간 제작 실습
                   </h4>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     기획·제작·테스트·등록 준비를 함께 진행
                   </p>
                 </div>
@@ -683,7 +683,7 @@ export default function MiniappPage() {
                   <h4 className="text-sm sm:text-base font-bold text-[#FAF7F2] mb-1">
                     원본 프로젝트와 스타터 템플릿
                   </h4>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     다음 앱 제작에도 활용할 기본 구조
                   </p>
                 </div>
@@ -697,7 +697,7 @@ export default function MiniappPage() {
                   <h4 className="text-sm sm:text-base font-bold text-[#FAF7F2] mb-1">
                     제작·등록 프롬프트
                   </h4>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     기능 요청부터 앱 소개 문구까지 활용
                   </p>
                 </div>
@@ -711,7 +711,7 @@ export default function MiniappPage() {
                   <h4 className="text-sm sm:text-base font-bold text-[#FAF7F2] mb-1">
                     이미지 템플릿과 점검표
                   </h4>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     로고·스크린샷 준비와 테스트·출시 준비 확인
                   </p>
                 </div>
@@ -747,8 +747,8 @@ export default function MiniappPage() {
                 <div className="w-10 h-10 rounded-xl bg-[#C6A66B]/15 text-[#D6C6A8] flex items-center justify-center text-lg mb-4">
                   🎯
                 </div>
-                <h3 className="text-lg font-bold text-[#FAF7F2] mb-2">추천형 앱</h3>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed mb-4">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">추천형 앱</h3>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] mb-4">
                   몇 가지 조건을 선택하면 나에게 맞는 최적의 결과를 추천해 주는 앱
                 </p>
                 <div className="p-3 rounded-xl bg-[#1E1713] border border-[#33271E] text-xs text-[#D6C6A8]">
@@ -762,8 +762,8 @@ export default function MiniappPage() {
                 <div className="w-10 h-10 rounded-xl bg-[#C6A66B]/15 text-[#D6C6A8] flex items-center justify-center text-lg mb-4">
                   📋
                 </div>
-                <h3 className="text-lg font-bold text-[#FAF7F2] mb-2">진단·테스트형 앱</h3>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed mb-4">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">진단·테스트형 앱</h3>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] mb-4">
                   몇 가지 질문에 답하면 사용자 유형이나 맞춤 분석 결과를 보여주는 앱
                 </p>
                 <div className="p-3 rounded-xl bg-[#1E1713] border border-[#33271E] text-xs text-[#D6C6A8]">
@@ -777,8 +777,8 @@ export default function MiniappPage() {
                 <div className="w-10 h-10 rounded-xl bg-[#C6A66B]/15 text-[#D6C6A8] flex items-center justify-center text-lg mb-4">
                   🃏
                 </div>
-                <h3 className="text-lg font-bold text-[#FAF7F2] mb-2">카드·콘텐츠형 앱</h3>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed mb-4">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">카드·콘텐츠형 앱</h3>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] mb-4">
                   선택하거나 버튼을 누르면 유익한 콘텐츠 또는 결과 카드를 보여주는 앱
                 </p>
                 <div className="p-3 rounded-xl bg-[#1E1713] border border-[#33271E] text-xs text-[#D6C6A8]">
@@ -792,8 +792,8 @@ export default function MiniappPage() {
                 <div className="w-10 h-10 rounded-xl bg-[#C6A66B]/15 text-[#D6C6A8] flex items-center justify-center text-lg mb-4">
                   📝
                 </div>
-                <h3 className="text-lg font-bold text-[#FAF7F2] mb-2">기록·도구형 앱</h3>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed mb-4">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">기록·도구형 앱</h3>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] mb-4">
                   간단한 내용을 입력하고 기기에 저장(로컬 스토리지)하여 확인하는 실용 도구 앱
                 </p>
                 <div className="p-3 rounded-xl bg-[#1E1713] border border-[#33271E] text-xs text-[#D6C6A8]">
@@ -808,10 +808,10 @@ export default function MiniappPage() {
               <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block mb-2">
                 SCOPE & FOCUS
               </span>
-              <h4 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-3 break-keep">
+              <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3 break-keep">
                 처음에는 핵심 기능 하나부터.
               </h4>
-              <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed max-w-2xl mx-auto break-keep mb-3">
+              <p className="text-base text-[#9E8B7C] leading-[1.75] max-w-2xl mx-auto break-keep mb-3">
                 공통 스타터 템플릿을 바탕으로 콘텐츠·디자인·간단한 기능을 바꿔 나만의 앱을 만듭니다. 추천형·테스트형·카드형 등 원데이에서 구현 가능한 범위로 아이디어를 함께 정리합니다.
               </p>
               <p className="text-[11px] text-[#7A6A5E] leading-relaxed">
@@ -1027,7 +1027,7 @@ export default function MiniappPage() {
 
           {/* 로드맵 하단 안내 (지침 6) */}
           <div className="mt-8 p-4 rounded-xl bg-[#191411] border border-[#2E241D] text-center">
-            <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+            <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
               ※ 수업의 목표는 작동하는 첫 버전과 출시 준비입니다. 최종 승인과 공개 시점은 플랫폼 심사 및 준비 상태에 따라 달라집니다.
             </p>
           </div>
@@ -1077,7 +1077,7 @@ export default function MiniappPage() {
             <div className="p-5 sm:p-6 rounded-2xl bg-[#15110E] border border-[#2E241D] flex flex-col justify-between hover:border-[#C6A66B]/40 transition-colors">
               <div>
                 <span className="text-xs text-[#C6A66B] font-bold block mb-1">KIT 01 · 기획</span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-2">앱 기획 워크시트</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">앱 기획 워크시트</h3>
                 <p className="text-xs text-[#8F7D6E] leading-relaxed break-keep">
                   내 아이디어를 막힘없이 사용자 흐름과 핵심 기능 구조로 정리하는 기획지
                 </p>
@@ -1088,7 +1088,7 @@ export default function MiniappPage() {
             <div className="p-5 sm:p-6 rounded-2xl bg-[#15110E] border border-[#2E241D] flex flex-col justify-between hover:border-[#C6A66B]/40 transition-colors">
               <div>
                 <span className="text-xs text-[#C6A66B] font-bold block mb-1">KIT 02 · 제작</span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-2">Codex 제작 프롬프트</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">Codex 제작 프롬프트</h3>
                 <p className="text-xs text-[#8F7D6E] leading-relaxed break-keep">
                   AI에게 앱 제작 및 수정을 요청할 때 사용하는 검증된 명령 프롬프트 틀
                 </p>
@@ -1099,7 +1099,7 @@ export default function MiniappPage() {
             <div className="p-5 sm:p-6 rounded-2xl bg-[#15110E] border border-[#2E241D] flex flex-col justify-between hover:border-[#C6A66B]/40 transition-colors">
               <div>
                 <span className="text-xs text-[#C6A66B] font-bold block mb-1">KIT 03 · 베이스 코드</span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-2">앱인토스 스타터 템플릿</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">앱인토스 스타터 템플릿</h3>
                 <p className="text-xs text-[#8F7D6E] leading-relaxed break-keep">
                   새로운 앱 제작 시 반복 사용할 수 있는 기본 프로젝트 소스 구조
                 </p>
@@ -1110,7 +1110,7 @@ export default function MiniappPage() {
             <div className="p-5 sm:p-6 rounded-2xl bg-[#15110E] border border-[#2E241D] flex flex-col justify-between hover:border-[#C6A66B]/40 transition-colors">
               <div>
                 <span className="text-xs text-[#C6A66B] font-bold block mb-1">KIT 04 · 등록 문구</span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-2">등록 문구 작성 프롬프트</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">등록 문구 작성 프롬프트</h3>
                 <p className="text-xs text-[#8F7D6E] leading-relaxed break-keep">
                   앱 소개 문구, 주요 기능 설명, 검색 키워드를 완성하는 작성 전용 프롬프트
                 </p>
@@ -1121,7 +1121,7 @@ export default function MiniappPage() {
             <div className="p-5 sm:p-6 rounded-2xl bg-[#15110E] border border-[#2E241D] flex flex-col justify-between hover:border-[#C6A66B]/40 transition-colors">
               <div>
                 <span className="text-xs text-[#C6A66B] font-bold block mb-1">KIT 05 · 이미지 디자인</span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-2">Canva 로고·스크린샷 템플릿</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">Canva 로고·스크린샷 템플릿</h3>
                 <p className="text-xs text-[#8F7D6E] leading-relaxed break-keep">
                   앱 로고 아이콘과 등록용 모바일 스크린샷 공식 규격 디자인 템플릿
                 </p>
@@ -1132,7 +1132,7 @@ export default function MiniappPage() {
             <div className="p-5 sm:p-6 rounded-2xl bg-[#15110E] border border-[#2E241D] flex flex-col justify-between hover:border-[#C6A66B]/40 transition-colors">
               <div>
                 <span className="text-xs text-[#C6A66B] font-bold block mb-1">KIT 06 · 테스트</span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-2">기능·모바일 테스트 체크리스트</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">기능·모바일 테스트 체크리스트</h3>
                 <p className="text-xs text-[#8F7D6E] leading-relaxed break-keep">
                   버튼 클릭, 반응 속도, 화면 전환, 모바일 환경 터치감 점검 체크리스트
                 </p>
@@ -1143,7 +1143,7 @@ export default function MiniappPage() {
             <div className="p-5 sm:p-6 rounded-2xl bg-[#15110E] border border-[#2E241D] flex flex-col justify-between sm:col-span-2 lg:col-span-3 hover:border-[#C6A66B]/40 transition-colors">
               <div>
                 <span className="text-xs text-[#C6A66B] font-bold block mb-1">KIT 07 · 최종 출시</span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-2">출시 준비 체크리스트</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">출시 준비 체크리스트</h3>
                 <p className="text-xs text-[#8F7D6E] leading-relaxed break-keep">
                   빌드 파일 추출부터 콘솔 등록 정보 입력, 심사 요청 전 누락 방지 최종 점검표
                 </p>
@@ -1281,24 +1281,24 @@ export default function MiniappPage() {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
               <div className="p-5 rounded-2xl bg-[#181310] border border-[#2C221B]">
                 <span className="text-xs font-bold text-[#C6A66B] uppercase block mb-1">PHASE 01</span>
-                <h4 className="text-base font-bold text-[#FAF7F2] mb-2">제작</h4>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">제작</h4>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   프로젝트 구성 · 환경 설정 · 기본 구조 빌드
                 </p>
               </div>
 
               <div className="p-5 rounded-2xl bg-[#181310] border border-[#2C221B]">
                 <span className="text-xs font-bold text-[#C6A66B] uppercase block mb-1">PHASE 02</span>
-                <h4 className="text-base font-bold text-[#FAF7F2] mb-2">검증</h4>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">검증</h4>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   모바일 실행 · 터치 버튼 · 결과 출력 · 화면 점검
                 </p>
               </div>
 
               <div className="p-5 rounded-2xl bg-[#181310] border border-[#2C221B]">
                 <span className="text-xs font-bold text-[#C6A66B] uppercase block mb-1">PHASE 03</span>
-                <h4 className="text-base font-bold text-[#FAF7F2] mb-2">등록</h4>
-                <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2">등록</h4>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   로고 · 스크린샷 · 소개 문구 · 심사 요청 절차
                 </p>
               </div>
@@ -1640,7 +1640,7 @@ export default function MiniappPage() {
             <div className="space-y-4">
               {/* FAQ 1 */}
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>코딩을 전혀 몰라도 가능한가요?</span>
                 </h4>
@@ -1651,7 +1651,7 @@ export default function MiniappPage() {
 
               {/* FAQ 2: 지침 11 */}
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>수업 당일 토스에 바로 공개되나요?</span>
                 </h4>
@@ -1662,7 +1662,7 @@ export default function MiniappPage() {
 
               {/* FAQ 3: 지침 11 */}
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>프롬프트를 직접 잘 써야 하나요?</span>
                 </h4>
@@ -1673,7 +1673,7 @@ export default function MiniappPage() {
 
               {/* FAQ 4: 지침 11 */}
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>수업 후 두 번째 앱도 만들 수 있나요?</span>
                 </h4>
@@ -1684,7 +1684,7 @@ export default function MiniappPage() {
 
               {/* FAQ 5: 지침 2 다시보기 */}
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>수업을 다시 볼 수 있나요?</span>
                 </h4>
@@ -1695,7 +1695,7 @@ export default function MiniappPage() {
 
               {/* FAQ 6: 지침 3 수업 후 질문 지원 */}
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>수업 후 막히는 부분도 질문할 수 있나요?</span>
                 </h4>
@@ -1706,7 +1706,7 @@ export default function MiniappPage() {
 
               {/* FAQ 7 */}
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>수강생마다 다른 앱을 만들어도 되나요?</span>
                 </h4>
@@ -1717,7 +1717,7 @@ export default function MiniappPage() {
 
               {/* FAQ 8 */}
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>로고와 스크린샷도 미리 준비해야 하나요?</span>
                 </h4>
@@ -1728,7 +1728,7 @@ export default function MiniappPage() {
 
               {/* FAQ 9: 지침 4 취소·환불 */}
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>취소 및 환불 기준은 어떻게 되나요?</span>
                 </h4>
@@ -1746,7 +1746,7 @@ export default function MiniappPage() {
 
               {/* FAQ 10 */}
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>광고나 수익화도 다루나요?</span>
                 </h4>
@@ -1889,7 +1889,7 @@ export default function MiniappPage() {
 
             {/* 마지막 한 줄 */}
             <div className="py-6 text-center">
-              <p className="text-base sm:text-lg font-bold text-[#D6C6A8] break-keep">
+              <p className="text-lg md:text-xl font-bold text-[#D6C6A8] break-keep">
                 작은 배움, 하나의 완성. <br />
                 <span className="text-[#FAF7F2]">이번에는 당신의 아이디어가 앱이 됩니다.</span>
               </p>

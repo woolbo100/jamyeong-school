@@ -130,13 +130,13 @@ export default function BrandPageClassPage() {
                     {BRAND_PAGE_CLASS_CONFIG.heroTitleLine2}
                   </span>
                 </h1>
-                <p className="text-base sm:text-lg font-bold text-[#6E5A4D] break-keep">
+                <p className="text-lg md:text-xl font-bold text-[#6E5A4D] break-keep">
                   {BRAND_PAGE_CLASS_CONFIG.heroSubTitle}
                 </p>
               </div>
 
               {/* 설명 본문 */}
-              <p className="text-sm sm:text-base text-[#4A3F35] leading-relaxed break-keep">
+              <p className="text-base md:text-lg text-[#4A3F35] leading-[1.8] break-keep">
                 강사, 작가, 상담가, 프리랜서, 1인사업자라면 <br className="hidden sm:inline" />
                 나를 설명해주는 온라인 공간 하나쯤은 필요합니다. <br className="hidden sm:inline" />
                 AI와 대화하며 소개, 경력, 서비스, 활동, SNS 링크까지 담은 <br className="hidden sm:inline" />
@@ -452,7 +452,7 @@ export default function BrandPageClassPage() {
                     {card.title}
                   </h3>
                 </div>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {card.description}
                 </p>
               </div>
@@ -553,7 +553,7 @@ export default function BrandPageClassPage() {
                   <h3 className="text-lg font-extrabold text-[#FAF7F2] break-keep">
                     {card.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {card.description}
                   </p>
                 </div>
@@ -608,7 +608,7 @@ export default function BrandPageClassPage() {
                 <h3 className="text-base font-extrabold text-[#FAF7F2] break-keep">
                   {item.title}
                 </h3>
-                <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {item.description}
                 </p>
               </div>
@@ -888,7 +888,7 @@ export default function BrandPageClassPage() {
                 <h3 className="text-lg font-extrabold text-[#FAF7F2] break-keep">
                   {kit.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {kit.description}
                 </p>
               </div>
@@ -943,7 +943,7 @@ export default function BrandPageClassPage() {
                     <h3 className="text-base font-extrabold text-[#FAF7F2] break-keep">
                       {item.title}
                     </h3>
-                    <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                    <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                       {item.description}
                     </p>
                   </div>
@@ -1052,7 +1052,7 @@ export default function BrandPageClassPage() {
                 <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep">
                   {idea.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {idea.description}
                 </p>
               </div>
@@ -1159,7 +1159,7 @@ export default function BrandPageClassPage() {
                     <h4 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] group-hover:text-[#D6C6A8] transition-colors break-keep">
                       마음을 담은 AI 미니앱 만들기
                     </h4>
-                    <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep font-light">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep font-light">
                       명상·확언·감성일기 등 마음돌봄 아이디어를 서비스로 구현
                     </p>
                   </div>
@@ -1179,7 +1179,7 @@ export default function BrandPageClassPage() {
                     <h4 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] group-hover:text-[#D6C6A8] transition-colors break-keep">
                       AI 사주 서비스 제작
                     </h4>
-                    <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep font-light">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep font-light">
                       나만의 디지털 해석 서비스와 웹서비스 제작
                     </p>
                   </div>
@@ -1199,7 +1199,7 @@ export default function BrandPageClassPage() {
                     <h4 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] group-hover:text-[#D6C6A8] transition-colors break-keep">
                       마음을 움직이는 모션그래픽
                     </h4>
-                    <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep font-light">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep font-light">
                       감성·위로·성장 메시지를 움직이는 숏폼 영상으로 표현
                     </p>
                   </div>
@@ -1365,7 +1365,7 @@ export default function BrandPageClassPage() {
                 이번에는 직접 만들어보세요.
               </span>
             </h2>
-            <p className="text-sm sm:text-base text-[#A8988B] leading-relaxed break-keep max-w-xl mx-auto">
+            <p className="text-base md:text-lg text-[#A8988B] leading-[1.8] break-keep max-w-xl mx-auto">
               코딩을 몰라도 괜찮습니다. <br className="hidden sm:inline" />
               AI와 함께 나의 이야기와 경험, 서비스를 한 페이지에 담아 <br className="hidden sm:inline" />
               나만의 브랜드 공간을 완성합니다.

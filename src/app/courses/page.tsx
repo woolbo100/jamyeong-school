@@ -58,12 +58,12 @@ export default function CoursesPage() {
                             <div className="mt-12 space-y-6">
                                 <div className="grid md:grid-cols-2 gap-6">
                                     <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
-                                        <h4 className="text-earth text-xs font-bold tracking-widest uppercase mb-3">마음공부</h4>
-                                        <p className="text-white/70 text-sm leading-relaxed">자기 인식 • 무의식 정화 • 정체성 확립</p>
+                                        <h4 className="text-earth text-xs font-bold tracking-[0.25em] uppercase mb-3">마음공부</h4>
+                                        <p className="text-white/80 text-base leading-[1.75]">자기 인식 • 무의식 정화 • 정체성 확립</p>
                                     </div>
                                     <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
-                                        <h4 className="text-earth text-xs font-bold tracking-widest uppercase mb-3">AI 활용</h4>
-                                        <p className="text-white/70 text-sm leading-relaxed">자기 탐색 질문 • 에세이 및 그림책 기획 • 컨텐츠 생성 • 편집, 출판</p>
+                                        <h4 className="text-earth text-xs font-bold tracking-[0.25em] uppercase mb-3">AI 활용</h4>
+                                        <p className="text-white/80 text-base leading-[1.75]">자기 탐색 질문 • 에세이 및 그림책 기획 • 컨텐츠 생성 • 편집, 출판</p>
                                     </div>
                                 </div>
 
@@ -74,8 +74,8 @@ export default function CoursesPage() {
                                             <p className="text-earth text-base font-semibold">자격증: 감성출판지도사</p>
                                         </div>
                                         <div className="md:text-right border-t md:border-t-0 md:border-l border-earth/20 pt-4 md:pt-0 md:pl-6">
-                                            <h4 className="text-earth text-xs font-bold tracking-widest uppercase mb-2">결과</h4>
-                                            <p className="text-white/90 text-sm font-medium">나를 명확히 이해하고 <br />브랜드 방향을 확립합니다.</p>
+                                            <h4 className="text-earth text-xs font-bold tracking-[0.25em] uppercase mb-2">결과</h4>
+                                            <p className="text-white/90 text-base font-medium leading-[1.75]">나를 명확히 이해하고 <br />브랜드 방향을 확립합니다.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -164,12 +164,12 @@ export default function CoursesPage() {
                             <div className="mt-12 space-y-6">
                                 <div className="grid md:grid-cols-2 gap-6">
                                     <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
-                                        <h4 className="text-fire text-xs font-bold tracking-widest uppercase mb-3">마음공부</h4>
-                                        <p className="text-white/70 text-sm leading-relaxed">감정 표현 • 내면 치유 • 세계관 형성</p>
+                                        <h4 className="text-fire text-xs font-bold tracking-[0.25em] uppercase mb-3">마음공부</h4>
+                                        <p className="text-white/80 text-base leading-[1.75]">감정 표현 • 내면 치유 • 세계관 형성</p>
                                     </div>
                                     <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
-                                        <h4 className="text-fire text-xs font-bold tracking-widest uppercase mb-3">AI 활용</h4>
-                                        <p className="text-white/70 text-sm leading-relaxed">AI 이미지 생성 • 감정 기반 아트 제작 • 세계관 시각화</p>
+                                        <h4 className="text-fire text-xs font-bold tracking-[0.25em] uppercase mb-3">AI 활용</h4>
+                                        <p className="text-white/80 text-base leading-[1.75]">AI 이미지 생성 • 감정 기반 아트 제작 • 세계관 시각화</p>
                                     </div>
                                 </div>
 
@@ -180,8 +180,8 @@ export default function CoursesPage() {
                                             <p className="text-fire text-base font-semibold">자격증: AI감성아트전문가</p>
                                         </div>
                                         <div className="md:text-right border-t md:border-t-0 md:border-l border-fire/20 pt-4 md:pt-0 md:pl-6">
-                                            <h4 className="text-fire text-xs font-bold tracking-widest uppercase mb-2">결과</h4>
-                                            <p className="text-white/90 text-sm font-medium">감정을 창의적으로 표현하고 <br />AI 창작 역량을 확보합니다.</p>
+                                            <h4 className="text-fire text-xs font-bold tracking-[0.25em] uppercase mb-2">결과</h4>
+                                            <p className="text-white/90 text-base font-medium leading-[1.75]">감정을 창의적으로 표현하고 <br />AI 창작 역량을 확보합니다.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -220,11 +220,11 @@ export default function CoursesPage() {
                                 <div className="grid md:grid-cols-2 gap-6">
                                     <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
                                         <h4 className="text-[#D6C6A8] text-xs font-bold tracking-widest uppercase mb-3">마음공부</h4>
-                                        <p className="text-white/70 text-sm leading-relaxed">자기표현 확장, 가치전달, 지식 나눔</p>
+                                        <p className="text-white/80 text-base leading-[1.75]">자기표현 확장, 가치전달, 지식 나눔</p>
                                     </div>
                                     <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
                                         <h4 className="text-[#D6C6A8] text-xs font-bold tracking-widest uppercase mb-3">AI 활용</h4>
-                                        <p className="text-white/70 text-sm leading-relaxed">강의 커리큘럼 생성 • 전자책 구조화 • 콘텐츠 제작 자동화</p>
+                                        <p className="text-white/80 text-base leading-[1.75]">강의 커리큘럼 생성 • 전자책 구조화 • 콘텐츠 제작 자동화</p>
                                     </div>
                                 </div>
 
@@ -236,7 +236,7 @@ export default function CoursesPage() {
                                         </div>
                                         <div className="md:text-right border-t md:border-t-0 md:border-l border-[#D6C6A8]/30 pt-4 md:pt-0 md:pl-6">
                                             <h4 className="text-[#D6C6A8] text-xs font-bold tracking-widest uppercase mb-2">결과</h4>
-                                            <p className="text-white/90 text-sm font-medium">실행 가능한 강의를 제작하고 <br />강력한 콘텐츠 영향력을 형성합니다.</p>
+                                            <p className="text-white/90 text-base font-medium leading-[1.75]">실행 가능한 강의를 제작하고 <br />강력한 콘텐츠 영향력을 형성합니다.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -327,12 +327,12 @@ export default function CoursesPage() {
                             <div className="mt-12 space-y-6">
                                 <div className="grid md:grid-cols-2 gap-6">
                                     <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
-                                        <h4 className="text-water text-xs font-bold tracking-widest uppercase mb-3">마음공부</h4>
-                                        <p className="text-white/70 text-sm leading-relaxed">결핍 → 풍요 전환 • 가치와 수익 연결</p>
+                                        <h4 className="text-water text-xs font-bold tracking-[0.25em] uppercase mb-3">마음공부</h4>
+                                        <p className="text-white/80 text-base leading-[1.75]">결핍 → 풍요 전환 • 가치와 수익 연결</p>
                                     </div>
                                     <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
-                                        <h4 className="text-water text-xs font-bold tracking-widest uppercase mb-3">AI 활용</h4>
-                                        <p className="text-white/70 text-sm leading-relaxed">상품 구조 설계 • 서비스 제작 • 수익화, 자동화 시스템 구축</p>
+                                        <h4 className="text-water text-xs font-bold tracking-[0.25em] uppercase mb-3">AI 활용</h4>
+                                        <p className="text-white/80 text-base leading-[1.75]">상품 구조 설계 • 서비스 제작 • 수익화, 자동화 시스템 구축</p>
                                     </div>
                                 </div>
 
@@ -343,8 +343,8 @@ export default function CoursesPage() {
                                             <p className="text-water text-base font-semibold">자격증: AI 브랜딩마스터 강사</p>
                                         </div>
                                         <div className="md:text-right border-t md:border-t-0 md:border-l border-water/20 pt-4 md:pt-0 md:pl-6">
-                                            <h4 className="text-water text-xs font-bold tracking-widest uppercase mb-2">결과</h4>
-                                            <p className="text-white/90 text-sm font-medium">실제 수익을 창출하고 <br />디지털 자산 시스템을 완성합니다.</p>
+                                            <h4 className="text-water text-xs font-bold tracking-[0.25em] uppercase mb-2">결과</h4>
+                                            <p className="text-white/90 text-base font-medium leading-[1.75]">실제 수익을 창출하고 <br />디지털 자산 시스템을 완성합니다.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -384,11 +384,11 @@ export default function CoursesPage() {
                                 <div className="grid md:grid-cols-2 gap-6">
                                     <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
                                         <h4 className="text-[#a855f7] text-xs font-bold tracking-widest uppercase mb-3">마음공부</h4>
-                                        <p className="text-white/70 text-sm leading-relaxed">리더십 • 영향력 확장 • 순환 구조 형성</p>
+                                        <p className="text-white/80 text-base leading-[1.75]">리더십 • 영향력 확장 • 순환 구조 형성</p>
                                     </div>
                                     <div className="p-6 rounded-2xl bg-white/[0.03] border border-white/5">
                                         <h4 className="text-[#a855f7] text-xs font-bold tracking-widest uppercase mb-3">AI 활용</h4>
-                                        <p className="text-white/70 text-sm leading-relaxed">교육 시스템 확장 • 멘토링 구조화 • 커뮤니티 운영</p>
+                                        <p className="text-white/80 text-base leading-[1.75]">교육 시스템 확장 • 멘토링 구조화 • 커뮤니티 운영</p>
                                     </div>
                                 </div>
 
@@ -400,7 +400,7 @@ export default function CoursesPage() {
                                         </div>
                                         <div className="md:text-right border-t md:border-t-0 md:border-l border-[#a855f7]/30 pt-4 md:pt-0 md:pl-6">
                                             <h4 className="text-[#a855f7] text-xs font-bold tracking-widest uppercase mb-2">결과</h4>
-                                            <p className="text-white/90 text-sm font-medium">강사/멘토로서 성장하며 <br />사회적 영향력을 확장합니다.</p>
+                                            <p className="text-white/90 text-base font-medium leading-[1.75]">강사/멘토로서 성장하며 <br />사회적 영향력을 확장합니다.</p>
                                         </div>
                                     </div>
                                 </div>

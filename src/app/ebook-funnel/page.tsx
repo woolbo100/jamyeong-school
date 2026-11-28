@@ -295,8 +295,8 @@ export default function EbookFunnelPage() {
               >
                 <div>
                   <span className="text-xs font-mono font-bold text-[#C6A66B] mb-1 block">{card.num}</span>
-                  <h3 className="text-sm font-bold text-[#EDE6DC] mb-1">{card.title}</h3>
-                  <p className="text-xs text-[#A8988B] leading-relaxed break-keep">{card.desc}</p>
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-1">{card.title}</h3>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">{card.desc}</p>
                 </div>
               </div>
             ))}
@@ -445,7 +445,7 @@ export default function EbookFunnelPage() {
                     {step.step}
                   </span>
                   <div>
-                    <h3 className="text-base font-bold text-[#EDE6DC]">{step.title}</h3>
+                    <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{step.title}</h3>
                     <p className="text-xs sm:text-sm text-[#A8988B] mt-0.5 break-keep">{step.desc}</p>
                   </div>
                 </div>
@@ -461,7 +461,7 @@ export default function EbookFunnelPage() {
             <p className="text-sm sm:text-base md:text-lg font-bold text-[#EDE6DC] break-keep mb-2">
               ✨ &ldquo;콘텐츠는 발견을 만들고, 랜딩페이지는 연결을 만들며, 지속적인 소통은 신뢰를 쌓습니다.&rdquo;
             </p>
-            <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+            <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
               * 위 흐름은 대표적인 교육용 퍼널입니다. 무료 DB 신청 없이 직접 구매하는 동선이나 구매 후 추가 상담으로 이어지는 동선 등 비즈니스 상황에 맞춰 유연하게 적용할 수 있습니다.
             </p>
           </div>
@@ -499,8 +499,8 @@ export default function EbookFunnelPage() {
               ].map((asset, idx) => (
                 <div key={idx} className="bg-[#1C1512] border border-[#2A211B] p-4 rounded-xl">
                   <span className="text-xs font-bold text-[#C6A66B] block mb-1">TYPE 0{idx + 1}</span>
-                  <h4 className="text-sm font-bold text-[#EDE6DC] mb-1">{asset.title}</h4>
-                  <p className="text-xs text-[#A8988B] leading-relaxed">{asset.desc}</p>
+                  <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-1">{asset.title}</h4>
+                  <p className="text-base text-[#A8988B] leading-[1.75]">{asset.desc}</p>
                 </div>
               ))}
             </div>
@@ -513,7 +513,7 @@ export default function EbookFunnelPage() {
           </div>
 
           <div className="text-center max-w-xl mx-auto">
-            <p className="text-base sm:text-lg font-bold text-[#EDE6DC]">
+            <p className="text-lg md:text-xl font-bold text-[#EDE6DC]">
               &ldquo;상품을 만드는 기술에서 한 단계 더 나아가, 그 지식 자산을 판매하고 관리하는 구조를 배웁니다.&rdquo;
             </p>
           </div>
@@ -614,8 +614,8 @@ export default function EbookFunnelPage() {
                   SOURCE CONTENT
                 </span>
                 <span className="text-3xl my-2 block">📖</span>
-                <h4 className="text-sm font-bold text-[#EDE6DC]">전자책 1개 챕터</h4>
-                <p className="text-xs text-[#A8988B] mt-1">또는 블로그 핵심 글 1편</p>
+                <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC]">전자책 1개 챕터</h4>
+                <p className="text-base text-[#A8988B] mt-1 leading-[1.75]">또는 블로그 핵심 글 1편</p>
               </div>
 
               {/* 분기 화살표 */}
@@ -646,7 +646,7 @@ export default function EbookFunnelPage() {
           </div>
 
           <div className="text-center max-w-xl mx-auto">
-            <p className="text-base sm:text-lg font-bold text-[#EDE6DC]">
+            <p className="text-lg md:text-xl font-bold text-[#EDE6DC]">
               &ldquo;하나의 지식 자산을, 여러 채널에서 계속 활용하는 콘텐츠 시스템.&rdquo;
             </p>
           </div>
@@ -771,7 +771,7 @@ export default function EbookFunnelPage() {
           {/* 실습 내용 및 현실적 가이드 */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="bg-[#14100E] border border-[#2A211B] p-5 rounded-xl">
-              <h4 className="text-sm font-bold text-[#EDE6DC] mb-2">실습 핵심 내용</h4>
+              <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">실습 핵심 내용</h4>
               <ul className="space-y-1.5 text-xs text-[#A8988B]">
                 <li>• 채널별 게시물 규격 및 알고리즘 특성 이해</li>
                 <li>• 한 주 단위 콘텐츠 캘린더 작성 실습</li>
@@ -783,7 +783,7 @@ export default function EbookFunnelPage() {
             <div className="bg-[#181310] border border-[#3A2D25] p-5 rounded-xl flex flex-col justify-between">
               <div>
                 <h4 className="text-sm font-bold text-[#C6A66B] mb-2">실습 범위 가이드</h4>
-                <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   플랫폼별 API와 계정 권한(프로페셔널/비즈니스)에 따라 자동 게시 지원 범위가 다릅니다.
                   완전한 무인 자동화라는 비현실적 과장 대신, 안전하고 실현 가능한 예약 워크플로와 댓글 응답 초안 작성 중심으로 실습합니다.
                 </p>
@@ -886,7 +886,7 @@ export default function EbookFunnelPage() {
             <p className="text-sm md:text-base text-[#C6A66B] font-medium mb-3">
               판매 페이지부터 결제, 파일 자동전달까지 한 번에
             </p>
-            <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+            <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
               전자책 한 권을 판매하기 위해 처음부터 복잡한 홈페이지를 구축할 필요는 없습니다.
               간편한 디지털 상품 판매 플랫폼을 활용하면 상품 소개 페이지를 만들고, 결제와 구매 후 파일 전달까지 하나의 흐름으로 연결할 수 있습니다.
               이번 클래스에서는 실제 활용 가능한 판매 도구를 비교하고, 자신의 상품과 운영 목적에 맞는 방식을 선택해 판매 시스템을 구성하는 방법을 배웁니다.
@@ -931,7 +931,7 @@ export default function EbookFunnelPage() {
                 </span>
                 <div>
                   <h3 className="text-sm sm:text-base font-bold text-[#EDE6DC] mb-1">{st.title}</h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">{st.desc}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">{st.desc}</p>
                 </div>
               </div>
             ))}
@@ -1006,7 +1006,7 @@ export default function EbookFunnelPage() {
                 </span>
                 <div>
                   <h3 className="text-sm sm:text-base font-bold text-[#EDE6DC] mb-1">{seq.title}</h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">{seq.desc}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">{seq.desc}</p>
                 </div>
               </div>
             ))}
@@ -1072,7 +1072,7 @@ export default function EbookFunnelPage() {
                 <div>
                   <span className="text-[11px] font-mono font-bold text-[#C6A66B] block mb-2">{tool.badge}</span>
                   <h3 className="text-sm sm:text-base font-bold text-[#EDE6DC] mb-2">{tool.title}</h3>
-                  <p className="text-xs text-[#A8988B] leading-relaxed">{tool.desc}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75]">{tool.desc}</p>
                 </div>
                 <div className="mt-4 pt-3 border-t border-[#2A211B] text-[11px] text-[#8E6D38] font-medium">
                   수강 시 제공 예정
@@ -1202,7 +1202,7 @@ export default function EbookFunnelPage() {
                     {curri.part}
                   </span>
                   <div>
-                    <h3 className="text-base font-bold text-[#EDE6DC]">{curri.title}</h3>
+                    <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{curri.title}</h3>
                     <p className="text-xs text-[#A8988B] mt-0.5">{curri.desc}</p>
                   </div>
                 </div>
@@ -1377,7 +1377,7 @@ export default function EbookFunnelPage() {
                 </div>
                 <div className="flex items-start gap-3 pl-0 sm:pl-6">
                   <span className="text-sm font-bold text-[#A8988B] font-mono hidden sm:inline">A.</span>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">{faq.a}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">{faq.a}</p>
                 </div>
               </div>
             ))}
@@ -1409,7 +1409,7 @@ export default function EbookFunnelPage() {
           <div className="bg-[#14100E] border border-[#2A211B] p-6 sm:p-8 rounded-2xl shadow-xl max-w-md mx-auto">
             <div className="text-center mb-6">
               <span className="text-xs text-[#8C7A6B] block">모집 상태</span>
-              <span className="text-lg font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
+              <span className="text-lg md:text-xl font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
               <span className="text-xs text-[#A8988B] block mt-1">
                 일정과 세부 사항이 확정되면 가장 먼저 안내해 드립니다.
               </span>

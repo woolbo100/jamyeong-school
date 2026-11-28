@@ -253,7 +253,7 @@ export default function AiBrandingMasterCoursePage() {
                     {card.title}
                   </h3>
 
-                  <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-light break-keep">
+                  <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
                     {card.description}
                   </p>
                 </div>
@@ -327,7 +327,7 @@ export default function AiBrandingMasterCoursePage() {
                         {item.tag}
                       </span>
                     </div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] break-keep">
                       {item.title}
                     </h3>
                     <p className="text-xs text-zinc-300 font-light leading-relaxed break-keep">
@@ -367,7 +367,7 @@ export default function AiBrandingMasterCoursePage() {
                     </div>
 
                     <div>
-                      <h3 className="text-lg font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors">
+                      <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors">
                         {service.title}
                       </h3>
                       <p className="text-xs text-[#B89B6A] font-medium">
@@ -375,7 +375,7 @@ export default function AiBrandingMasterCoursePage() {
                       </p>
                     </div>
 
-                    <p className="text-xs text-zinc-400 font-light leading-relaxed break-keep">
+                    <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
                       {service.description}
                     </p>
                   </div>
@@ -444,7 +444,7 @@ export default function AiBrandingMasterCoursePage() {
                     </span>
                     <span className="text-2xl">{step.icon}</span>
                   </div>
-                  <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors break-keep">
                     {step.title}
                   </h3>
                   <p className="text-xs text-zinc-300 font-light leading-relaxed break-keep">
@@ -509,7 +509,7 @@ export default function AiBrandingMasterCoursePage() {
                       STEP {ps.step}
                     </span>
                   </div>
-                  <h3 className="text-base font-bold text-[#FAF7F2]">{ps.title}</h3>
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">{ps.title}</h3>
                   <p className="text-xs font-medium text-[#E6C99B] break-keep">{ps.desc}</p>
                 </div>
                 <p className="text-xs text-zinc-400 font-light leading-relaxed border-t border-white/5 pt-3 break-keep">
@@ -549,7 +549,7 @@ export default function AiBrandingMasterCoursePage() {
                     <span className="text-xs font-mono font-bold px-2.5 py-1 rounded bg-[#B89B6A]/15 text-[#E6C99B] border border-[#B89B6A]/30">
                       {module.moduleNumber}
                     </span>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2]">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">
                       {module.title}
                     </h3>
                   </div>
@@ -575,7 +575,7 @@ export default function AiBrandingMasterCoursePage() {
           </div>
 
           <div className="p-4 rounded-2xl bg-[#12100E] border border-white/5 text-center space-y-1">
-            <p className="text-xs text-zinc-400 font-light leading-relaxed break-keep">
+            <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
               ※ 이 교육은 복잡한 웹 개발이나 결제 API 프로그래밍을 처음부터 배우는 과정이 아니며, 이미 제공되는 다양한 온라인 도구를 활용해 디지털 상품 판매 시스템이 어떻게 구성되고 작동하는지 이해하는 실무 중심 교육입니다.
             </p>
             <p className="text-[11px] text-zinc-500 font-light">
@@ -620,10 +620,10 @@ export default function AiBrandingMasterCoursePage() {
                     </span>
                   </div>
 
-                  <h3 className="text-base font-bold text-[#FAF7F2] break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] break-keep">
                     {cs.title}
                   </h3>
-                  <p className="text-xs text-zinc-400 font-light leading-relaxed break-keep">
+                  <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
                     {cs.desc}
                   </p>
                 </div>
@@ -669,8 +669,8 @@ export default function AiBrandingMasterCoursePage() {
                 <span className="text-2xl font-black font-mono text-[#B89B6A]">
                   {asset.number}
                 </span>
-                <h3 className="text-base font-bold text-[#FAF7F2]">{asset.title}</h3>
-                <p className="text-xs text-zinc-400 font-light leading-relaxed break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">{asset.title}</h3>
+                <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
                   {asset.desc}
                 </p>
               </div>
@@ -711,7 +711,7 @@ export default function AiBrandingMasterCoursePage() {
                 <span className="text-xs font-mono font-bold text-[#B89B6A]">
                   STEP {st.step}
                 </span>
-                <h4 className="text-sm font-bold text-[#FAF7F2]">{st.title}</h4>
+                <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2]">{st.title}</h4>
                 <p className="text-xs text-zinc-400 font-light">{st.desc}</p>
               </div>
             ))}
@@ -825,7 +825,7 @@ export default function AiBrandingMasterCoursePage() {
                     <CareerIcon type={card.iconType} />
                   </div>
                 </div>
-                <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors break-keep">
                   {card.title}
                 </h3>
                 <p className="text-xs sm:text-sm text-zinc-400 font-light leading-relaxed break-keep">
@@ -931,10 +931,10 @@ export default function AiBrandingMasterCoursePage() {
                     </span>
                   </div>
 
-                  <h3 className="text-lg font-bold text-[#FAF7F2] break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] break-keep">
                     {slot.title}
                   </h3>
-                  <p className="text-xs text-zinc-400 font-light leading-relaxed break-keep">
+                  <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
                     {slot.desc}
                   </p>
                 </div>
@@ -974,7 +974,7 @@ export default function AiBrandingMasterCoursePage() {
                     {item.title}
                   </h3>
                 </div>
-                <p className="text-xs text-zinc-400 font-light pl-3.5 leading-relaxed break-keep">
+                <p className="text-base text-zinc-300 font-light pl-3.5 leading-[1.75] break-keep">
                   {item.desc}
                 </p>
               </div>

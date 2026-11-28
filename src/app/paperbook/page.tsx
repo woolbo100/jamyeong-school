@@ -270,7 +270,7 @@ export default function PaperbookPage() {
                       <span className="w-1.5 h-1.5 rounded-full bg-[#C6A66B]" />
                       {pt.title}
                     </span>
-                    <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       {pt.desc}
                     </p>
                   </div>
@@ -301,7 +301,7 @@ export default function PaperbookPage() {
 
             {/* 하단 강조 박스 */}
             <div className="p-7 md:p-9 rounded-2xl bg-gradient-to-b from-[#1C1510] to-[#120E0C] border border-[#3E3024] text-center shadow-lg max-w-2xl mx-auto">
-              <p className="text-base sm:text-lg font-bold text-[#D6C6A8] leading-relaxed break-keep">
+              <p className="text-lg md:text-xl font-bold text-[#D6C6A8] leading-relaxed break-keep">
                 {FIRST_HOOK_SECTION.highlightQuote}
               </p>
             </div>
@@ -344,7 +344,7 @@ export default function PaperbookPage() {
               <div className="pt-2">
                 <div className="p-6 sm:p-7 rounded-2xl bg-gradient-to-r from-[#211A14] via-[#1B140F] to-[#211A14] border border-[#48372A] shadow-md max-w-2xl mx-auto text-center">
                   <span className="text-xl sm:text-2xl block mb-2 opacity-80">📖</span>
-                  <p className="text-base sm:text-lg font-bold text-[#D6C6A8] leading-relaxed break-keep font-serif">
+                  <p className="text-lg md:text-xl font-bold text-[#D6C6A8] leading-relaxed break-keep font-serif">
                     “{LIFE_STORY_SECTION.quote}”
                   </p>
                 </div>
@@ -377,13 +377,13 @@ export default function PaperbookPage() {
                           {card.icon}
                         </span>
                       </div>
-                      <h4 className="text-lg font-bold text-[#FAF7F2] leading-snug break-keep">
+                      <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2] leading-snug break-keep">
                         {card.title}
                       </h4>
                       <p className="text-xs sm:text-sm text-[#D6C6A8] font-semibold leading-relaxed break-keep">
                         “{card.quote}”
                       </p>
-                      <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep pt-1">
+                      <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep pt-1">
                         {card.description}
                       </p>
                     </div>
@@ -430,10 +430,10 @@ export default function PaperbookPage() {
                         {item.tag}
                       </span>
                     </div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-2.5 break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2.5 break-keep">
                       {item.title}
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       {item.description}
                     </p>
                   </div>
@@ -508,10 +508,10 @@ export default function PaperbookPage() {
                         {item.icon}
                       </div>
                     </div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-2 break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2 break-keep">
                       {item.title}
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep mb-4">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep mb-4">
                       {item.description}
                     </p>
                   </div>
@@ -624,7 +624,7 @@ export default function PaperbookPage() {
                     <h3 className="text-sm sm:text-base font-bold text-[#FAF7F2] mb-2 break-keep">
                       {card.title}
                     </h3>
-                    <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       {card.description}
                     </p>
                   </div>
@@ -734,7 +734,7 @@ export default function PaperbookPage() {
                         {item.title}
                       </h3>
                     </div>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep pl-0.5">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep pl-0.5">
                       {item.description}
                     </p>
                   </div>
@@ -764,7 +764,7 @@ export default function PaperbookPage() {
               <h2 className="text-2xl sm:text-4xl font-bold text-[#FAF7F2] mb-3 break-keep">
                 총 3~4시간 집중 실습 타임테이블
               </h2>
-              <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+              <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                 {TIME_SCHEDULE_NOTICE}
               </p>
             </div>
@@ -825,10 +825,10 @@ export default function PaperbookPage() {
                     <span className="text-xs text-[#C6A66B] font-bold block mb-1.5">
                       {kit.code}
                     </span>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-2 break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2 break-keep">
                       {kit.title}
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       {kit.description}
                     </p>
                   </div>
@@ -1018,7 +1018,7 @@ export default function PaperbookPage() {
                   <div className="text-sm sm:text-base font-bold text-[#FAF7F2]">
                     {PAPERBOOK_CLASS_CONFIG.duration}
                   </div>
-                  <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     수업에서는 첫 종이책 기획부터 편집, 표지, POD 등록 준비까지 전 과정을 실습합니다.
                   </p>
                 </div>

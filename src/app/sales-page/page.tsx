@@ -282,8 +282,8 @@ export default function SalesPageDesignPage() {
               >
                 <div>
                   <span className="text-xs font-mono font-bold text-[#C6A66B] mb-1 block">{card.num}</span>
-                  <h3 className="text-sm font-bold text-[#EDE6DC] mb-1">{card.title}</h3>
-                  <p className="text-xs text-[#A8988B] leading-relaxed break-keep">{card.desc}</p>
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-1">{card.title}</h3>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">{card.desc}</p>
                 </div>
               </div>
             ))}
@@ -356,7 +356,7 @@ export default function SalesPageDesignPage() {
                   {item.q}
                 </span>
                 <h3 className="text-sm sm:text-base font-bold text-[#EDE6DC] mt-2 mb-1.5">{item.title}</h3>
-                <p className="text-xs text-[#A8988B] leading-relaxed">{item.desc}</p>
+                <p className="text-base text-[#A8988B] leading-[1.75]">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -471,8 +471,8 @@ export default function SalesPageDesignPage() {
                       {pst.name}
                     </span>
                   </div>
-                  <h3 className="text-sm font-bold text-[#EDE6DC] mb-1">{pst.title}</h3>
-                  <p className="text-xs text-[#A8988B] leading-relaxed break-keep">{pst.desc}</p>
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-1">{pst.title}</h3>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">{pst.desc}</p>
                 </div>
               </div>
             ))}
@@ -511,7 +511,7 @@ export default function SalesPageDesignPage() {
                 <span className="w-7 h-7 rounded-lg bg-[#8E6D38]/20 text-[#C6A66B] text-xs font-bold flex items-center justify-center">
                   01
                 </span>
-                <h3 className="text-base sm:text-lg font-bold text-[#EDE6DC]">제품 상세컷</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">제품 상세컷</h3>
               </div>
               <ul className="space-y-1.5 text-xs sm:text-sm text-[#A8988B]">
                 <li>• 브랜드 톤이 일관되게 유지되는 스튜디오 제품 이미지</li>
@@ -527,7 +527,7 @@ export default function SalesPageDesignPage() {
                 <span className="w-7 h-7 rounded-lg bg-[#8E6D38]/20 text-[#C6A66B] text-xs font-bold flex items-center justify-center">
                   02
                 </span>
-                <h3 className="text-base sm:text-lg font-bold text-[#EDE6DC]">설명형 컷 / 4컷 만화형 컷</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">설명형 컷 / 4컷 만화형 컷</h3>
               </div>
               <ul className="space-y-1.5 text-xs sm:text-sm text-[#A8988B]">
                 <li>• 복잡한 사용 방법을 한눈에 이해시키는 인포그래픽 컷</li>
@@ -543,7 +543,7 @@ export default function SalesPageDesignPage() {
                 <span className="w-7 h-7 rounded-lg bg-[#8E6D38]/20 text-[#C6A66B] text-xs font-bold flex items-center justify-center">
                   03
                 </span>
-                <h3 className="text-base sm:text-lg font-bold text-[#EDE6DC]">간단한 브랜드 영상</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">간단한 브랜드 영상</h3>
               </div>
               <ul className="space-y-1.5 text-xs sm:text-sm text-[#A8988B]">
                 <li>• 브랜드의 철학과 감성을 전하는 10~15초 인트로 무드 영상</li>
@@ -559,7 +559,7 @@ export default function SalesPageDesignPage() {
                 <span className="w-7 h-7 rounded-lg bg-[#8E6D38]/20 text-[#C6A66B] text-xs font-bold flex items-center justify-center">
                   04
                 </span>
-                <h3 className="text-base sm:text-lg font-bold text-[#EDE6DC]">펀딩형 GIF 소스</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">펀딩형 GIF 소스</h3>
               </div>
               <ul className="space-y-1.5 text-xs sm:text-sm text-[#A8988B]">
                 <li>• 달성률, 숫자 상승, 성과 확대를 생생히 보여주는 모션 GIF</li>
@@ -609,8 +609,8 @@ export default function SalesPageDesignPage() {
             ].map((tmpl, idx) => (
               <div key={idx} className="bg-[#14100E] border border-[#2A211B] p-4 rounded-xl">
                 <span className="text-xs font-mono font-bold text-[#C6A66B] block mb-1">LAYOUT 0{idx + 1}</span>
-                <h3 className="text-sm font-bold text-[#EDE6DC] mb-1">{tmpl.title}</h3>
-                <p className="text-xs text-[#A8988B] leading-relaxed">{tmpl.desc}</p>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-1">{tmpl.title}</h3>
+                <p className="text-base text-[#A8988B] leading-[1.75]">{tmpl.desc}</p>
               </div>
             ))}
           </div>
@@ -651,8 +651,8 @@ export default function SalesPageDesignPage() {
             ].map((flw, idx) => (
               <div key={idx} className="bg-[#14100E] border border-[#2A211B] p-4 rounded-xl">
                 <span className="text-xs font-mono font-bold text-[#C6A66B] block mb-1">FLOW {flw.num}</span>
-                <h3 className="text-sm font-bold text-[#EDE6DC] mb-1">{flw.title}</h3>
-                <p className="text-xs text-[#A8988B] leading-relaxed">{flw.desc}</p>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-1">{flw.title}</h3>
+                <p className="text-base text-[#A8988B] leading-[1.75]">{flw.desc}</p>
               </div>
             ))}
           </div>
@@ -755,7 +755,7 @@ export default function SalesPageDesignPage() {
           </div>
 
           <div className="text-center max-w-xl mx-auto">
-            <p className="text-base sm:text-lg font-bold text-[#EDE6DC]">
+            <p className="text-lg md:text-xl font-bold text-[#EDE6DC]">
               &ldquo;한 번의 수업으로 끝나는 것이 아니라, 다음 상품에도 적용할 수 있는 제작 시스템을 배웁니다.&rdquo;
             </p>
           </div>
@@ -931,7 +931,7 @@ export default function SalesPageDesignPage() {
                     {curri.part}
                   </span>
                   <div>
-                    <h3 className="text-base font-bold text-[#EDE6DC]">{curri.title}</h3>
+                    <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{curri.title}</h3>
                     <p className="text-xs text-[#A8988B] mt-0.5">{curri.desc}</p>
                   </div>
                 </div>
@@ -990,7 +990,7 @@ export default function SalesPageDesignPage() {
                 <div>
                   <span className="text-xs font-bold text-[#C6A66B] block mb-2">KIT 0{idx + 1}</span>
                   <h3 className="text-sm sm:text-base font-bold text-[#EDE6DC] mb-2">{kit.title}</h3>
-                  <p className="text-xs text-[#A8988B] leading-relaxed">{kit.desc}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75]">{kit.desc}</p>
                 </div>
                 <div className="mt-4 pt-3 border-t border-[#2A211B] text-[11px] text-[#8E6D38] font-medium">
                   수강 시 제공 예정
@@ -1101,7 +1101,7 @@ export default function SalesPageDesignPage() {
                 </div>
                 <div className="flex items-start gap-3 pl-0 sm:pl-6">
                   <span className="text-sm font-bold text-[#A8988B] font-mono hidden sm:inline">A.</span>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">{faq.a}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">{faq.a}</p>
                 </div>
               </div>
             ))}
@@ -1132,7 +1132,7 @@ export default function SalesPageDesignPage() {
           <div className="bg-[#14100E] border border-[#2A211B] p-6 sm:p-8 rounded-2xl shadow-xl max-w-md mx-auto">
             <div className="text-center mb-6">
               <span className="text-xs text-[#8C7A6B] block">모집 상태</span>
-              <span className="text-lg font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
+              <span className="text-lg md:text-xl font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
               <span className="text-xs text-[#A8988B] block mt-1">
                 일정과 세부 사항이 확정되면 가장 먼저 안내해 드립니다.
               </span>

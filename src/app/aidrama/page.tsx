@@ -134,10 +134,10 @@ export default function AidramaPage() {
 
               {/* 3) 강의 설명 (초보자 진입장벽 완화) */}
               <div className="space-y-2">
-                <p className="text-base sm:text-lg font-bold text-[#8E6D38] leading-snug break-keep">
+                <p className="text-lg md:text-xl font-bold text-[#8E6D38] leading-snug break-keep">
                   배우 섭외도, 직접 촬영도 없이.
                 </p>
-                <p className="text-sm sm:text-base text-[#4A3F35] leading-relaxed break-keep">
+                <p className="text-base md:text-lg text-[#4A3F35] leading-[1.8] break-keep">
                   AI가 처음이어도, 영상 제작이 처음이어도 괜찮습니다. <br className="hidden sm:inline" />
                   제공되는 대본 템플릿과 전용 프롬프트 스킬을 활용해, 이야기 기획부터 이미지·영상 제작, 편집과 유튜브 업로드까지 함께 따라갑니다.
                 </p>
@@ -262,10 +262,10 @@ export default function AidramaPage() {
                     <span className="inline-block px-3 py-1 rounded-full bg-[#241C17]/90 border border-[#4D3A2B] text-[11px] font-bold text-[#D6C6A8] mb-2">
                       [9:16 쇼츠 대표 영상]
                     </span>
-                    <h2 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-1.5 break-keep">
+                    <h2 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1.5 break-keep">
                       AI 1분 숏드라마 대표 완성작
                     </h2>
-                    <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                    <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                       스마트폰 숏폼(쇼츠·릴스) 9:16 최적화 <br />
                       웹소설 도파민 서사 1분 완성 영상 (mp4)
                     </p>
@@ -331,10 +331,10 @@ export default function AidramaPage() {
                         </svg>
                       </div>
                     </div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-1.5 break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1.5 break-keep">
                       이야기·대본 만들기
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       템플릿에 소재와 인물 정보를 넣어 이야기의 뼈대를 잡습니다.
                     </p>
                   </div>
@@ -360,10 +360,10 @@ export default function AidramaPage() {
                         </svg>
                       </div>
                     </div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-1.5 break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1.5 break-keep">
                       캐릭터·장면 설계
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       인물과 배경의 분위기를 정하고 장면별 이미지를 준비합니다.
                     </p>
                   </div>
@@ -389,10 +389,10 @@ export default function AidramaPage() {
                         </svg>
                       </div>
                     </div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-1.5 break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1.5 break-keep">
                       영상·음성 제작
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       장면 이미지를 영상으로 만들고 대사와 소리를 준비합니다.
                     </p>
                   </div>
@@ -421,10 +421,10 @@ export default function AidramaPage() {
                         </svg>
                       </div>
                     </div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-1.5 break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1.5 break-keep">
                       편집·완성
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       클립을 연결하고 자막·음악을 더해 완성합니다.
                     </p>
                   </div>
@@ -450,10 +450,10 @@ export default function AidramaPage() {
                         </svg>
                       </div>
                     </div>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-1.5 break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1.5 break-keep">
                       유튜브 업로드
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       세로 화면과 제목·설명을 확인하고 채널에 업로드합니다.
                     </p>
                   </div>
@@ -502,7 +502,7 @@ export default function AidramaPage() {
                       Zoom 실시간 제작 수업
                     </h4>
                   </div>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     강사의 화면을 보며 단계별로 함께 실습합니다.
                   </p>
                 </div>
@@ -523,7 +523,7 @@ export default function AidramaPage() {
                       빈칸부터 시작하지 않는 전용 프롬프트 스킬
                     </h4>
                   </div>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     소재와 인물 정보를 입력해 대본·장면별 프롬프트 초안을 만들고, 내 작품에 맞게 수정하며 활용하는 원본 파일을 제공합니다.
                   </p>
                 </div>
@@ -544,7 +544,7 @@ export default function AidramaPage() {
                       대본 템플릿과 연출 가이드
                     </h4>
                   </div>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     클리셰 대본 3종과 타임코드·카메라 무빙 자료
                   </p>
                 </div>
@@ -565,7 +565,7 @@ export default function AidramaPage() {
                       수강 후 질문 공간
                     </h4>
                   </div>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     다음 작품을 만들며 궁금한 점을 나누는 수강생 오픈채팅방
                   </p>
                 </div>
@@ -596,32 +596,32 @@ export default function AidramaPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="p-5 rounded-2xl bg-[#14100E] border border-[#2A211B] hover:border-[#C6A66B]/40 transition-colors">
               <span className="text-2xl mb-3 block">🏢</span>
-              <h3 className="text-sm font-bold text-[#FAF7F2] mb-1.5">1인 기업 & 브랜드 대표님</h3>
-              <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+              <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1.5">1인 기업 & 브랜드 대표님</h3>
+              <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                 내 브랜드나 상품을 바이럴할 숏폼 영상 콘텐츠가 절실한 대표님
               </p>
             </div>
 
             <div className="p-5 rounded-2xl bg-[#14100E] border border-[#2A211B] hover:border-[#C6A66B]/40 transition-colors">
               <span className="text-2xl mb-3 block">🎬</span>
-              <h3 className="text-sm font-bold text-[#FAF7F2] mb-1.5">AI 영상 입문 희망자</h3>
-              <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+              <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1.5">AI 영상 입문 희망자</h3>
+              <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                 숏드라마를 만들고 싶지만 비싼 툴과 복잡한 프롬프트로 망설였던 분
               </p>
             </div>
 
             <div className="p-5 rounded-2xl bg-[#14100E] border border-[#2A211B] hover:border-[#C6A66B]/40 transition-colors">
               <span className="text-2xl mb-3 block">💡</span>
-              <h3 className="text-sm font-bold text-[#FAF7F2] mb-1.5">스토리·아이디어 창작자</h3>
-              <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+              <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1.5">스토리·아이디어 창작자</h3>
+              <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                 영상 편집 기술은 몰라도 번뜩이는 이야기 아이디어를 영상화하고 싶은 분
               </p>
             </div>
 
             <div className="p-5 rounded-2xl bg-[#14100E] border border-[#2A211B] hover:border-[#C6A66B]/40 transition-colors">
               <span className="text-2xl mb-3 block">🚀</span>
-              <h3 className="text-sm font-bold text-[#FAF7F2] mb-1.5">새로운 수익 파이프라인 탐색자</h3>
-              <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+              <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1.5">새로운 수익 파이프라인 탐색자</h3>
+              <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                 AI 영상 창작 프로세스를 습득해 SNS 수익화 기회를 찾고 계신 분
               </p>
             </div>
@@ -652,8 +652,8 @@ export default function AidramaPage() {
             <div className="p-6 md:p-7 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
               <div>
                 <span className="text-xs font-bold text-[#C6A66B] mb-2 block">장벽 01</span>
-                <h3 className="text-lg font-bold text-[#FAF7F2] mb-3">비용 폭탄 & 툴 피로</h3>
-                <p className="text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3">비용 폭탄 & 툴 피로</h3>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   영상 툴, 음성 툴, 이미지 툴… 사이트마다 가입하고 결제하느라 정작 영상은 손도 못 대고 지치셨나요?
                 </p>
               </div>
@@ -662,8 +662,8 @@ export default function AidramaPage() {
             <div className="p-6 md:p-7 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
               <div>
                 <span className="text-xs font-bold text-[#C6A66B] mb-2 block">장벽 02</span>
-                <h3 className="text-lg font-bold text-[#FAF7F2] mb-3">일관성 붕괴</h3>
-                <p className="text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3">일관성 붕괴</h3>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   컷마다 주인공 얼굴과 옷이 제각각 바뀌고, 로봇처럼 어색한 움직임에 소중한 크레딧만 날리셨나요?
                 </p>
               </div>
@@ -672,8 +672,8 @@ export default function AidramaPage() {
             <div className="p-6 md:p-7 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
               <div>
                 <span className="text-xs font-bold text-[#C6A66B] mb-2 block">장벽 03</span>
-                <h3 className="text-lg font-bold text-[#FAF7F2] mb-3">지루한 서사</h3>
-                <p className="text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3">지루한 서사</h3>
+                <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                   화질은 그럴듯한데 시청자가 3초 만에 넘겨버려 조회수가 0에 머무는 허탈함을 겪으셨나요?
                 </p>
               </div>
@@ -784,7 +784,7 @@ export default function AidramaPage() {
                   <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider">
                     REAL VOICES
                   </span>
-                  <h4 className="text-base sm:text-lg font-bold text-[#FAF7F2] mt-1">
+                  <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2] mt-1">
                     수강생이 직접 남긴 한 줄 후기
                   </h4>
                 </div>
@@ -1017,7 +1017,7 @@ export default function AidramaPage() {
                   </span>
                   <div>
                     <span className="text-xs text-[#C6A66B] font-bold">[핵심 실전 스킬 · 평생 소장]</span>
-                    <h3 className="text-base font-bold text-[#FAF7F2] mb-1">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1">
                       자명스쿨 '1분 숏드라마 올인원 AI 프롬프트 스킬' 원본
                     </h3>
                     <p className="text-xs text-[#8F7D6E] leading-relaxed">
@@ -1053,7 +1053,7 @@ export default function AidramaPage() {
               </span>
               <div>
                 <span className="text-xs text-[#C6A66B] font-bold">[실전 템플릿]</span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-1">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1">
                   단어만 바꾸면 완성되는 '도파민 클리셰 대본 3대 템플릿'
                 </h3>
                 <p className="text-xs text-[#8F7D6E] leading-relaxed">
@@ -1068,7 +1068,7 @@ export default function AidramaPage() {
               </span>
               <div>
                 <span className="text-xs text-[#C6A66B] font-bold">[연출 가이드]</span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-1">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1">
                   타임코드 컷 연출 & 카메라 무빙 분석표
                 </h3>
                 <p className="text-xs text-[#8F7D6E] leading-relaxed">
@@ -1083,7 +1083,7 @@ export default function AidramaPage() {
               </span>
               <div>
                 <span className="text-xs text-[#C6A66B] font-bold">[애프터 케어]</span>
-                <h3 className="text-base font-bold text-[#FAF7F2] mb-1">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-1">
                   수업 종료 후 전용 질의응답 오픈채팅방 케어
                 </h3>
                 <p className="text-xs text-[#8F7D6E] leading-relaxed">
@@ -1256,9 +1256,9 @@ export default function AidramaPage() {
             <div className="p-6 rounded-2xl bg-[#16120F] border border-[#2C221B]">
               <div className="flex items-center gap-2 mb-2">
                 <span className="text-base">💻</span>
-                <strong className="text-sm font-bold text-[#EDE6DC]">기기 환경</strong>
+                <strong className="text-lg md:text-xl font-bold text-[#EDE6DC]">기기 환경</strong>
               </div>
-              <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed">
+              <p className="text-base text-[#A8988B] leading-[1.75]">
                 크롬 브라우저 구동이 가능한 노트북 또는 데스크톱 PC (복잡한 유료 프로그램 설치는 전혀 필요 없습니다).
               </p>
             </div>
@@ -1266,9 +1266,9 @@ export default function AidramaPage() {
             <div className="p-6 rounded-2xl bg-[#16120F] border border-[#2C221B]">
               <div className="flex items-center gap-2 mb-2">
                 <span className="text-base">🔑</span>
-                <strong className="text-sm font-bold text-[#EDE6DC]">사전 계정</strong>
+                <strong className="text-lg md:text-xl font-bold text-[#EDE6DC]">사전 계정</strong>
               </div>
-              <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed">
+              <p className="text-base text-[#A8988B] leading-[1.75]">
                 구글 계정 및 수업에서 안내드리는 도구의 기본 무료 회원가입 [확정 필요].
               </p>
             </div>
@@ -1276,9 +1276,9 @@ export default function AidramaPage() {
             <div className="p-6 rounded-2xl bg-[#16120F] border border-[#2C221B]">
               <div className="flex items-center gap-2 mb-2">
                 <span className="text-base">💳</span>
-                <strong className="text-sm font-bold text-[#EDE6DC]">추가 비용 (툴 구독료)</strong>
+                <strong className="text-lg md:text-xl font-bold text-[#EDE6DC]">추가 비용 (툴 구독료)</strong>
               </div>
-              <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed">
+              <p className="text-base text-[#A8988B] leading-[1.75]">
                 수업 실습은 무료 제공 크레딧 범위 내에서 충분히 1편을 완성할 수 있도록 효율적으로 진행됩니다.
               </p>
             </div>
@@ -1286,9 +1286,9 @@ export default function AidramaPage() {
             <div className="p-6 rounded-2xl bg-[#16120F] border border-[#2C221B]">
               <div className="flex items-center gap-2 mb-2">
                 <span className="text-base">🌱</span>
-                <strong className="text-sm font-bold text-[#EDE6DC]">수강 난이도</strong>
+                <strong className="text-lg md:text-xl font-bold text-[#EDE6DC]">수강 난이도</strong>
               </div>
-              <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed">
+              <p className="text-base text-[#A8988B] leading-[1.75]">
                 코딩이나 영상 편집 경험이 전무한 초보자분들도 그대로 따라 하실 수 있는 왕초보 눈높이 수업입니다.
               </p>
             </div>
@@ -1315,7 +1315,7 @@ export default function AidramaPage() {
 
             <div className="space-y-4">
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>영상 편집이나 컴퓨터를 잘 모르는 왕초보도 정말 가능한가요?</span>
                 </h4>
@@ -1325,7 +1325,7 @@ export default function AidramaPage() {
               </div>
 
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>1Day(3~4시간) 수업 안에 진짜로 1편이 완성되나요?</span>
                 </h4>
@@ -1335,7 +1335,7 @@ export default function AidramaPage() {
               </div>
 
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>도구 결제 비용(구독료)이 별도로 필요한가요?</span>
                 </h4>
@@ -1345,7 +1345,7 @@ export default function AidramaPage() {
               </div>
 
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>수업 녹화본(다시보기)을 제공하나요?</span>
                 </h4>
@@ -1355,7 +1355,7 @@ export default function AidramaPage() {
               </div>
 
               <div className="p-6 md:p-7 rounded-2xl bg-white border border-[#E8DFD3] shadow-xs">
-                <h4 className="text-base sm:text-lg font-bold text-[#2E2723] mb-2 flex items-start gap-2">
+                <h4 className="text-lg md:text-xl font-bold text-[#2E2723] mb-2 flex items-start gap-2">
                   <span className="text-[#8E6D38]">Q.</span>
                   <span>취소 및 환불 기준은 어떻게 되나요?</span>
                 </h4>

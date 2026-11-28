@@ -132,7 +132,7 @@ export default function TarotClassPage() {
               </h1>
 
               {/* 설명 */}
-              <p className="text-sm sm:text-base text-[#4A3F35] leading-relaxed break-keep">
+              <p className="text-base md:text-lg text-[#4A3F35] leading-[1.8] break-keep">
                 AI로 내 취향의 타로카드를 만들고,{" "}
                 <br className="hidden sm:inline" />
                 카드를 선택하면 해석이 펼쳐지는 나만의 사이트에 적용합니다.{" "}
@@ -446,7 +446,7 @@ export default function TarotClassPage() {
                   <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] leading-snug break-keep">
                     {card.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {card.description}
                   </p>
                 </div>
@@ -508,7 +508,7 @@ export default function TarotClassPage() {
                     {card.title}
                   </h3>
                 </div>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {card.description}
                 </p>
               </div>
@@ -607,7 +607,7 @@ export default function TarotClassPage() {
                   <h3 className="text-lg sm:text-xl font-extrabold text-[#FAF7F2] break-keep">
                     {card.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     {card.description}
                   </p>
                 </div>
@@ -660,7 +660,7 @@ export default function TarotClassPage() {
                 <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep">
                   {item.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {item.description}
                 </p>
               </div>
@@ -1018,7 +1018,7 @@ export default function TarotClassPage() {
 
             {/* 보조 설명 */}
             <div className="p-4 rounded-xl bg-[#130F0C] border border-[#281F19] text-center">
-              <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+              <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                 ※ 카드 이미지 제작에 사용하는 AI 도구, 개인 도메인, 유료 호스팅 등은 사용하는 환경에 따라 별도일 수 있습니다.
               </p>
             </div>
@@ -1055,7 +1055,7 @@ export default function TarotClassPage() {
                 <h3 className="text-lg font-extrabold text-[#FAF7F2] break-keep">
                   {kit.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {kit.description}
                 </p>
               </div>
@@ -1107,7 +1107,7 @@ export default function TarotClassPage() {
                     <h3 className="text-base font-extrabold text-[#FAF7F2] break-keep">
                       {item.title}
                     </h3>
-                    <p className="text-xs text-[#A8988B] leading-relaxed break-keep">
+                    <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                       {item.description}
                     </p>
                   </div>
@@ -1203,7 +1203,7 @@ export default function TarotClassPage() {
                 <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep">
                   {idea.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   {idea.description}
                 </p>
               </div>

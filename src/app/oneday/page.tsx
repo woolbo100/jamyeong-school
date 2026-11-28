@@ -142,7 +142,7 @@ export default function OnedayPage() {
                   )}
 
                   {/* 설명 */}
-                  <p className="text-sm text-[#5C4C40] leading-relaxed mb-6 font-normal break-keep min-h-[64px]">
+                  <p className="text-base text-[#5C4C40] leading-[1.75] mb-6 font-normal break-keep min-h-[64px]">
                     {item.description}
                   </p>
 

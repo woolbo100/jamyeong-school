@@ -264,7 +264,7 @@ export default function VisionBoardMindMoviePage() {
               <div className="p-6 flex-1 flex flex-col justify-between">
                 <div>
                   <span className="text-xs font-mono text-[#C6A66B]">01. RESULT</span>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mt-1">나만의 디지털 비전보드</h3>
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">나만의 디지털 비전보드</h3>
                   <p className="text-xs text-[#8C7A6B] font-mono mt-0.5">MY PERSONAL VISION BOARD</p>
                   <p className="text-sm text-[#A8988B] mt-3 leading-relaxed break-keep">
                     일과 경제적 목표, 관계, 건강, 자기성장, 라이프스타일 등 자신이 원하는 삶의 모습을 하나의 조화로운 비전보드로 구성합니다.
@@ -288,7 +288,7 @@ export default function VisionBoardMindMoviePage() {
               <div className="p-6 flex-1 flex flex-col justify-between">
                 <div>
                   <span className="text-xs font-mono text-[#E0A96D]">02. RESULT</span>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mt-1">미래의 나를 만나는 이미지</h3>
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">미래의 나를 만나는 이미지</h3>
                   <p className="text-xs text-[#8C7A6B] font-mono mt-0.5">MY FUTURE SELF</p>
                   <p className="text-sm text-[#A8988B] mt-3 leading-relaxed break-keep">
                     AI 이미지 생성 기술을 활용하여 자신이 원하는 미래의 환경과 라이프스타일, 깊이 있게 성장한 자신의 모습을 아름답게 시각화합니다.
@@ -312,7 +312,7 @@ export default function VisionBoardMindMoviePage() {
               <div className="p-6 flex-1 flex flex-col justify-between">
                 <div>
                   <span className="text-xs font-mono text-[#C6A66B]">03. RESULT</span>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mt-1">나만의 마인드무비</h3>
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">나만의 마인드무비</h3>
                   <p className="text-xs text-[#8C7A6B] font-mono mt-0.5">MY PERSONAL MIND MOVIE</p>
                   <p className="text-sm text-[#A8988B] mt-3 leading-relaxed break-keep">
                     미래 이미지와 긍정확언, 음악, 내레이션을 결합하여 자신의 삶의 방향과 목표를 매일 마음에 새길 수 있는 감성 영상으로 완성합니다.
@@ -446,22 +446,22 @@ export default function VisionBoardMindMoviePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="p-6 rounded-2xl bg-[#14100E] border border-[#2A211B]">
               <span className="text-xs font-bold text-[#C6A66B]">CONCEPT 01</span>
-              <h4 className="text-base font-bold text-[#EDE6DC] mt-1">풍요로운 나의 삶</h4>
-              <p className="text-xs text-[#A8988B] mt-2 leading-relaxed break-keep">
+              <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">풍요로운 나의 삶</h4>
+              <p className="text-base text-[#A8988B] mt-2 leading-[1.75] leading-relaxed break-keep">
                 경제적 안정과 시간의 자유, 자신이 원하는 일과 삶의 균형을 표현하는 비전
               </p>
             </div>
             <div className="p-6 rounded-2xl bg-[#14100E] border border-[#2A211B]">
               <span className="text-xs font-bold text-[#E0A96D]">CONCEPT 02</span>
-              <h4 className="text-base font-bold text-[#EDE6DC] mt-1">나를 사랑하는 일상</h4>
-              <p className="text-xs text-[#A8988B] mt-2 leading-relaxed break-keep">
+              <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">나를 사랑하는 일상</h4>
+              <p className="text-base text-[#A8988B] mt-2 leading-[1.75] leading-relaxed break-keep">
                 자기수용과 건강한 마음, 감사와 여유가 있는 일상을 표현하는 비전
               </p>
             </div>
             <div className="p-6 rounded-2xl bg-[#14100E] border border-[#2A211B]">
               <span className="text-xs font-bold text-[#C6A66B]">CONCEPT 03</span>
-              <h4 className="text-base font-bold text-[#EDE6DC] mt-1">새로운 나의 시작</h4>
-              <p className="text-xs text-[#A8988B] mt-2 leading-relaxed break-keep">
+              <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">새로운 나의 시작</h4>
+              <p className="text-base text-[#A8988B] mt-2 leading-[1.75] leading-relaxed break-keep">
                 새로운 도전과 창작 활동, 성장한 미래 자아의 모습을 표현하는 비전
               </p>
             </div>
@@ -553,8 +553,8 @@ export default function VisionBoardMindMoviePage() {
                     <span className="text-xs font-mono text-[#C6A66B] font-bold">{item.num}</span>
                     <span className="text-[10px] text-[#8C7A6B] uppercase">{item.tag}</span>
                   </div>
-                  <h3 className="text-base font-bold text-[#EDE6DC]">{item.title}</h3>
-                  <p className="text-xs text-[#A8988B] mt-2 leading-relaxed break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{item.title}</h3>
+                  <p className="text-base text-[#A8988B] mt-2 leading-[1.75] leading-relaxed break-keep">
                     {item.desc}
                   </p>
                 </div>
@@ -658,8 +658,8 @@ export default function VisionBoardMindMoviePage() {
             ].map((item, idx) => (
               <div key={idx} className="p-5 rounded-2xl bg-[#1A1410] border border-[#2A211B]">
                 <span className="text-xs font-mono text-[#C6A66B] font-bold">STEP {item.step}</span>
-                <h4 className="text-sm font-bold text-[#EDE6DC] mt-1">{item.title}</h4>
-                <p className="text-xs text-[#A8988B] mt-2 leading-relaxed break-keep">{item.desc}</p>
+                <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">{item.title}</h4>
+                <p className="text-base text-[#A8988B] mt-2 leading-[1.75] leading-relaxed break-keep">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -689,7 +689,7 @@ export default function VisionBoardMindMoviePage() {
             <div className="p-6 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
               <div>
                 <span className="text-xs font-mono text-[#C6A66B] font-bold">STEP 01</span>
-                <h3 className="text-base font-bold text-[#EDE6DC] mt-1">원하는 미래 입력</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">원하는 미래 입력</h3>
                 <div className="mt-4 p-4 rounded-xl bg-[#1C1612] border border-[#2A211B] text-xs text-[#A8988B] leading-relaxed italic break-keep font-serif">
                   “자연이 보이는 아름다운 작업실에서 좋아하는 창작 활동을 하며 경제적으로 안정되고 여유로운 삶을 살고 싶어요.”
                 </div>
@@ -701,7 +701,7 @@ export default function VisionBoardMindMoviePage() {
             <div className="p-6 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
               <div>
                 <span className="text-xs font-mono text-[#E0A96D] font-bold">STEP 02</span>
-                <h3 className="text-base font-bold text-[#EDE6DC] mt-1">AI 비전 이미지 프롬프트 구조화</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">AI 비전 이미지 프롬프트 구조화</h3>
                 <ul className="mt-4 grid grid-cols-2 gap-2 text-xs text-[#EDE6DC]">
                   {[
                     "미래 자아의 모습",
@@ -728,7 +728,7 @@ export default function VisionBoardMindMoviePage() {
             <div className="p-6 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col justify-between">
               <div>
                 <span className="text-xs font-mono text-[#C6A66B] font-bold">STEP 03</span>
-                <h3 className="text-base font-bold text-[#EDE6DC] mt-1">RESULT</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">RESULT</h3>
                 <div className="mt-4 p-4 rounded-xl bg-[#1C1612] border border-[#C6A66B]/30 text-xs text-[#EDE6DC] leading-relaxed font-mono">
                   <p className="text-[#C6A66B] font-bold mb-1">[개인 맞춤형 미래 프롬프트]</p>
                   cinematic shot of a serene sunlit atelier overlooking a pine forest, peaceful creator sketching ideas, warm morning amber light, minimal wooden aesthetics, fulfilled expression, 8k resolution, quiet creation style --ar 16:9
@@ -814,7 +814,7 @@ export default function VisionBoardMindMoviePage() {
                 </div>
                 <div className="p-5">
                   <h4 className="text-sm sm:text-base font-bold text-[#EDE6DC]">{design.title}</h4>
-                  <p className="text-xs text-[#A8988B] mt-2 leading-relaxed break-keep">{design.desc}</p>
+                  <p className="text-base text-[#A8988B] mt-2 leading-[1.75] leading-relaxed break-keep">{design.desc}</p>
                 </div>
               </div>
             ))}
@@ -935,8 +935,8 @@ export default function VisionBoardMindMoviePage() {
               </div>
               <div className="aspect-video w-full mt-4 rounded-xl bg-gradient-to-br from-[#241A14] to-[#120E0C] border border-[#3A2D25] flex flex-col items-center justify-center text-center p-6">
                 <span className="text-4xl mb-2 text-[#C6A66B]">🎬</span>
-                <p className="text-sm font-bold text-[#EDE6DC]">16:9 가로형 감성 마인드무비</p>
-                <p className="text-xs text-[#A8988B] mt-1">Full HD / 4K 고화질 시네마틱 컷 & 긍정확언 자막</p>
+                <p className="text-lg md:text-xl font-bold text-[#EDE6DC]">16:9 가로형 감성 마인드무비</p>
+                <p className="text-base text-[#A8988B] mt-1 leading-[1.75]">Full HD / 4K 고화질 시네마틱 컷 & 긍정확언 자막</p>
                 <div className="mt-3 px-3 py-1 rounded-full bg-[#0D0B0A] text-[10px] text-[#C6A66B] border border-[#C6A66B]/30">
                   ✦ 가로형 영상 플레이어 슬롯
                 </div>
@@ -1031,8 +1031,8 @@ export default function VisionBoardMindMoviePage() {
                 </div>
                 <div className="p-5">
                   <span className="text-xs font-mono text-[#C6A66B] font-bold">{item.scene}</span>
-                  <h4 className="text-base font-bold text-[#EDE6DC] mt-1">{item.title}</h4>
-                  <p className="text-xs text-[#A8988B] mt-2 leading-relaxed break-keep">{item.desc}</p>
+                  <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">{item.title}</h4>
+                  <p className="text-base text-[#A8988B] mt-2 leading-[1.75] leading-relaxed break-keep">{item.desc}</p>
                 </div>
               </div>
             ))}
@@ -1095,8 +1095,8 @@ export default function VisionBoardMindMoviePage() {
               <div key={idx} className="p-6 rounded-2xl bg-[#1A1410] border border-[#2A211B] flex flex-col justify-between">
                 <span className="text-xl font-bold font-serif text-[#C6A66B]">{action.num}</span>
                 <div className="mt-4">
-                  <h4 className="text-base font-bold text-[#EDE6DC]">{action.title}</h4>
-                  <p className="text-xs text-[#A8988B] mt-2 leading-relaxed break-keep">{action.desc}</p>
+                  <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{action.title}</h4>
+                  <p className="text-base text-[#A8988B] mt-2 leading-[1.75] leading-relaxed break-keep">{action.desc}</p>
                 </div>
               </div>
             ))}
@@ -1164,8 +1164,8 @@ export default function VisionBoardMindMoviePage() {
               <div key={idx} className="p-5 rounded-2xl bg-[#14100E] border border-[#2A211B] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
                 <div>
                   <span className="text-xs font-mono text-[#C6A66B] font-bold block mb-1">{curr.part}</span>
-                  <h3 className="text-base font-bold text-[#EDE6DC]">{curr.title}</h3>
-                  <p className="text-xs text-[#A8988B] mt-1 break-keep">{curr.desc}</p>
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{curr.title}</h3>
+                  <p className="text-base text-[#A8988B] mt-1 leading-[1.75] break-keep">{curr.desc}</p>
                 </div>
                 <span className="text-[11px] px-2.5 py-1 rounded-full bg-[#1C1612] text-[#C6A66B] border border-[#2A211B] whitespace-nowrap self-end sm:self-auto">
                   실습 집중
@@ -1204,8 +1204,8 @@ export default function VisionBoardMindMoviePage() {
             ].map((kit, idx) => (
               <div key={idx} className="p-5 rounded-2xl bg-[#1A1410] border border-[#2A211B]">
                 <span className="text-xs font-mono text-[#C6A66B] font-bold">혜택 {kit.num}</span>
-                <h4 className="text-sm font-bold text-[#EDE6DC] mt-1">{kit.title}</h4>
-                <p className="text-xs text-[#A8988B] mt-2 leading-relaxed break-keep">{kit.desc}</p>
+                <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1">{kit.title}</h4>
+                <p className="text-base text-[#A8988B] mt-2 leading-[1.75] leading-relaxed break-keep">{kit.desc}</p>
               </div>
             ))}
           </div>
@@ -1244,10 +1244,10 @@ export default function VisionBoardMindMoviePage() {
               { num: "06", title: "개인 맞춤형 마인드무비 영상", desc: "음악과 자막이 결합된 감성 마인드무비 영상" },
             ].map((del, idx) => (
               <div key={idx} className="p-5 rounded-2xl bg-[#14100E] border border-[#2A211B] flex items-start gap-4">
-                <span className="text-lg font-bold font-serif text-[#C6A66B]">{del.num}</span>
+                <span className="text-lg md:text-xl font-bold font-serif text-[#C6A66B]">{del.num}</span>
                 <div>
-                  <h4 className="text-sm font-bold text-[#EDE6DC]">{del.title}</h4>
-                  <p className="text-xs text-[#A8988B] mt-1 break-keep">{del.desc}</p>
+                  <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{del.title}</h4>
+                  <p className="text-base text-[#A8988B] mt-1 leading-[1.75] break-keep">{del.desc}</p>
                 </div>
               </div>
             ))}
@@ -1340,7 +1340,7 @@ export default function VisionBoardMindMoviePage() {
             ].map((faq, idx) => (
               <div key={idx} className="p-6 rounded-2xl bg-[#14100E] border border-[#2A211B]">
                 <h3 className="text-sm sm:text-base font-bold text-[#EDE6DC]">{faq.q}</h3>
-                <p className="text-xs sm:text-sm text-[#A8988B] mt-2.5 leading-relaxed break-keep">{faq.a}</p>
+                <p className="text-base text-[#A8988B] mt-2.5 leading-[1.75] break-keep">{faq.a}</p>
               </div>
             ))}
           </div>
@@ -1360,7 +1360,7 @@ export default function VisionBoardMindMoviePage() {
               마음에 그린 미래, <br />
               나로부터 시작되는 새로운 삶.
             </h2>
-            <p className="text-sm sm:text-base text-[#A8988B] leading-relaxed break-keep">
+            <p className="text-base md:text-lg text-[#A8988B] leading-[1.8] break-keep">
               내가 진정으로 원하는 삶을 발견하고, AI로 시각화하고, 나만의 비전보드와 마인드무비로 표현하는 시간.
               <br className="hidden sm:inline" />
               마음에서 시작하는 AI, 자명스쿨에서 당신만의 미래를 창조하는 여정을 시작해 보세요.
@@ -1369,7 +1369,7 @@ export default function VisionBoardMindMoviePage() {
             <div className="bg-[#1C1612] border border-[#2A211B] p-6 sm:p-8 rounded-2xl shadow-xl max-w-md mx-auto">
               <div className="text-center mb-6">
                 <span className="text-xs text-[#8C7A6B] block">모집 상태</span>
-                <span className="text-lg font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
+                <span className="text-lg md:text-xl font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
                 <span className="text-xs text-[#A8988B] block mt-1">
                   일정과 세부 사항이 확정되면 가장 먼저 안내해 드립니다.
                 </span>

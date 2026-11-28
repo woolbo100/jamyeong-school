@@ -128,7 +128,7 @@ export default function KdmcaClientView() {
                     <span className="text-sm sm:text-base font-bold text-[#14253D] block tracking-tight">
                       대한민국 등록 민간자격 관리기관
                     </span>
-                    <p className="text-xs sm:text-[13px] text-[#555E6D] leading-relaxed break-keep">
+                    <p className="text-base text-[#555E6D] leading-[1.75] break-keep">
                       본 협회는 자격기본법에 의거하여 정식 등록된 4대 교육·코칭 민간자격을 공식 운영합니다.
                     </p>
                   </div>
@@ -210,7 +210,7 @@ export default function KdmcaClientView() {
                   <span className="text-xs font-mono font-bold text-[#B59A68] block">
                     {act.num}
                   </span>
-                  <h3 className="text-sm sm:text-base font-bold text-[#14253D] tracking-tight">
+                  <h3 className="text-lg md:text-xl font-bold text-[#14253D] tracking-tight">
                     {act.title}
                   </h3>
                   <p className="text-xs text-[#6B7280] leading-relaxed">
@@ -350,7 +350,7 @@ export default function KdmcaClientView() {
                       {step.step}
                     </span>
                   </div>
-                  <h3 className="text-sm sm:text-base font-bold text-[#14253D]">
+                  <h3 className="text-lg md:text-xl font-bold text-[#14253D]">
                     {step.title}
                   </h3>
                   <p className="text-xs text-[#6B7280] leading-relaxed">

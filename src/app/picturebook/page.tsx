@@ -124,13 +124,13 @@ export default function PicturebookPage() {
               </h1>
 
               {/* 강조 문구 */}
-              <p className="text-base sm:text-lg font-bold text-[#2E2723] leading-snug break-keep">
+              <p className="text-lg md:text-xl font-bold text-[#2E2723] leading-snug break-keep">
                 단 하루 3~4시간, <br className="sm:hidden" />
                 나의 스토리가 담긴 첫 그림책 만들기
               </p>
 
               {/* 설명 */}
-              <p className="text-sm sm:text-base text-[#4A3F35] leading-relaxed break-keep">
+              <p className="text-base md:text-lg text-[#4A3F35] leading-[1.8] break-keep">
                 제목과 줄거리 기획부터 캐릭터 설정, AI 이미지 생성,{" "}
                 <br className="hidden sm:inline" />
                 Canva 편집, 전자책·POD 종이책 출판 등록 방법까지.{" "}
@@ -391,7 +391,7 @@ export default function PicturebookPage() {
                 <span className="px-2 py-0.5 rounded bg-[#C6A66B]/20 text-[#D6C6A8] text-[11px] font-bold shrink-0 mt-0.5">
                   POD란?
                 </span>
-                <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                   POD는 주문에 따라 책을 인쇄하는 방식으로, 처음부터 많은 수량을 제작하지 않고 종이책 출판을 시작하는 방법입니다.
                 </p>
               </div>
@@ -436,10 +436,10 @@ export default function PicturebookPage() {
                     <span className="text-xs font-bold text-[#C6A66B] mb-2 block">
                       {card.number}. {card.title}
                     </span>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-3 leading-snug break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3 leading-snug break-keep">
                       {card.quote}
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       {card.description}
                     </p>
                   </div>
@@ -538,10 +538,10 @@ export default function PicturebookPage() {
                     <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block mb-2">
                       {card.number}. {card.code}
                     </span>
-                    <h3 className="text-base font-bold text-[#FAF7F2] mb-3 break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-3 break-keep">
                       {card.title}
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       {card.description}
                     </p>
                   </div>
@@ -557,7 +557,7 @@ export default function PicturebookPage() {
               <p className="text-xs sm:text-sm text-[#D6C6A8] leading-relaxed break-keep">
                 실습 속도와 작품 분량에 따라 수업 후 추가 편집이 필요할 수 있습니다.
               </p>
-              <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+              <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                 출판 등록 전에는 제공되는 1:1 컨설팅으로 준비 상태를 점검합니다.
               </p>
             </div>
@@ -594,7 +594,7 @@ export default function PicturebookPage() {
                       <h3 className="text-sm sm:text-base font-bold text-[#FAF7F2] mb-1">
                         {item.title}
                       </h3>
-                      <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                      <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                         {item.summary}
                       </p>
                     </div>
@@ -635,10 +635,10 @@ export default function PicturebookPage() {
                       {example.icon}
                     </div>
                   </div>
-                  <h3 className="text-lg font-bold text-[#FAF7F2] mb-2 break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2 break-keep">
                     {example.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     {example.description}
                   </p>
                 </div>
@@ -674,7 +674,7 @@ export default function PicturebookPage() {
               <p className="text-xs sm:text-sm text-[#D6C6A8] font-medium leading-relaxed break-keep">
                 첫 수업에서는 짧은 이야기와 부담 없는 장면 수로 시작합니다.
               </p>
-              <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+              <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                 긴 장편이나 복잡한 다중 캐릭터 구성은 첫 작품 이후 확장합니다.
               </p>
             </div>
@@ -712,7 +712,7 @@ export default function PicturebookPage() {
                         {item.title}
                       </h3>
                     </div>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep pl-0.5">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep pl-0.5">
                       {item.description}
                     </p>
                   </div>
@@ -733,7 +733,7 @@ export default function PicturebookPage() {
               <p className="text-xs sm:text-sm text-[#D6C6A8] font-medium leading-relaxed break-keep">
                 1:1 컨설팅은 수업 이후 출판 등록 전에 진행하는 지원입니다. 예약·진행 방식은 수강 안내를 통해 공지합니다.
               </p>
-              <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+              <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                 최종 출간 및 인물정보 등록 여부는 각 서비스의 기준과 검토에 따릅니다.
               </p>
             </div>
@@ -794,10 +794,10 @@ export default function PicturebookPage() {
                     <span className="text-xs text-[#C6A66B] font-bold block mb-1.5">
                       {kit.code}
                     </span>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-2.5 break-keep">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2.5 break-keep">
                       {kit.title}
                     </h3>
-                    <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                    <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                       {kit.description}
                     </p>
                   </div>
@@ -903,10 +903,10 @@ export default function PicturebookPage() {
                           {item.statusType}
                         </span>
                       </div>
-                      <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] break-keep">
+                      <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] break-keep">
                         {item.number}. {item.title}
                       </h3>
-                      <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                      <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                         {item.description}
                       </p>
                     </div>
@@ -1090,10 +1090,10 @@ export default function PicturebookPage() {
                   <span className="text-xs font-bold text-[#C6A66B] block mb-2">
                     {card.number}
                   </span>
-                  <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] mb-2 break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] mb-2 break-keep">
                     {card.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     {card.description}
                   </p>
                 </div>
@@ -1153,7 +1153,7 @@ export default function PicturebookPage() {
                   <div className="text-sm sm:text-base font-bold text-[#FAF7F2]">
                     {PICTUREBOOK_CLASS_CONFIG.duration}
                   </div>
-                  <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     수업에서는 첫 그림책 제작과 출판 등록 준비를 진행합니다. 최종 편집 상태와 개인별 실습 속도에 따라 추가 작업이 필요할 수 있으며, 출간 및 판매 개시 시점은 각 플랫폼의 검토 절차에 따라 달라집니다.
                   </p>
                 </div>
@@ -1228,7 +1228,7 @@ export default function PicturebookPage() {
                   <strong className="text-sm sm:text-base font-bold text-[#C6A66B] block">
                     {PICTUREBOOK_CLASS_CONFIG.prePublishSupport}
                   </strong>
-                  <p className="text-xs text-[#9E8B7C] leading-relaxed break-keep">
+                  <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
                     완성한 책을 등록하기 전 파일과 등록 준비 상태를 점검합니다. 세부 예약·진행 방식은 수강 안내를 통해 공지합니다.
                   </p>
                 </div>
@@ -1424,7 +1424,7 @@ export default function PicturebookPage() {
 
               {/* 마지막 문구 */}
               <div className="py-6 text-center">
-                <p className="text-base sm:text-lg font-bold text-[#D6C6A8] break-keep">
+                <p className="text-lg md:text-xl font-bold text-[#D6C6A8] break-keep">
                   작은 배움, 하나의 완성. <br />
                   <span className="text-[#FAF7F2]">
                     이번에는 당신의 이야기가 책이 됩니다.

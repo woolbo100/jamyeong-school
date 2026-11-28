@@ -262,10 +262,10 @@ export default function HealingPlaylistPage() {
               </div>
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mb-2">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                     01. 아침의 마음챙김
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     따뜻한 햇살과 부드러운 사운드가 어우러지는 명상 플레이리스트. 하루를 긍정적인 에너지로 시작할 수 있도록 맑은 톤을 설계합니다.
                   </p>
                 </div>
@@ -291,10 +291,10 @@ export default function HealingPlaylistPage() {
               </div>
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mb-2">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                     02. 깊은 밤의 수면 음악
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     잔잔한 빗소리와 부드러운 앰비언트 사운드가 이어지는 휴식 플레이리스트. 깊은 이완과 편안한 숙면을 돕는 차분한 음악을 구성합니다.
                   </p>
                 </div>
@@ -320,10 +320,10 @@ export default function HealingPlaylistPage() {
               </div>
               <div className="p-5 flex-1 flex flex-col justify-between">
                 <div>
-                  <h3 className="text-lg font-bold text-[#EDE6DC] mb-2">
+                  <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
                     03. 나를 위한 위로의 시간
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
                     감성적인 피아노와 풍경 영상으로 표현하는 힐링 플레이리스트. 지친 일상 속에서 잠시 멈추고 자신을 다독일 수 있는 따뜻한 멜로디입니다.
                   </p>
                 </div>
@@ -428,7 +428,7 @@ export default function HealingPlaylistPage() {
                   <span className="text-xs font-mono font-bold text-[#C6A66B] bg-[#2A211B] px-2 py-0.5 rounded">
                     {item.q}
                   </span>
-                  <h4 className="text-sm font-bold text-[#EDE6DC] mt-2 mb-1">{item.title}</h4>
+                  <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-2 mb-1">{item.title}</h4>
                   <p className="text-xs text-[#A8988B]">{item.desc}</p>
                 </div>
               ))}
@@ -439,22 +439,22 @@ export default function HealingPlaylistPage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-10">
             <div className="bg-[#181310] border border-[#3A2D25] p-5 rounded-2xl">
               <span className="text-xs font-bold text-[#E0A96D] block mb-1">CONCEPT 01</span>
-              <h4 className="text-base font-bold text-[#EDE6DC] mb-2">하루를 마무리하는 마음의 쉼표</h4>
-              <p className="text-xs text-[#A8988B] leading-relaxed">
+              <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">하루를 마무리하는 마음의 쉼표</h4>
+              <p className="text-base text-[#A8988B] leading-[1.75]">
                 퇴근 후 휴식, 수면, 긴장 완화를 위한 차분한 분위기의 음악과 잔잔한 비주얼을 제공하는 채널
               </p>
             </div>
             <div className="bg-[#181310] border border-[#3A2D25] p-5 rounded-2xl">
               <span className="text-xs font-bold text-[#E0A96D] block mb-1">CONCEPT 02</span>
-              <h4 className="text-base font-bold text-[#EDE6DC] mb-2">나를 사랑하는 아침</h4>
-              <p className="text-xs text-[#A8988B] leading-relaxed">
+              <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">나를 사랑하는 아침</h4>
+              <p className="text-base text-[#A8988B] leading-[1.75]">
                 긍정확언, 감사, 자기돌봄을 주제로 한 따뜻한 음악과 활기를 불어넣는 아침 루틴 채널
               </p>
             </div>
             <div className="bg-[#181310] border border-[#3A2D25] p-5 rounded-2xl">
               <span className="text-xs font-bold text-[#E0A96D] block mb-1">CONCEPT 03</span>
-              <h4 className="text-base font-bold text-[#EDE6DC] mb-2">고요한 명상의 정원</h4>
-              <p className="text-xs text-[#A8988B] leading-relaxed">
+              <h4 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">고요한 명상의 정원</h4>
+              <p className="text-base text-[#A8988B] leading-[1.75]">
                 자연음, 앰비언트, 잔잔한 명상 사운드를 중심으로 깊은 몰입과 호흡을 이끄는 전문 채널
               </p>
             </div>
@@ -493,7 +493,7 @@ export default function HealingPlaylistPage() {
                 <div className="w-10 h-10 rounded-xl bg-[#8E6D38]/20 text-[#C6A66B] flex items-center justify-center font-bold text-sm mb-4">
                   01
                 </div>
-                <h3 className="text-lg font-bold text-[#EDE6DC] mb-3">
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-3">
                   TYPE 01. 명상·마음챙김 음악
                 </h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#A8988B]">
@@ -526,7 +526,7 @@ export default function HealingPlaylistPage() {
                 <div className="w-10 h-10 rounded-xl bg-[#8E6D38]/20 text-[#C6A66B] flex items-center justify-center font-bold text-sm mb-4">
                   02
                 </div>
-                <h3 className="text-lg font-bold text-[#EDE6DC] mb-3">
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-3">
                   TYPE 02. 수면·휴식 음악
                 </h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#A8988B]">
@@ -559,7 +559,7 @@ export default function HealingPlaylistPage() {
                 <div className="w-10 h-10 rounded-xl bg-[#8E6D38]/20 text-[#C6A66B] flex items-center justify-center font-bold text-sm mb-4">
                   03
                 </div>
-                <h3 className="text-lg font-bold text-[#EDE6DC] mb-3">
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-3">
                   TYPE 03. 감성·위로 음악
                 </h3>
                 <ul className="space-y-2 text-xs sm:text-sm text-[#A8988B]">
@@ -686,8 +686,8 @@ export default function HealingPlaylistPage() {
                 className="bg-[#14100E] border border-[#2A211B] p-4 rounded-xl hover:border-[#C6A66B]/40 transition-colors"
               >
                 <span className="text-xs font-mono font-bold text-[#C6A66B]">{item.num}</span>
-                <h3 className="text-sm font-bold text-[#EDE6DC] mt-1 mb-1">{item.title}</h3>
-                <p className="text-xs text-[#A8988B] leading-relaxed">{item.desc}</p>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1 mb-1">{item.title}</h3>
+                <p className="text-base text-[#A8988B] leading-[1.75]">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -778,7 +778,7 @@ export default function HealingPlaylistPage() {
 
           {/* 하단 강조 문구 */}
           <div className="text-center max-w-xl mx-auto">
-            <p className="text-base sm:text-lg font-bold text-[#EDE6DC] mb-2">
+            <p className="text-lg md:text-xl font-bold text-[#EDE6DC] mb-2">
               &ldquo;막연한 감성을, 구체적인 음악 설계로 바꾸는 방법을 배웁니다.&rdquo;
             </p>
             <p className="text-xs text-[#7C6656]">
@@ -890,7 +890,7 @@ export default function HealingPlaylistPage() {
             ].map((step, idx) => (
               <div key={idx} className="bg-[#14100E] border border-[#2A211B] p-4 rounded-xl">
                 <span className="text-xs font-mono font-bold text-[#C6A66B]">{step.num}</span>
-                <h3 className="text-sm font-bold text-[#EDE6DC] mt-1 mb-1">{step.title}</h3>
+                <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC] mt-1 mb-1">{step.title}</h3>
                 <p className="text-xs text-[#A8988B]">{step.desc}</p>
               </div>
             ))}
@@ -901,7 +901,7 @@ export default function HealingPlaylistPage() {
             <span className="text-xs font-bold text-[#C6A66B] uppercase block mb-1">
               PRACTICAL LEARNING GUIDE
             </span>
-            <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
+            <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
               장시간 영상은 원데이에서 <strong>제작 프로세스와 핵심 기술을 완벽히 체화</strong>하고, 수업 중에는 약 5~10분 분량의 완성도 높은 실습 샘플로 확인합니다.
               몇 시간짜리 렌더링에 시간을 낭비하지 않고, 혼자서도 얼마든지 긴 영상을 확장할 수 있는 기초를 완성합니다.
             </p>
@@ -942,7 +942,7 @@ export default function HealingPlaylistPage() {
                   ✓
                 </span>
                 <h3 className="text-xs sm:text-sm font-bold text-[#EDE6DC] mb-1">{item.title}</h3>
-                <p className="text-xs text-[#A8988B] leading-relaxed">{item.desc}</p>
+                <p className="text-base text-[#A8988B] leading-[1.75]">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -1009,7 +1009,7 @@ export default function HealingPlaylistPage() {
                 <span className="text-xs font-mono font-bold text-[#C6A66B] mt-0.5">0{idx + 1}</span>
                 <div>
                   <h3 className="text-xs sm:text-sm font-bold text-[#EDE6DC] mb-1">{strategy.title}</h3>
-                  <p className="text-xs text-[#A8988B] leading-relaxed">{strategy.desc}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75]">{strategy.desc}</p>
                 </div>
               </div>
             ))}
@@ -1084,7 +1084,7 @@ export default function HealingPlaylistPage() {
                     {curri.part}
                   </span>
                   <div>
-                    <h3 className="text-base font-bold text-[#EDE6DC]">{curri.title}</h3>
+                    <h3 className="text-lg md:text-xl font-bold text-[#EDE6DC]">{curri.title}</h3>
                     <p className="text-xs text-[#A8988B] mt-0.5">{curri.desc}</p>
                   </div>
                 </div>
@@ -1149,7 +1149,7 @@ export default function HealingPlaylistPage() {
                 <div>
                   <span className="text-xs font-bold text-[#C6A66B] block mb-2">{kit.num}</span>
                   <h3 className="text-sm sm:text-base font-bold text-[#EDE6DC] mb-2">{kit.title}</h3>
-                  <p className="text-xs text-[#A8988B] leading-relaxed">{kit.desc}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75]">{kit.desc}</p>
                 </div>
                 <div className="mt-4 pt-3 border-t border-[#2A211B] text-[11px] text-[#8E6D38] font-medium">
                   제공 예정 자료
@@ -1309,7 +1309,7 @@ export default function HealingPlaylistPage() {
                 </div>
                 <div className="flex items-start gap-3 pl-0 sm:pl-6">
                   <span className="text-sm font-bold text-[#A8988B] font-mono hidden sm:inline">A.</span>
-                  <p className="text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">{faq.a}</p>
+                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">{faq.a}</p>
                 </div>
               </div>
             ))}
@@ -1340,7 +1340,7 @@ export default function HealingPlaylistPage() {
           <div className="bg-[#14100E] border border-[#2A211B] p-6 sm:p-8 rounded-2xl shadow-xl max-w-md mx-auto">
             <div className="text-center mb-6">
               <span className="text-xs text-[#8C7A6B] block">모집 상태</span>
-              <span className="text-lg font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
+              <span className="text-lg md:text-xl font-bold text-[#C6A66B] block mt-1">모집 예정 (일정 준비 중)</span>
               <span className="text-xs text-[#A8988B] block mt-1">
                 일정과 세부 사항이 확정되면 가장 먼저 안내해 드립니다.
               </span>

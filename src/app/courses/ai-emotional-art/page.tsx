@@ -227,7 +227,7 @@ export default function AiEmotionalArtCoursePage() {
                     </span>
                     <span className="text-xl">{card.icon}</span>
                   </div>
-                  <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2]">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">
                     {card.title}
                   </h3>
                   <p className="text-xs sm:text-sm text-zinc-300 font-light leading-relaxed break-keep italic">
@@ -285,7 +285,7 @@ export default function AiEmotionalArtCoursePage() {
                   <h3 className="text-lg sm:text-xl font-bold text-[#FAF7F2]">
                     {st.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-light break-keep">
+                  <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
                     {st.desc}
                   </p>
                 </div>
@@ -392,7 +392,7 @@ export default function AiEmotionalArtCoursePage() {
                     {card.title}
                   </h3>
 
-                  <p className="text-xs sm:text-sm text-zinc-300 leading-relaxed font-light break-keep">
+                  <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
                     {card.description}
                   </p>
                 </div>
@@ -451,7 +451,7 @@ export default function AiEmotionalArtCoursePage() {
                   </div>
 
                   <div>
-                    <h3 className="text-lg font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors">
                       {art.title}
                     </h3>
                     <p className="text-xs text-[#B89B6A] font-medium">
@@ -459,7 +459,7 @@ export default function AiEmotionalArtCoursePage() {
                     </p>
                   </div>
 
-                  <p className="text-xs text-zinc-400 font-light leading-relaxed break-keep">
+                  <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
                     {art.description}
                   </p>
                 </div>
@@ -508,7 +508,7 @@ export default function AiEmotionalArtCoursePage() {
                   <span className="text-xs font-mono font-bold text-[#B89B6A] block">
                     STEP {ps.step}
                   </span>
-                  <h3 className="text-base font-bold text-[#FAF7F2]">{ps.title}</h3>
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">{ps.title}</h3>
                   <p className="text-xs font-medium text-[#E6C99B] break-keep">{ps.desc}</p>
                 </div>
                 <p className="text-[11px] text-zinc-400 font-light leading-relaxed border-t border-white/5 pt-2 break-keep">
@@ -553,7 +553,7 @@ export default function AiEmotionalArtCoursePage() {
                       {item.tag}
                     </span>
                   </div>
-                  <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors">
                     {item.title}
                   </h3>
                   <p className="text-xs sm:text-sm text-zinc-400 font-light leading-relaxed break-keep">
@@ -571,7 +571,7 @@ export default function AiEmotionalArtCoursePage() {
 
           {/* 비보장형/선택형 투명성 안내문구 */}
           <div className="p-4 sm:p-5 rounded-2xl bg-[#161412] border border-white/10 text-center max-w-3xl mx-auto">
-            <p className="text-xs text-zinc-400 font-light leading-relaxed break-keep">
+            <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
               {SIX_EMOTIONAL_PORTFOLIOS.notice}
             </p>
           </div>
@@ -606,7 +606,7 @@ export default function AiEmotionalArtCoursePage() {
                     <span className="text-xs font-mono font-bold px-2.5 py-1 rounded bg-[#B89B6A]/15 text-[#E6C99B] border border-[#B89B6A]/30">
                       {module.moduleNumber}
                     </span>
-                    <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2]">
+                    <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2]">
                       {module.title}
                     </h3>
                   </div>
@@ -671,7 +671,7 @@ export default function AiEmotionalArtCoursePage() {
                     </span>
                   </div>
 
-                  <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] break-keep">
                     {wk.title}
                   </h3>
 
@@ -736,7 +736,7 @@ export default function AiEmotionalArtCoursePage() {
                 <span className="text-xs font-mono font-bold text-[#B89B6A]">
                   STEP {st.step}
                 </span>
-                <h4 className="text-sm font-bold text-[#FAF7F2]">{st.title}</h4>
+                <h4 className="text-lg md:text-xl font-bold text-[#FAF7F2]">{st.title}</h4>
                 <p className="text-xs text-zinc-400 font-light">{st.desc}</p>
               </div>
             ))}
@@ -850,7 +850,7 @@ export default function AiEmotionalArtCoursePage() {
                     <CareerIcon type={card.iconType} />
                   </div>
                 </div>
-                <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors break-keep">
+                <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] group-hover:text-[#E6C99B] transition-colors break-keep">
                   {card.title}
                 </h3>
                 <p className="text-xs sm:text-sm text-zinc-400 font-light leading-relaxed break-keep">
@@ -909,7 +909,7 @@ export default function AiEmotionalArtCoursePage() {
                     </span>
                     <span className="text-2xl">{area.icon}</span>
                   </div>
-                  <h3 className="text-base sm:text-lg font-bold text-[#FAF7F2] break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] break-keep">
                     {area.title}
                   </h3>
                   <p className="text-xs sm:text-sm text-zinc-400 font-light leading-relaxed break-keep">
@@ -991,10 +991,10 @@ export default function AiEmotionalArtCoursePage() {
                     </span>
                   </div>
 
-                  <h3 className="text-lg font-bold text-[#FAF7F2] break-keep">
+                  <h3 className="text-lg md:text-xl font-bold text-[#FAF7F2] break-keep">
                     {slot.title}
                   </h3>
-                  <p className="text-xs text-zinc-400 font-light leading-relaxed break-keep">
+                  <p className="text-base text-zinc-300 leading-[1.75] font-light break-keep">
                     {slot.desc}
                   </p>
                 </div>
@@ -1138,7 +1138,7 @@ export default function AiEmotionalArtCoursePage() {
                     {item.title}
                   </h3>
                 </div>
-                <p className="text-xs text-zinc-400 font-light pl-3.5 leading-relaxed break-keep">
+                <p className="text-base text-zinc-300 font-light pl-3.5 leading-[1.75] break-keep">
                   {item.desc}
                 </p>
               </div>
