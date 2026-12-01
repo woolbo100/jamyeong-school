@@ -1,0 +1,346 @@
+@font-face {
+  font-family: "Jamyeong Gowun Batang";
+  src: url("/jamyeong-philosophy/jamyeong-serif.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 1.15rem;
+  margin-bottom: clamp(1.2rem, 2.6vw, 2.2rem);
+}
+
+.identity {
+  display: flex;
+  gap: .65rem;
+  align-items: center;
+  margin: 0 0 .58rem;
+  color: #68533e;
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .12em;
+}
+
+.identity span {
+  border-inline-start: 1px solid #b9a88e;
+  padding-inline-start: .65rem;
+  color: #795f46;
+  font: italic 400 .87rem/1.2 Georgia, serif;
+  letter-spacing: .04em;
+}
+
+.heading h1 {
+  margin: 0;
+  color: #352c24;
+  font: 400 clamp(2.15rem, 5.05vw, 4.85rem)/1.05 "Batang", "Noto Serif KR", serif;
+  letter-spacing: -.09em;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+
+.controls button {
+  min-height: 44px;
+  padding: .55rem .9rem;
+  border: 1px solid #a68c70;
+  border-radius: 3px;
+  color: #523f2f;
+  background: #f9f3ea;
+  font-size: .78rem;
+  cursor: pointer;
+}
+
+.controls button:first-child {
+  background: #4d3c2e;
+  color: #fff5e6;
+  border-color: #4d3c2e;
+}
+
+.controls button:hover:not(:disabled) {
+  outline: 1px solid #927555;
+  outline-offset: 2px;
+}
+
+.controls button:focus-visible {
+  outline: 2px solid #795735;
+  outline-offset: 3px;
+}
+
+.controls button:disabled {
+  opacity: .55;
+  cursor: default;
+}
+
+.stage {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #dfc3a2;
+  outline: 1px solid #a590744d;
+  box-shadow: 0 16px 55px #5e402523;
+  --dawn: 1;
+  --wash: 154%;
+  --mist: 1;
+  --message: 1;
+  --message-lift: 0px;
+  --pointer-x: 0px;
+  --pointer-y: 0px;
+}
+
+.paper,
+.sunPlane,
+.mistPlane,
+.landscape {
+  position: absolute;
+  width: 100%;
+}
+
+.paper {
+  inset: 0;
+  height: 100%;
+  object-fit: cover;
+  filter: saturate(.69) brightness(1.03);
+}
+
+.sunPlane {
+  inset: -3%;
+  width: 106%;
+  pointer-events: none;
+  translate: var(--pointer-x) var(--pointer-y);
+  transition: translate 1.1s ease-out;
+}
+
+.sun {
+  position: absolute;
+  inset: -4% 9% 17% -7%;
+  transform: rotate(20deg);
+  transform-origin: 14% 10%;
+  opacity: .59;
+  background:
+    radial-gradient(ellipse 52% 11% at 37% 42%, #fff2ce7f, #ffe7b449 39%, transparent 100%),
+    radial-gradient(ellipse 58% 9% at 30% 25%, #fff9dc8f, #ffe8b840 44%, transparent 100%),
+    radial-gradient(ellipse 57% 26% at 29% 35%, #fff3d940, transparent 100%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.landscape {
+  inset: 64% 0 0;
+  overflow: hidden;
+}
+
+.landscape img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mistPlane {
+  inset: 64% 0 0;
+  translate: calc(var(--pointer-x) * -.28) calc(var(--pointer-y) * .19);
+  transition: translate 1.45s ease-out;
+  pointer-events: none;
+}
+
+.mist {
+  position: absolute;
+  inset: 0 -12%;
+  opacity: .46;
+  background:
+    radial-gradient(ellipse 36% 20% at 24% 52%, #faecd1b5, transparent 100%),
+    radial-gradient(ellipse 38% 23% at 67% 72%, #f9e9d398, transparent 100%),
+    radial-gradient(ellipse 28% 15% at 83% 42%, #ffefd978, transparent 100%);
+}
+
+.gold {
+  position: absolute;
+  left: 18%;
+  top: 26%;
+  width: 62%;
+  aspect-ratio: 2 / 1;
+  pointer-events: none;
+  opacity: .83;
+}
+
+.gold svg,
+.ink svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.goldGleam {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  background: linear-gradient(101deg, transparent 44%, #fff8dc8f 50%, transparent 55%) 0 50% / 220% 100% no-repeat;
+  mask: url("/jamyeong-philosophy/gold-brush-stroke.png") center / 100% 100% no-repeat;
+  mix-blend-mode: screen;
+}
+
+.ink {
+  position: absolute;
+  left: 50%;
+  top: 7.4%;
+  height: 63.5%;
+  aspect-ratio: 631 / 1372;
+  transform: translateX(-50%);
+}
+
+.slogan {
+  position: absolute;
+  z-index: 1;
+  inset: 75% 5% auto;
+  margin: 0;
+  color: #49301f;
+  font: 400 clamp(.86rem, 2.05vw, 2.01rem)/1.3 "Jamyeong Gowun Batang", "Batang", "Noto Serif KR", serif;
+  text-align: center;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  text-shadow: 0 1px 12px #f6dec8a3;
+}
+
+.goldDrawing,
+.inkDrawing {
+  visibility: hidden;
+}
+
+.stage:is([data-quiet-state="waiting"], [data-quiet-state="playing"]) :is(.goldPoster, .inkPoster) {
+  visibility: hidden;
+}
+
+.stage[data-quiet-state="waiting"] :is(.sun, .landscape, .mist, .slogan) {
+  visibility: hidden;
+}
+
+.stage[data-quiet-state="playing"]:not([data-gold="complete"]) .goldDrawing,
+.stage[data-quiet-state="playing"]:not([data-ink="complete"]) .inkDrawing,
+.stage[data-quiet-state="playing"][data-gold="complete"] .goldPoster,
+.stage[data-quiet-state="playing"][data-ink="complete"] .inkPoster {
+  visibility: visible;
+}
+
+.stage[data-quiet-state="playing"] .sun {
+  opacity: calc(var(--dawn) * .59);
+}
+
+.stage[data-quiet-state="playing"] .landscape {
+  mask-image:
+    radial-gradient(ellipse 67% 94% at 19% 98%, #000 var(--wash), transparent calc(var(--wash) + 20%)),
+    radial-gradient(ellipse 64% 90% at 58% 111%, #000 var(--wash), transparent calc(var(--wash) + 20%)),
+    radial-gradient(ellipse 63% 93% at 89% 97%, #000 var(--wash), transparent calc(var(--wash) + 19%));
+}
+
+.stage[data-quiet-state="playing"] .mist {
+  opacity: calc(var(--mist) * .46);
+}
+
+.stage[data-quiet-state="playing"] .slogan {
+  opacity: var(--message);
+  translate: 0 var(--message-lift);
+}
+
+.stage[data-quiet-state="complete"] .sun {
+  animation: afternoon-breath 19s ease-in-out infinite paused;
+}
+
+.stage[data-quiet-state="complete"] .mist {
+  animation: valley-mist 29s ease-in-out infinite paused;
+}
+
+.stage[data-quiet-state="complete"] .goldGleam {
+  animation: gold-travel 33s ease-in-out infinite paused;
+}
+
+.stage[data-ambient="true"] :is(.sun, .mist, .goldGleam) {
+  animation-play-state: running;
+}
+
+@keyframes afternoon-breath {
+  0%, 100% { opacity: .59; transform: rotate(20deg); }
+  55% { opacity: .72; transform: translate(1.35%, .9%) rotate(21.5deg); }
+}
+
+@keyframes valley-mist {
+  0%, 100% { opacity: .46; transform: translateX(0); }
+  55% { opacity: .54; transform: translate(2.1%, -2.5%); }
+}
+
+@keyframes gold-travel {
+  0%, 17%, 100% { opacity: 0; background-position: 100% 50%; }
+  25% { opacity: .24; }
+  43%, 99% { opacity: 0; background-position: 0 50%; }
+}
+
+@media (max-width: 720px), (pointer: coarse) {
+  .sunPlane,
+  .mistPlane {
+    translate: none;
+    transition: none;
+  }
+
+  .mist {
+    background: radial-gradient(ellipse 52% 23% at 52% 56%, #fdf0d6b0, transparent 100%);
+  }
+
+  .goldGleam {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .heading {
+    gap: .9rem;
+  }
+
+  .ink {
+    top: 5.2%;
+    height: 66%;
+  }
+
+  .slogan {
+    top: 74%;
+    letter-spacing: -.005em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stage :is(.sun, .mist, .goldGleam) {
+    animation: none !important;
+  }
+
+  .stage.stage :is(.goldPoster, .inkPoster, .landscape, .slogan, .sun, .mist) {
+    visibility: visible !important;
+  }
+
+  .stage.stage :is(.goldDrawing, .inkDrawing, .goldGleam) {
+    visibility: hidden !important;
+  }
+
+  .stage.stage :is(.slogan, .mist) {
+    translate: none !important;
+    opacity: 1 !important;
+  }
+
+  .stage.stage .mist {
+    opacity: .46 !important;
+  }
+
+  .stage.stage .landscape {
+    mask-image: none !important;
+  }
+
+  .stage.stage .sun {
+    opacity: .59 !important;
+  }
+}

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import HeroParticles from "@/components/HeroParticles";
+import { QuietCreation } from "@/components/QuietCreation/QuietCreation";
 import { Brain, Palette, Rocket, ArrowRight, ShieldCheck, ArrowDown, RefreshCw, Compass, Sparkles, PenTool, Share2, TrendingUp, BookOpen, Users, Heart, Music, Eye, Sunrise, Flower2 } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -164,6 +165,17 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+
+      {/* 자명스쿨 시그니처 인터랙티브 애니메이션: 고요한 창조 */}
+      <div className="py-14 sm:py-16 lg:py-20 border-b border-white/5">
+        <div className="site-container">
+          <div className="max-w-[1280px] mx-auto">
+            <div className="rounded-2xl overflow-hidden">
+              <QuietCreation />
+            </div>
+          </div>
+        </div>
+      </div>
 
       {/* Brand Story Section: STEP 03 자기발견과 성찰 */}
       <section className="py-20 lg:py-24 border-b border-white/5">
