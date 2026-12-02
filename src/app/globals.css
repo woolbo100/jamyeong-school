@@ -562,3 +562,41 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* 시네마틱 무빙 갤러리(CinematicMarquee) 무한 루프 애니메이션 */
+@keyframes jm-marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes jm-marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.jm-marquee-track-left {
+  animation: jm-marquee-left var(--marquee-duration, 42s) linear infinite;
+}
+
+.jm-marquee-track-right {
+  animation: jm-marquee-right var(--marquee-duration, 48s) linear infinite;
+}
+
+.jm-marquee-paused {
+  animation-play-state: paused !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jm-marquee-track-left,
+  .jm-marquee-track-right {
+    animation: none !important;
+  }
+}

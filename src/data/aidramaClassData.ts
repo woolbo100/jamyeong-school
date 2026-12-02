@@ -1,3 +1,5 @@
+import type { MarqueeMediaItem } from "@/components/course-detail/CinematicMarquee";
+
 export interface AidramaGenreWork {
   id: string;
   number: string;
@@ -182,6 +184,176 @@ export const AIDRAMA_CLASS_CONFIG = {
   applicationUrl: null as string | null,
   tags: ["AI영상", "숏드라마", "스토리텔링", "캐릭터고정", "1Day실습"],
 };
+
+// ─────────────────────────────────────────────────────────────
+// [시네마틱 무빙 갤러리 데이터 슬롯]
+// 실제 작품 이미지/영상이 등록(src 또는 videoSrc 입력)되기 전에는
+// 운영 환경(production)에서 자동으로 숨겨지며, 개발 환경(development)에서만 임시 프리뷰가 표시됩니다.
+// ─────────────────────────────────────────────────────────────
+
+// 영역 A. 상단 시네마틱 쇼케이스 (세로형 3:4 또는 9:16, 7장 기본 구성)
+export const AIDRAMA_TOP_SHOWCASE_ITEMS: MarqueeMediaItem[] = [
+  {
+    id: "showcase-01",
+    src: "", // 예: "/images/aidrama/showcase-01.webp"
+    alt: "AI 숏드라마 로맨스 빗속 재회 장면",
+    objectPosition: "center top",
+    previewLabel: "01 · 빗속의 재회 (로맨스)",
+    previewTone: "amber",
+  },
+  {
+    id: "showcase-02",
+    src: "",
+    alt: "AI 숏드라마 사이다 반전극 로비 장면",
+    objectPosition: "center top",
+    previewLabel: "02 · 시선의 역전 (반전극)",
+    previewTone: "charcoal",
+  },
+  {
+    id: "showcase-03",
+    src: "",
+    alt: "AI 숏드라마 감성 가족 식탁 장면",
+    objectPosition: "center center",
+    previewLabel: "03 · 따뜻한 저녁 (감성 드라마)",
+    previewTone: "sepia",
+  },
+  {
+    id: "showcase-04",
+    src: "",
+    alt: "AI 숏드라마 브랜드 필름 공방 장면",
+    objectPosition: "center center",
+    previewLabel: "04 · 장인의 시간 (브랜드 필름)",
+    previewTone: "bronze",
+  },
+  {
+    id: "showcase-05",
+    src: "",
+    alt: "AI 숏드라마 클로즈업 감정 연기 장면",
+    objectPosition: "center top",
+    previewLabel: "05 · 고백의 순간 (클로즈업)",
+    previewTone: "plum",
+  },
+  {
+    id: "showcase-06",
+    src: "",
+    alt: "AI 숏드라마 네온 없는 도시 야경 인물 장면",
+    objectPosition: "center top",
+    previewLabel: "06 · 밤의 고백 (도시 서사)",
+    previewTone: "slate",
+  },
+  {
+    id: "showcase-07",
+    src: "",
+    alt: "AI 숏드라마 엔딩 여운 뒷모습 장면",
+    objectPosition: "center center",
+    previewLabel: "07 · 새로운 시작 (엔딩)",
+    previewTone: "amber",
+  },
+];
+
+// 영역 B. 중앙 더블 시네마틱 갤러리 — 상단 줄 (가로형 16:9, 6장)
+export const AIDRAMA_STORYTELLING_ROW1_ITEMS: MarqueeMediaItem[] = [
+  {
+    id: "story-r1-01",
+    src: "", // 예: "/images/aidrama/story-r1-01.webp"
+    alt: "인물의 감정이 담긴 클로즈업 장면",
+    objectPosition: "center top",
+    previewLabel: "SCENE 01 · 첫 3초의 시선",
+    previewTone: "plum",
+  },
+  {
+    id: "story-r1-02",
+    src: "",
+    alt: "오버숄더 구도의 대화 장면",
+    objectPosition: "center top",
+    previewLabel: "SCENE 02 · 대립의 오버숄더",
+    previewTone: "charcoal",
+  },
+  {
+    id: "story-r1-03",
+    src: "",
+    alt: "노을빛이 들어오는 창가 공간 장면",
+    objectPosition: "center center",
+    previewLabel: "SCENE 03 · 오후 다섯 시의 빛",
+    previewTone: "amber",
+  },
+  {
+    id: "story-r1-04",
+    src: "",
+    alt: "인물의 결심이 드러나는 로우앵글 장면",
+    objectPosition: "center top",
+    previewLabel: "SCENE 04 · 흔들리지 않는 태도",
+    previewTone: "slate",
+  },
+  {
+    id: "story-r1-05",
+    src: "",
+    alt: "손끝의 디테일을 담은 인서트 장면",
+    objectPosition: "center center",
+    previewLabel: "SCENE 05 · 놓여진 편지 (인서트)",
+    previewTone: "sepia",
+  },
+  {
+    id: "story-r1-06",
+    src: "",
+    alt: "반전이 시작되는 조명 전환 장면",
+    objectPosition: "center top",
+    previewLabel: "SCENE 06 · 분위기의 반전",
+    previewTone: "bronze",
+  },
+];
+
+// 영역 B. 중앙 더블 시네마틱 갤러리 — 하단 줄 (가로형 16:9, 6장)
+export const AIDRAMA_STORYTELLING_ROW2_ITEMS: MarqueeMediaItem[] = [
+  {
+    id: "story-r2-01",
+    src: "", // 예: "/images/aidrama/story-r2-01.webp"
+    alt: "비가 내리는 거리 풀샷 장면",
+    objectPosition: "center center",
+    previewLabel: "FRAME 01 · 빗속의 거리",
+    previewTone: "slate",
+  },
+  {
+    id: "story-r2-02",
+    src: "",
+    alt: "마주 앉은 두 인물의 투샷 장면",
+    objectPosition: "center top",
+    previewLabel: "FRAME 02 · 마주 앉은 침묵",
+    previewTone: "plum",
+  },
+  {
+    id: "story-r2-03",
+    src: "",
+    alt: "따뜻한 실내 공방 브랜드 장면",
+    objectPosition: "center center",
+    previewLabel: "FRAME 03 · 공간의 온도",
+    previewTone: "bronze",
+  },
+  {
+    id: "story-r2-04",
+    src: "",
+    alt: "미소가 번지는 화해의 순간 장면",
+    objectPosition: "center top",
+    previewLabel: "FRAME 04 · 풀리는 오해",
+    previewTone: "amber",
+  },
+  {
+    id: "story-r2-05",
+    src: "",
+    alt: "걸어 나가는 실루엣 장면",
+    objectPosition: "center center",
+    previewLabel: "FRAME 05 · 당당한 발걸음",
+    previewTone: "charcoal",
+  },
+  {
+    id: "story-r2-06",
+    src: "",
+    alt: "여운이 남는 엔딩 와이드 샷",
+    objectPosition: "center center",
+    previewLabel: "FRAME 06 · 마지막 여운",
+    previewTone: "sepia",
+  },
+];
 
 export const AIDRAMA_GENRE_GALLERY: AidramaGenreWork[] = [
   {
