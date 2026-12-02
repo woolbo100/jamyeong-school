@@ -405,7 +405,7 @@ export default function SajuClassPage() {
           </div>
 
           {/* 비교 카드: PC 2열, 모바일 1열 / 오른쪽 카드 시각적 강조 */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {/* 좌측 카드: 일반적인 AI 사주 사이트 제작 */}
             <div className={`p-6 sm:p-8 rounded-3xl ${T.officialBlack.cardClass} flex flex-col justify-between space-y-6`}>
               <div className="space-y-3">
@@ -514,7 +514,7 @@ export default function SajuClassPage() {
           </div>
 
           {/* 하단 투명 안내 문구 */}
-          <div className={`mt-8 p-4 rounded-xl ${T.officialBrown.cardClass} text-center max-w-3xl mx-auto`}>
+          <div className={`mt-8 p-4 rounded-xl ${T.officialBrown.cardClass} text-center`}>
             <p className={`text-base ${T.officialBrown.mutedClass} leading-[1.75] break-keep`}>
               {SAJU_CORE_BENEFITS.notice}
             </p>

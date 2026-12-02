@@ -1083,7 +1083,7 @@ export default function BrandPageClassPage() {
             </p>
           </div>
 
-          <div className="max-w-4xl mx-auto space-y-8">
+          <div className="space-y-8">
             {/* STEP 01 */}
             <div className="p-7 sm:p-9 rounded-3xl bg-[#161210] border-2 border-[#C6A66B]/40 shadow-xl relative overflow-hidden">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6 pb-4 border-b border-[#2A211B]">

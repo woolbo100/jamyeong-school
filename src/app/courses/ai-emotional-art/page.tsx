@@ -165,7 +165,7 @@ export default function AiEmotionalArtCoursePage() {
         {/* 잔잔한 샴페인 빛 배경 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#B89B6A]/5 blur-[150px] rounded-full pointer-events-none" />
 
-        <CourseDetailContainer className="relative z-10 max-w-4xl mx-auto space-y-10 text-center">
+        <CourseDetailContainer className="relative z-10 space-y-10 text-center">
           {/* 상단 에디토리얼 태그 */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#B89B6A]/10 border border-[#B89B6A]/25">
             <span className="text-xs font-medium tracking-[0.2em] text-[#E6C99B] uppercase">
@@ -219,7 +219,7 @@ export default function AiEmotionalArtCoursePage() {
           </div>
 
           {/* 4개 감성 공감 카드 그리드 */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             {EMOTIONAL_EMPATHY_SECTION.cards.map((card) => (
               <div
                 key={card.number}
@@ -244,7 +244,7 @@ export default function AiEmotionalArtCoursePage() {
           </div>
 
           {/* 핵심 전환 메시지 배너 */}
-          <div className="max-w-4xl mx-auto p-6 sm:p-7 rounded-2xl bg-gradient-to-r from-[#1C1815] via-[#221C16] to-[#1C1815] border border-[#B89B6A]/40 text-center">
+          <div className="p-6 sm:p-7 rounded-2xl bg-gradient-to-r from-[#1C1815] via-[#221C16] to-[#1C1815] border border-[#B89B6A]/40 text-center">
             <p className="text-sm sm:text-base md:text-lg font-bold text-[#E6C99B] leading-relaxed break-keep">
               ✨ {EMOTIONAL_EMPATHY_SECTION.highlight}
             </p>
@@ -274,7 +274,7 @@ export default function AiEmotionalArtCoursePage() {
           </div>
 
           {/* 3단계 시각화 카드 */}
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {EDUCATIONAL_PHILOSOPHY_SECTION.steps.map((st, sIdx) => (
               <div
                 key={st.step}
@@ -901,7 +901,7 @@ export default function AiEmotionalArtCoursePage() {
           </div>
 
           {/* 4대 활동 분야 카드 그리드 (PC 2열, 모바일 1열) */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-4xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
             {INSTRUCTOR_EXPANSION_SECTION.areas.map((area, aIdx) => (
               <div
                 key={aIdx}
@@ -931,7 +931,7 @@ export default function AiEmotionalArtCoursePage() {
           </div>
 
           {/* 인용구 및 투명성 고지 박스 */}
-          <div className="max-w-3xl mx-auto p-6 sm:p-7 rounded-2xl bg-[#161412] border border-white/10 text-center space-y-3">
+          <div className="p-6 sm:p-7 rounded-2xl bg-[#161412] border border-white/10 text-center space-y-3">
             <p className="text-sm sm:text-base font-serif italic text-[#E6C99B] break-keep">
               &ldquo;{INSTRUCTOR_EXPANSION_SECTION.quote}&rdquo;
             </p>
@@ -1041,7 +1041,7 @@ export default function AiEmotionalArtCoursePage() {
           </div>
 
           {/* 대형 가상 갤러리 프리뷰 프레임 */}
-          <div className="max-w-4xl mx-auto rounded-3xl bg-gradient-to-b from-[#181512] to-[#0E0C0B] border border-[#B89B6A]/40 p-6 sm:p-10 shadow-2xl space-y-6">
+          <div className="rounded-3xl bg-gradient-to-b from-[#181512] to-[#0E0C0B] border border-[#B89B6A]/40 p-6 sm:p-10 shadow-2xl space-y-6">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 pb-4">
               <div className="flex items-center gap-2">
                 <span className="w-2.5 h-2.5 rounded-full bg-[#B89B6A] animate-pulse" />
@@ -1068,7 +1068,7 @@ export default function AiEmotionalArtCoursePage() {
           </div>
 
           {/* 5단계 전시 구성 흐름 */}
-          <div className="max-w-4xl mx-auto space-y-4">
+          <div className="space-y-4">
             <h3 className="text-center text-sm font-bold tracking-wider text-[#B89B6A] uppercase">
               온라인 전시회 준비 5단계 프로세스
             </h3>
@@ -1090,7 +1090,7 @@ export default function AiEmotionalArtCoursePage() {
           </div>
 
           {/* 인용구 및 전시 연계 CTA */}
-          <div className="max-w-3xl mx-auto p-8 rounded-3xl bg-[#161412] border border-[#B89B6A]/30 text-center space-y-5">
+          <div className="p-8 rounded-3xl bg-[#161412] border border-[#B89B6A]/30 text-center space-y-5">
             <p className="text-base sm:text-lg font-serif italic text-[#FAF7F2] break-keep">
               &ldquo;{ONLINE_EXHIBITION_SECTION.quote}&rdquo;
             </p>
@@ -1257,7 +1257,7 @@ export default function AiEmotionalArtCoursePage() {
             </h2>
           </div>
 
-          <div className="max-w-4xl mx-auto">
+          <div>
             <AiEmotionalArtFaqAccordion />
           </div>
         </CourseDetailContainer>

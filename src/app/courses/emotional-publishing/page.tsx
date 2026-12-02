@@ -807,7 +807,7 @@ export default function EmotionalPublishingPage() {
             </h2>
           </div>
 
-          <div className="max-w-4xl mx-auto">
+          <div>
             <EmotionalPublishingFaqAccordion />
           </div>
         </CourseDetailContainer>

@@ -1100,7 +1100,7 @@ export default function AiBrandingMasterCoursePage() {
             </h2>
           </div>
 
-          <div className="max-w-4xl mx-auto">
+          <div>
             <AiBrandingMasterFaqAccordion />
           </div>
         </CourseDetailContainer>

@@ -865,7 +865,7 @@ export default function CanvaContentMasterCoursePage() {
             </h2>
           </div>
 
-          <div className="max-w-4xl mx-auto">
+          <div>
             <CanvaContentMasterFaqAccordion />
           </div>
         </CourseDetailContainer>
