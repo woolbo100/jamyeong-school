@@ -660,7 +660,7 @@ export default function AiEmotionalArtCoursePage() {
           </div>
 
           {/* 6주차 로드맵 카드 그리드 (PC 2열, 모바일 1열) */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {SIX_WEEKS_EXPANDED_CURRICULUM.weeks.map((wk) => (
               <div
                 key={wk.week}
