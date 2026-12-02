@@ -36,7 +36,7 @@ export default function SkillDemo({
   );
 
   return (
-    <section className="w-full bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] text-[#FAF7F2] py-16 md:py-24 border-b border-[#2E2723]">
+    <section className="w-full bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] text-[#FAF7F2] py-16 md:py-24 border-b border-[#2E2723]">
       <div className="site-container">
         {/* 상단 헤더 */}
         <div className="max-w-2xl mb-12 space-y-3">

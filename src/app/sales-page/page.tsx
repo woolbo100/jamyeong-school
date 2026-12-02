@@ -50,7 +50,7 @@ export default function SalesPageDesignPage() {
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션
          ─────────────────────────────────────────────── */}
-      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#0D0B0A]/90 border-b border-[#2E2723] py-3.5 transition-all">
+      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#000000]/90 border-b border-[#2E2723] py-3.5 transition-all">
         <div className="site-container flex items-center justify-between gap-2">
           <Link
             href="/oneday"
@@ -300,7 +300,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 03. CUSTOMER PSYCHOLOGY — 소비자 심리 기반 기획
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -435,7 +435,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 05. PERSUASION STRUCTURE — 설득 기획 공식
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -584,7 +584,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 07. TEMPLATE DESIGN — 템플릿 배치 실습
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -666,7 +666,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 09. SPECIAL BENEFITS — 자동 제작 스킬 2종
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -820,7 +820,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 11. ONE DAY RESULT — 수업 결과물 6종
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -945,7 +945,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 13. CLASS KIT — 수강 혜택
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1050,7 +1050,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 15. FAQ (자주 묻는 질문 6문항)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">

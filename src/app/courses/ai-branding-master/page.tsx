@@ -171,7 +171,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 02. 공감 영역
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -280,7 +280,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 04. 나만의 브랜드를 온라인 서비스로 확장하기
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-14">
           {/* 섹션 헤더 (지침 3번 요구사항) */}
           <div className="text-center space-y-4 max-w-3xl mx-auto">
@@ -482,7 +482,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 05. 하나의 서비스가 완성되는 과정 (6단계 제작 로드맵)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -588,7 +588,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 07. 실제 서비스 제작 사례 (자명스쿨 실전 프로젝트)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -682,7 +682,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 09. 수강 방식
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -785,7 +785,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 11. 강사 활동과 커리어 확장 (핵심 차별화 섹션)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 relative overflow-hidden bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 relative overflow-hidden bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         {/* 은은한 배경 광원 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#B89B6A]/5 blur-[120px] rounded-full pointer-events-none" />
 
@@ -951,7 +951,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 13. 이런 분께 추천합니다
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -1026,7 +1026,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 15. 수강료 및 신청
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer>
           <div className="max-w-2xl mx-auto text-center space-y-8">
             <div className="space-y-3">

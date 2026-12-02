@@ -58,7 +58,7 @@ export default function PaperbookPage() {
       {/* ───────────────────────────────────────────────
           공통 서브 헤더 네비게이션
          ─────────────────────────────────────────────── */}
-      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#0D0B0A]/90 border-b border-[#2E2723] py-3.5 transition-all">
+      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#000000]/90 border-b border-[#2E2723] py-3.5 transition-all">
         <div className="site-container flex items-center justify-between gap-2">
           <Link
             href={PAPERBOOK_CLASS_CONFIG.onedayListUrl}
@@ -283,7 +283,7 @@ export default function PaperbookPage() {
         {/* ───────────────────────────────────────────
             [03. 첫 후킹 섹션 (YOUR FIRST PAPER BOOK)]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-12">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -402,7 +402,7 @@ export default function PaperbookPage() {
         {/* ───────────────────────────────────────────
             [04. WHY PAPER BOOK? (01~04)]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -476,7 +476,7 @@ export default function PaperbookPage() {
         {/* ───────────────────────────────────────────
             [06. 어떤 책을 만들 수 있나요? (YOUR BOOK STYLE 6개 카드)]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -589,7 +589,7 @@ export default function PaperbookPage() {
         {/* ───────────────────────────────────────────
             [08. ONE DAY RESULT (하루 3~4시간 5가지 결과)]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -703,7 +703,7 @@ export default function PaperbookPage() {
         {/* ───────────────────────────────────────────
             [10. HOW IT WORKS (8단계 제작·출판 과정)]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-16">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -802,7 +802,7 @@ export default function PaperbookPage() {
         {/* ───────────────────────────────────────────
             [12. CLASS KIT (수강생 실전 자료 7종)]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-16">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -899,7 +899,7 @@ export default function PaperbookPage() {
         {/* ───────────────────────────────────────────
             [14. AUTHOR BRANDING (종이책과 퍼스널 브랜딩)]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -974,7 +974,7 @@ export default function PaperbookPage() {
            ─────────────────────────────────────────── */}
         <section
           id="class-info"
-          className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]"
+          className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]"
         >
           <div className="site-container">
             <div className="text-center mb-12">

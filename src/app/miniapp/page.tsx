@@ -37,7 +37,7 @@ export default function MiniappPage() {
       {/* ───────────────────────────────────────────────
           공통 서브 헤더 네비게이션
          ─────────────────────────────────────────────── */}
-      <nav className="sticky top-0 z-50 backdrop-blur-md bg-[#0D0B0A]/90 border-b border-[#2E2723] py-3.5 transition-all">
+      <nav className="sticky top-0 z-50 backdrop-blur-md bg-[#000000]/90 border-b border-[#2E2723] py-3.5 transition-all">
         <div className="site-container flex items-center justify-between">
           <Link
             href="/oneday"
@@ -307,7 +307,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             01.2. INSPIRATION (이런 마음을 담은 앱을 만들 수 있어요)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-12">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -420,7 +420,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             02. PROBLEM (WHY MINI APP?)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
           <div className="text-center mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -556,7 +556,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             04. 수업 핵심 결과 (ONE DAY RESULT)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
           <div className="text-center mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -824,7 +824,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             06. 실제 제작 과정 (HOW IT WORKS) - STEP 01 ~ 08
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
           <div className="text-center mb-16">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1057,7 +1057,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             08. 등록까지 쉽게 만드는 제공 자료 7종 (CLASS KIT)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
           <div className="text-center mb-16">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1315,7 +1315,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             10. 완벽한 앱을 만드는 것이 목표가 아닙니다
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
           <div className="text-center mb-12">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1435,7 +1435,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             12. 향후 확장 (BUSINESS EXPANSION)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">

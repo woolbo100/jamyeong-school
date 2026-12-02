@@ -50,7 +50,7 @@ export default function MotionGraphicsPage() {
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션
          ─────────────────────────────────────────────── */}
-      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#0D0B0A]/90 border-b border-[#2E2723] py-3.5 transition-all">
+      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#000000]/90 border-b border-[#2E2723] py-3.5 transition-all">
         <div className="site-container flex items-center justify-between gap-2">
           <Link
             href="/oneday"
@@ -310,7 +310,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 03. TRANSFORMATION — BEFORE & AFTER
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -531,7 +531,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 05. ONE DAY RESULT — 실습 결과물
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -669,7 +669,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 07. CLASS CURRICULUM — 원데이 커리큘럼
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-16">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -867,7 +867,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 09. CLASS KIT — 제공 학습자료
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -942,7 +942,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 11. CREATIVE EXPANSION — 챌린지 확장
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">

@@ -11,10 +11,10 @@
 export const OFFICIAL_BRAND_BACKGROUNDS = {
   // 1. 메인페이지 공식 블랙
   blackHex: "#000000",
-  // 2. 숏드라마 히어로 공식 브라운 그라데이션
+  // 2. 숏드라마 히어로 공식 깊은 고동색 다크 브라운 그라데이션 (오버레이 적용된 실제 렌더링 기준)
   brownBaseHex: "#161311",
   brownGradientCss:
-    "radial-gradient(ellipse at 78% 35%, rgba(199,169,122,0.12) 0%, rgba(36,33,31,0.85) 55%, #161311 100%)",
+    "radial-gradient(ellipse at 78% 35%, rgba(199,169,122,0.06) 0%, #16120E 55%, #0C0A09 100%)",
   // 3. 한지 베이지 공식 색상 및 질감 경로
   hanjiBeigeHex: "#F9F6F0",
   hanjiTextureUrl: "/jamyeong-philosophy/hanji-background.webp",
@@ -58,9 +58,9 @@ export const COURSE_SECTION_THEMES: Record<CourseThemeKey, CourseSectionTheme> =
   },
   officialBrown: {
     key: "officialBrown",
-    name: "SIGNATURE BROWN — 숏드라마 히어로 브라운 그라데이션",
+    name: "SIGNATURE DARK BROWN GRADIENT — 숏드라마 히어로 다크 브라운 그라데이션",
     sectionClass:
-      "bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] text-[#FAF7F2] border-b border-[#2E2723]",
+      "bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] text-[#FAF7F2] border-b border-[#2E2723]",
     cardClass: "bg-[#1B1613] border border-[#362B24]",
     cardHighlightClass: "bg-[#1B1613] border border-[#C6A66B]/50",
     titleClass: "text-[#FAF7F2]",

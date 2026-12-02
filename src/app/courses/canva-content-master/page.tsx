@@ -150,7 +150,7 @@ export default function CanvaContentMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 02. 공감 영역
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -259,7 +259,7 @@ export default function CanvaContentMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 04. 캔바로 만드는 10가지 콘텐츠
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -367,7 +367,7 @@ export default function CanvaContentMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 06. 교육 커리큘럼 (6개 모듈)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-14">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -478,7 +478,7 @@ export default function CanvaContentMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 08. 수강 방식
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -582,7 +582,7 @@ export default function CanvaContentMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 10. 강사 활동과 커리어 확장 (핵심 섹션)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 relative overflow-hidden bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 relative overflow-hidden bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         {/* 은은한 배경 광원 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#B89B6A]/5 blur-[120px] rounded-full pointer-events-none" />
 
@@ -722,7 +722,7 @@ export default function CanvaContentMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 12. 이런 분께 추천합니다
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -796,7 +796,7 @@ export default function CanvaContentMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 14. 수강료 및 신청
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer>
           <div className="max-w-2xl mx-auto text-center space-y-8">
             <div className="space-y-3">

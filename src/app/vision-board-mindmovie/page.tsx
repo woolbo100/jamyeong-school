@@ -62,7 +62,7 @@ export default function VisionBoardMindMoviePage() {
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션
          ─────────────────────────────────────────────── */}
-      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#0D0B0A]/90 border-b border-[#2E2723] py-3.5 transition-all">
+      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#000000]/90 border-b border-[#2E2723] py-3.5 transition-all">
         <div className="site-container flex items-center justify-between gap-2">
           <Link
             href="/oneday"
@@ -336,7 +336,7 @@ export default function VisionBoardMindMoviePage() {
       {/* ═══════════════════════════════════════════════
           SECTION 03. WHY VISION BOARD (공감과 문제 정의)
          ═══════════════════════════════════════════════ */}
-      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
@@ -478,7 +478,7 @@ export default function VisionBoardMindMoviePage() {
       {/* ═══════════════════════════════════════════════
           SECTION 05. SIX DIMENSIONS OF LIFE (삶의 6가지 영역)
          ═══════════════════════════════════════════════ */}
-      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
@@ -630,7 +630,7 @@ export default function VisionBoardMindMoviePage() {
       {/* ═══════════════════════════════════════════════
           SECTION 07. CREATE YOUR VISION (AI 이미지 제작 8단계)
          ═══════════════════════════════════════════════ */}
-      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
@@ -752,7 +752,7 @@ export default function VisionBoardMindMoviePage() {
       {/* ═══════════════════════════════════════════════
           SECTION 09. DIGITAL VISION BOARD (비전보드 실습 & 디자인 3종)
          ═══════════════════════════════════════════════ */}
-      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
@@ -891,7 +891,7 @@ export default function VisionBoardMindMoviePage() {
       {/* ═══════════════════════════════════════════════
           SECTION 11. CREATE YOUR MIND MOVIE (영상 확장 & 프리뷰 슬롯)
          ═══════════════════════════════════════════════ */}
-      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
@@ -1049,7 +1049,7 @@ export default function VisionBoardMindMoviePage() {
       {/* ═══════════════════════════════════════════════
           SECTION 13. FROM VISION TO ACTION (일상 속 실천 4가지)
          ═══════════════════════════════════════════════ */}
-      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
@@ -1179,7 +1179,7 @@ export default function VisionBoardMindMoviePage() {
       {/* ═══════════════════════════════════════════════
           SECTION 15. CLASS KIT & BENEFITS (7가지 제공 예정 자료)
          ═══════════════════════════════════════════════ */}
-      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">
@@ -1262,7 +1262,7 @@ export default function VisionBoardMindMoviePage() {
       {/* ═══════════════════════════════════════════════
           SECTION 17. RECOMMENDED FOR (수강 추천 대상 8가지)
          ═══════════════════════════════════════════════ */}
-      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase">

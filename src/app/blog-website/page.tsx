@@ -67,7 +67,7 @@ export default function BlogWebsiteClassPage() {
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션 (/miniapp 기준 디자인 체계 유지)
          ─────────────────────────────────────────────── */}
-      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#0D0B0A]/90 border-b border-[#2E2723] py-3.5 transition-all">
+      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#000000]/90 border-b border-[#2E2723] py-3.5 transition-all">
         <div className="site-container flex items-center justify-between gap-2">
           <Link
             href={BLOG_WEBSITE_CLASS_CONFIG.onedayListUrl}
@@ -369,7 +369,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [4. 고민 공감 — WHY BLOG WEBSITE?]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -514,7 +514,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [6. 하루 완성 결과물 — ONE DAY RESULT]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -605,7 +605,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [8. 제작 예시 — 기존 APP EXAMPLES 영역 대응]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -713,7 +713,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [10. 커리큘럼 — 기본 버전·심화 버전]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -893,7 +893,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [12. 혜택 자료 — CLASS KIT]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container space-y-10">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -992,7 +992,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [14. 후속 활용 — FIRST RELEASE]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="w-full py-16 md:py-20 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container text-center space-y-6">
           <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
             GROWING DIGITAL SPACE
@@ -1044,7 +1044,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [16. 비즈니스 활용 — BUSINESS EXPANSION]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container space-y-10">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">

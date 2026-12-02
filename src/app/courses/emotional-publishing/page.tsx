@@ -155,7 +155,7 @@ export default function EmotionalPublishingPage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 02. 공감과 문제 제기
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -263,7 +263,7 @@ export default function EmotionalPublishingPage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 04. 내가 만들 수 있는 책 8종 (선택형)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -380,7 +380,7 @@ export default function EmotionalPublishingPage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 06. 핵심 커리큘럼 6개 모듈
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-14">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -488,7 +488,7 @@ export default function EmotionalPublishingPage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 08. 자격 취득 및 작품 평가 (KDMCA 등록정보)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -616,7 +616,7 @@ export default function EmotionalPublishingPage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 09. 수강 혜택 6종
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -691,7 +691,7 @@ export default function EmotionalPublishingPage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 11. 원데이와 자격과정 비교
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -791,7 +791,7 @@ export default function EmotionalPublishingPage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 13. FAQ
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">

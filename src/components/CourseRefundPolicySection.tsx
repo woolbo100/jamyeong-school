@@ -14,7 +14,7 @@ export default function CourseRefundPolicySection({
   return (
     <section 
       aria-label="수강 취소 및 환불 안내"
-      className={`w-full py-16 md:py-24 border-t border-[#B89B6A]/20 bg-[#0C0C0F] text-white selection:bg-[#B89B6A]/30 ${className}`}
+      className={`w-full py-16 md:py-24 border-t border-[#B89B6A]/20 bg-[#000000] text-white selection:bg-[#B89B6A]/30 ${className}`}
     >
       <CourseDetailContainer>
         {/* 상단 섹션 타이틀 */}
@@ -35,7 +35,7 @@ export default function CourseRefundPolicySection({
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
           
           {/* 카드 1. 실시간 라이브 & 원데이클래스 환불 기준 */}
-          <div className="p-6 sm:p-7 rounded-2xl bg-[#141418] border border-[#B89B6A]/25 flex flex-col justify-between space-y-5">
+          <div className="p-6 sm:p-7 rounded-2xl bg-[#11100E] border border-[#B89B6A]/25 flex flex-col justify-between space-y-5">
             <div>
               <div className="flex items-center gap-2 mb-3">
                 <span className="w-2 h-2 rounded-full bg-[#B89B6A] shrink-0" />
@@ -73,7 +73,7 @@ export default function CourseRefundPolicySection({
           </div>
 
           {/* 카드 2. 온라인 정규 과정 & VOD 강의 환불 기준 */}
-          <div className="p-6 sm:p-7 rounded-2xl bg-[#141418] border border-[#B89B6A]/25 flex flex-col justify-between space-y-5">
+          <div className="p-6 sm:p-7 rounded-2xl bg-[#11100E] border border-[#B89B6A]/25 flex flex-col justify-between space-y-5">
             <div>
               <div className="flex items-center gap-2 mb-3">
                 <span className="w-2 h-2 rounded-full bg-[#B89B6A] shrink-0" />
@@ -113,7 +113,7 @@ export default function CourseRefundPolicySection({
         </div>
 
         {/* 카드 3. 환불 신청 방법 및 처리 절차 (KCP 심사 필수 표기) */}
-        <div className="p-6 sm:p-7 rounded-2xl bg-[#121216] border border-white/10 space-y-4 mb-8">
+        <div className="p-6 sm:p-7 rounded-2xl bg-[#0D0C0B] border border-white/10 space-y-4 mb-8">
           <div className="flex items-center gap-2">
             <span className="text-sm font-bold text-[#B89B6A]">✦</span>
             <h3 className="text-sm sm:text-base font-bold text-[#FAF7F2]">

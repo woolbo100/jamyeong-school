@@ -61,7 +61,7 @@ export default function OracleGoodsPage() {
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션
          ─────────────────────────────────────────────── */}
-      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#0D0B0A]/90 border-b border-[#2E2723] py-3.5 transition-all">
+      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#000000]/90 border-b border-[#2E2723] py-3.5 transition-all">
         <div className="site-container flex items-center justify-between gap-2">
           <Link
             href="/oneday"
@@ -354,7 +354,7 @@ export default function OracleGoodsPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 03. WHY EMOTIONAL ORACLE (왜 감성 오라클인가)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center mb-12 md:mb-16 space-y-4">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -508,7 +508,7 @@ export default function OracleGoodsPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 05. THREE CARD STYLES (세 가지 스타일)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -681,7 +681,7 @@ export default function OracleGoodsPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 07. CREATE YOUR OWN ORACLE (카드 제작 기술)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -804,7 +804,7 @@ export default function OracleGoodsPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 09. ORACLE CARD COLLECTION (카드 컬렉션)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -949,7 +949,7 @@ export default function OracleGoodsPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 11. GOODS DESIGN & PRODUCTION (제작 가이드)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1057,7 +1057,7 @@ export default function OracleGoodsPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 13. CURRICULUM (상세 커리큘럼 6단계)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1165,7 +1165,7 @@ export default function OracleGoodsPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 15. ONE DAY DELIVERABLES (결과물 6가지)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1237,7 +1237,7 @@ export default function OracleGoodsPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 17. FAQ (자주 묻는 질문 7문항)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">

@@ -60,7 +60,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션
          ─────────────────────────────────────────────── */}
-      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#0D0B0A]/90 border-b border-[#2E2723] py-3.5 transition-all">
+      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#000000]/90 border-b border-[#2E2723] py-3.5 transition-all">
         <div className="site-container flex items-center justify-between gap-2">
           <Link
             href="/oneday"
@@ -345,7 +345,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 03. WHY EMOTIONAL ART (왜 감성아트인가)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center mb-12 md:mb-16 space-y-4">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -499,7 +499,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 05. THREE ART STYLES (세 가지 예술적 접근)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -673,7 +673,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 07. CREATE YOUR OWN ART (창작 핵심 기술)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -793,7 +793,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 09. ART COLLECTION (작품 컬렉션)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -931,7 +931,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 11. ART TO VALUE (가치 확장)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1049,7 +1049,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 13. CLASS KIT & BENEFITS (제공 예정 자료)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1128,7 +1128,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 15. RECOMMENDED FOR (추천 수강생)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.06)_0%,#16120E_55%,#0C0A09_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
