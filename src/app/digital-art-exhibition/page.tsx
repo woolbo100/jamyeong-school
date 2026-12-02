@@ -56,7 +56,7 @@ const CLASS_CONFIG = {
 
 export default function DigitalArtExhibitionPage() {
   return (
-    <main className="min-h-screen bg-[#0D0B0A] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
+    <main className="min-h-screen bg-[#101010] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션
          ─────────────────────────────────────────────── */}
@@ -84,7 +84,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 01. HERO (상단 소개 · 디지털 아트 비주얼)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3] pt-8 pb-12 md:py-16">
+      <section className="w-full bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5] pt-8 pb-12 md:py-16">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* 좌측 정보 영역 */}
@@ -236,7 +236,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 02. RESULT PREVIEW (완성 결과물 예시 3종)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -345,7 +345,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 03. WHY EMOTIONAL ART (왜 감성아트인가)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center mb-12 md:mb-16 space-y-4">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -398,7 +398,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 04. MY ART WORLD (작품 세계관 기획)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -499,7 +499,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 05. THREE ART STYLES (세 가지 예술적 접근)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -614,7 +614,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 06. BEFORE & AFTER
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -673,7 +673,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 07. CREATE YOUR OWN ART (창작 핵심 기술)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -718,7 +718,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 08. AI EMOTIONAL ART PROMPT SKILL
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -793,7 +793,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 09. ART COLLECTION (작품 컬렉션)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -861,7 +861,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 10. DIGITAL EXHIBITION (디지털 전시관)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -931,7 +931,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 11. ART TO VALUE (가치 확장)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -982,7 +982,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 12. CURRICULUM (상세 커리큘럼 6단계)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1049,7 +1049,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 13. CLASS KIT & BENEFITS (제공 예정 자료)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1090,7 +1090,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 14. ONE DAY DELIVERABLES (결과물 5가지)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1128,7 +1128,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 15. RECOMMENDED FOR (추천 수강생)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1160,7 +1160,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 16. FAQ (자주 묻는 질문 6문항)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1222,7 +1222,7 @@ export default function DigitalArtExhibitionPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 17. RESERVATION (FINAL CTA)
          ═══════════════════════════════════════════════ */}
-      <section id="apply" className="py-20 md:py-28 bg-[#181310] border-b border-[#2A211B] text-center relative overflow-hidden">
+      <section id="apply" className="py-20 md:py-28 text-center relative overflow-hidden bg-[#101010] border-b border-[#262320]">
         {/* 은은한 배경 광원 효과 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#C6A66B]/10 rounded-full blur-3xl pointer-events-none"></div>
 

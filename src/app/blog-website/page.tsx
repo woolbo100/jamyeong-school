@@ -63,7 +63,7 @@ export default function BlogWebsiteClassPage() {
   } as const;
 
   return (
-    <main className="min-h-screen bg-[#0D0B0A] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
+    <main className="min-h-screen bg-[#101010] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션 (/miniapp 기준 디자인 체계 유지)
          ─────────────────────────────────────────────── */}
@@ -95,7 +95,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [2. 상단 히어로]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3] pt-8 pb-12 md:py-16">
+      <section className="w-full bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5] pt-8 pb-12 md:py-16">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* 좌측: 상단 영문, 메인 제목(H1), 서브 제목, 본문, 강조 문구, 핵심 배지, 수업 정보, 신청 버튼 */}
@@ -333,7 +333,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [3. 수업 소개 — 기존 ‘앱인토스란?’ 영역 대응]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-20 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-20 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container text-center space-y-6">
           <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
             ABOUT BLOG WEBSITE
@@ -369,7 +369,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [4. 고민 공감 — WHY BLOG WEBSITE?]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -423,7 +423,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [5. 수강 전후 변화 — TRANSFORMATION]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container space-y-10">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -514,7 +514,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [6. 하루 완성 결과물 — ONE DAY RESULT]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -567,7 +567,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [7. 수업 구성 요약 — PACKAGE INCLUDED]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -605,7 +605,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [8. 제작 예시 — 기존 APP EXAMPLES 영역 대응]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -662,7 +662,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [9. 핵심 차별점 — 내 비즈니스의 온라인 인테리어]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#14100D]">
+      <section className="w-full py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="p-6 sm:p-10 rounded-3xl bg-gradient-to-b from-[#1E1713] to-[#15100D] border-2 border-[#C6A66B]/45 shadow-2xl space-y-8">
             <div className="text-center space-y-3">
@@ -713,7 +713,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [10. 커리큘럼 — 기본 버전·심화 버전]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -866,7 +866,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [11. 핵심 철학 — 기존 NOT JUST CODING 영역 대응]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="p-6 sm:p-10 rounded-3xl bg-[#181310] border border-[#382C23] space-y-6 text-center">
             <span className="inline-block px-3.5 py-1 rounded-full bg-[#241B15] border border-[#3E3024] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
@@ -893,7 +893,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [12. 혜택 자료 — CLASS KIT]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container space-y-10">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -940,7 +940,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [13. 실제 제작 사례 — REAL EXPERIENCE]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -992,7 +992,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [14. 후속 활용 — FIRST RELEASE]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-20 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-20 bg-[#101010] border-b border-[#262320]">
         <div className="site-container text-center space-y-6">
           <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
             GROWING DIGITAL SPACE
@@ -1012,7 +1012,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [15. 추천 대상 — RECOMMENDED FOR]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1044,7 +1044,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [16. 비즈니스 활용 — BUSINESS EXPANSION]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container space-y-10">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1099,7 +1099,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [17. 클래스 안내 — CLASS INFO]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container space-y-8">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1233,7 +1233,7 @@ export default function BlogWebsiteClassPage() {
       {/* ═══════════════════════════════════════════════
           [18. 자주 묻는 질문 — FAQ 8문항]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3]">
+      <section className="w-full py-16 md:py-24 bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#8E6D38] uppercase block">
@@ -1253,7 +1253,7 @@ export default function BlogWebsiteClassPage() {
          ═══════════════════════════════════════════════ */}
       <section
         id="apply"
-        className="w-full py-20 md:py-28 bg-gradient-to-b from-[#120E0C] to-[#0D0B0A]"
+        className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]"
       >
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center space-y-8">

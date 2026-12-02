@@ -58,7 +58,7 @@ export default function PicturebookPage() {
   const spreadPagesSlot = PICTUREBOOK_IMAGES.spreadPages;
 
   return (
-    <main className="min-h-screen bg-[#0D0B0A] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
+    <main className="min-h-screen bg-[#101010] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
       {/* ───────────────────────────────────────────────
           공통 서브 헤더 네비게이션 (/miniapp 기준 디자인 재사용)
          ─────────────────────────────────────────────── */}
@@ -90,7 +90,7 @@ export default function PicturebookPage() {
       {/* ═══════════════════════════════════════════════
           [01. 메인 히어로]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3] pt-8 pb-12 md:py-16">
+      <section className="w-full bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5] pt-8 pb-12 md:py-16">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* 좌측: 라벨, 메인 제목(H1), 강조 문구, 설명, 후킹 문장, 배지, 강의 정보, CTA, 태그 */}
@@ -353,7 +353,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [02. AI 그림책 출판 소개]
            ─────────────────────────────────────────── */}
-        <section className="w-full pt-14 pb-16 md:py-20 border-b border-[#26201B]">
+        <section className="w-full pt-14 pb-16 md:py-20 bg-[#24211E] border-b border-[#36312C]">
           <div className="site-container">
             <div className="p-6 sm:p-8 md:p-10 rounded-3xl bg-[#15110E] border border-[#2E241D] shadow-lg space-y-6">
               <div className="space-y-3">
@@ -402,7 +402,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [03. 공감과 시작의 장벽]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -460,7 +460,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [04. Before / After]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -511,7 +511,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [05. 하루 수업의 4가지 결과]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -567,7 +567,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [06. 수업 구성 요약]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-16 md:py-24 bg-[#120E0C] border-b border-[#26201B]">
+        <section className="w-full py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="p-6 sm:p-8 md:p-10 rounded-3xl bg-[#16120F] border border-[#2E241D] shadow-lg">
               <div className="text-center mb-8">
@@ -608,7 +608,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [07. 제작 가능한 그림책 예시]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -684,7 +684,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [08. 8단계 제작·출판 과정]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
           <div className="site-container">
             <div className="text-center mb-16">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -743,7 +743,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [09. 강의 핵심 철학]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-14 md:py-20 border-b border-[#26201B]">
+        <section className="w-full py-14 md:py-20 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="max-w-3xl mx-auto">
               <div className="p-7 md:p-10 rounded-3xl bg-gradient-to-b from-[#1C1510] to-[#140F0D] border border-[#3E3024] text-center shadow-lg space-y-4">
@@ -771,7 +771,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [10. 수강생 혜택 6종]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="text-center mb-16">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -851,7 +851,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [11. 실제 그림책·출판 사례]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -927,7 +927,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [12. 첫 책 이후의 성장]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="text-center mb-12">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -973,7 +973,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [13. 추천 대상]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1005,7 +1005,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [14. 작가 브랜딩·커리어 확장]
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1117,7 +1117,7 @@ export default function PicturebookPage() {
            ─────────────────────────────────────────── */}
         <section
           id="class-info"
-          className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]"
+          className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]"
         >
           <div className="site-container">
             <div className="text-center mb-12">
@@ -1266,7 +1266,7 @@ export default function PicturebookPage() {
         {/* ───────────────────────────────────────────
             [16. FAQ] - 자명스쿨 시그니처 웜베이지 배경 + 키보드 접근성 아코디언
            ─────────────────────────────────────────── */}
-        <section className="w-full bg-[#F9F6F0] text-[#2E2723] py-20 md:py-28 border-b border-[#E8DFD3]">
+        <section className="w-full bg-[#F5F0E7] text-[#2E2723] py-20 md:py-28 border-b border-[#E5D7C5]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs md:text-sm font-bold tracking-[0.2em] text-[#8E6D38] uppercase mb-3 block">
@@ -1292,7 +1292,7 @@ export default function PicturebookPage() {
            ─────────────────────────────────────────── */}
         <section
           id="apply"
-          className="w-full py-20 md:py-28 bg-gradient-to-b from-[#14100E] to-[#0A0807] relative overflow-hidden"
+          className="w-full py-20 md:py-28 relative overflow-hidden bg-[#101010] border-b border-[#262320]"
         >
           <div
             className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] pointer-events-none opacity-15 blur-[140px]"

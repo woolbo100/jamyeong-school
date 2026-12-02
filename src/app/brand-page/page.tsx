@@ -65,7 +65,7 @@ export default function BrandPageClassPage() {
   } as const;
 
   return (
-    <main className="min-h-screen bg-[#0D0B0A] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
+    <main className="min-h-screen bg-[#101010] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션 (/saju 기준 디자인 체계 동일 유지)
          ─────────────────────────────────────────────── */}
@@ -97,7 +97,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [2. 상단 히어로]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3] pt-8 pb-12 md:py-16">
+      <section className="w-full bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5] pt-8 pb-12 md:py-16">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* 좌측: 상단 영문, 메인 제목(H1), 서브 제목, 본문, 강조 문구, 핵심 배지, 수업 정보, 신청 버튼 */}
@@ -355,7 +355,7 @@ export default function BrandPageClassPage() {
       {/* ───────────────────────────────────────────────
           [2.5. 바이브코딩 입문 안내 배너]
          ─────────────────────────────────────────────── */}
-      <section className="w-full py-12 md:py-16 bg-[#F5EFE6] text-[#2E2723] border-b border-[#E8DFD3]">
+      <section className="w-full py-12 md:py-16 text-[#2E2723] bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="max-w-3xl mx-auto p-6 sm:p-8 rounded-2xl bg-white border border-[#E8DFD3] shadow-sm text-center space-y-3">
             <span className="inline-block px-3.5 py-1 rounded-full bg-[#C6A66B]/15 text-[#8E6D38] text-xs font-bold tracking-wider uppercase">
@@ -379,7 +379,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [3. ABOUT BRAND PAGE — 기존 서비스 소개 대응]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-20 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-20 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container text-center space-y-6">
           <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
             ABOUT BRAND PAGE
@@ -419,7 +419,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [4. 고민 공감 — WHY BRAND PAGE?]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -474,7 +474,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [5. 수강 전후 변화 — TRANSFORMATION]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -525,7 +525,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [6. 하루 완성 결과물 — ONE DAY RESULT]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -582,7 +582,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [7. 수업 구성 요약 — PACKAGE INCLUDED]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -620,7 +620,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [8. 디자인 예시 — DESIGN EXAMPLES]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -680,7 +680,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [9. 핵심 차별점 — CORE DIFFERENTIATOR]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#14100D]">
+      <section className="w-full py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="p-6 sm:p-10 rounded-3xl bg-gradient-to-b from-[#1E1713] to-[#15100D] border-2 border-[#C6A66B]/45 shadow-2xl space-y-8">
             <div className="text-center space-y-3">
@@ -771,7 +771,7 @@ export default function BrandPageClassPage() {
           [10. 제작 과정 — HOW IT WORKS]
           8단계 커리큘럼 + 4시간 기준 시간 구성안 표
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -862,7 +862,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [11. 혜택 자료 — CLASS KIT]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container space-y-10">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -910,7 +910,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [12. 실제 제작 사례 — REAL EXPERIENCE]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -962,7 +962,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [13. 후속 확장 — FIRST RELEASE & EXPANSION]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-20 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-20 bg-[#101010] border-b border-[#262320]">
         <div className="site-container text-center space-y-6">
           <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
             FIRST RELEASE & EXPANSION
@@ -994,7 +994,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [14. 추천 대상 — RECOMMENDED FOR]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1026,7 +1026,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [15. 활용 방향 — BUSINESS EXPANSION]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className="w-full py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1069,7 +1069,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [15.5. 학습 경로 — START YOUR VIBE CODING JOURNEY]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-20 md:py-28 border-b border-[#221C18] bg-[#0E0B09]">
+      <section className="w-full py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center mb-16 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1225,7 +1225,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [16. 클래스 안내 — CLASS INFO]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container space-y-8">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1331,7 +1331,7 @@ export default function BrandPageClassPage() {
       {/* ═══════════════════════════════════════════════
           [17. 자주 묻는 질문 — FAQ 6문항]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3]">
+      <section className="w-full py-16 md:py-24 bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#8E6D38] uppercase block">
@@ -1351,7 +1351,7 @@ export default function BrandPageClassPage() {
          ═══════════════════════════════════════════════ */}
       <section
         id="apply"
-        className="w-full py-20 md:py-28 bg-gradient-to-b from-[#120E0C] to-[#0D0B0A]"
+        className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]"
       >
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center space-y-8">

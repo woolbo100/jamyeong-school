@@ -46,7 +46,7 @@ const CLASS_CONFIG = {
 
 export default function HealingPlaylistPage() {
   return (
-    <main className="min-h-screen bg-[#0D0B0A] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
+    <main className="min-h-screen bg-[#101010] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션
          ─────────────────────────────────────────────── */}
@@ -74,7 +74,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 01. HERO (상단 소개 · 플레이리스트 비주얼)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3] pt-8 pb-12 md:py-16">
+      <section className="w-full bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5] pt-8 pb-12 md:py-16">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* 좌측 정보 영역 */}
@@ -233,7 +233,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 02. RESULT PREVIEW (완성 결과물 예시 3종)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12 md:mb-16">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -345,7 +345,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 03. WHY PLAYLIST (문제 제기 및 5대 공감)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -394,7 +394,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 04. BRAND CONCEPT (나만의 채널 차별화)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -472,7 +472,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 05. THREE CONTENT STYLES (3가지 플레이리스트)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -592,7 +592,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 06. BEFORE & AFTER
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -656,7 +656,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 07. AI MUSIC CREATION (AI 음악 제작 8대 학습)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -701,7 +701,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 08. SPECIAL SKILL (음악 구조화 프롬프트 스킬)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -791,7 +791,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 09. VISUAL CREATION (감성 배경 영상)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -863,7 +863,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 10. PLAYLIST EDITING (영상 편집)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -912,7 +912,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 11. YOUTUBE UPLOAD (유튜브 업로드 및 SEO)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -956,7 +956,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 12. YOUTUBE CHANNEL STRATEGY (지속 전략)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1028,7 +1028,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 13. CURRICULUM (실전 커리큘럼 6단계)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1098,7 +1098,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 14. CLASS KIT (수강 혜택 6종)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1167,7 +1167,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 15. ONE DAY RESULT (수업 결과물 5대 산출물)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1216,7 +1216,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 16. RECOMMENDED FOR (추천 대상)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1258,7 +1258,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 17. FAQ (자주 묻는 질문 6문항)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1320,7 +1320,7 @@ export default function HealingPlaylistPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 18. FINAL CTA & REFUND POLICY
          ═══════════════════════════════════════════════ */}
-      <section id="apply" className="py-20 md:py-28 bg-[#181310] border-b border-[#2A211B] text-center relative overflow-hidden">
+      <section id="apply" className="py-20 md:py-28 text-center relative overflow-hidden bg-[#101010] border-b border-[#262320]">
         {/* 은은한 배경 광원 효과 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#C6A66B]/10 rounded-full blur-3xl pointer-events-none"></div>
 

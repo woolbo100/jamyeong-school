@@ -62,12 +62,12 @@ function CareerIcon({ type }: { type: "certificate" | "lecture" | "portfolio" | 
 
 export default function AiEmotionalArtCoursePage() {
   return (
-    <div className="min-h-screen bg-[#0C0B0A] text-white selection:bg-[#B89B6A]/30 selection:text-white overflow-x-hidden">
+    <div className="min-h-screen bg-[#101010] text-white selection:bg-[#B89B6A]/30 selection:text-white overflow-x-hidden">
       
       {/* ─────────────────────────────────────────────────────────────
           SECTION 01. 메인 히어로
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 border-b border-[#B89B6A]/20 overflow-hidden">
+      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden bg-[#101010] border-b border-[#262320]">
         {/* 은은한 샴페인 골드 오로라 배경 */}
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#B89B6A]/10 blur-[140px] rounded-full pointer-events-none" />
 
@@ -156,7 +156,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           신규 SECTION A. 감성 후킹 영역 (에디토리얼 레이아웃)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-24 md:py-32 border-b border-[#B89B6A]/20 bg-gradient-to-b from-[#0C0B0A] via-[#141210] to-[#0F0E0D] relative overflow-hidden">
+      <section className="py-24 md:py-32 relative overflow-hidden bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         {/* 잔잔한 샴페인 빛 배경 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#B89B6A]/5 blur-[150px] rounded-full pointer-events-none" />
 
@@ -202,7 +202,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           신규 SECTION B. 공감과 문제 인식 (감성 공감 카드 4종)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -250,7 +250,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           신규 SECTION C. 자명스쿨의 교육 철학 (3단계 시각화)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0C0B0A]">
+      <section className="py-20 md:py-28 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer className="space-y-14">
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -310,7 +310,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 02. 공감 및 문제 제기
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -358,7 +358,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 03. 이 과정에서 얻는 세 가지 결과
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
         <CourseDetailContainer className="space-y-14">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -419,7 +419,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 04. 무엇을 만들 수 있나요? (6가지 작품 유형)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -483,7 +483,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 05. 작품 완성 5단계 프로세스
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -523,7 +523,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           신규 SECTION D. 6가지 감성 포트폴리오
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-[#B89B6A]/20 bg-gradient-to-b from-[#0C0B0A] via-[#141210] to-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -581,7 +581,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 06. 교육 커리큘럼 (6개 모듈)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
         <CourseDetailContainer className="space-y-14">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -640,7 +640,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           신규 SECTION E. 감성 아트 6주 확장 커리큘럼 (타임라인 로드맵)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-[#B89B6A]/20 bg-[#0C0B0A]">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-14">
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -706,7 +706,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 07. 수강 방식
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -753,7 +753,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 08. 자격 취득 및 작품 평가 (KDMCA 등록정보)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -810,7 +810,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 09. 커리어 확장
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 relative overflow-hidden">
+      <section className="py-20 md:py-28 relative overflow-hidden bg-[#24211E] border-b border-[#36312C]">
         {/* 은은한 배경 광원 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#B89B6A]/5 blur-[120px] rounded-full pointer-events-none" />
 
@@ -881,7 +881,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           신규 SECTION G. 창작에서 지도사 활동으로 (4대 활동 분야)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-[#B89B6A]/20 bg-gradient-to-b from-[#0F0E0D] to-[#0C0B0A]">
+      <section className="py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -942,7 +942,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 10. 실제 작품 및 수강생 후기 (정직한 슬롯 준비)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -1011,7 +1011,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           신규 SECTION F. 온라인 전시회 특별 경험 (대형 갤러리 컷 & 5단계)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-24 md:py-32 border-b border-[#B89B6A]/20 bg-gradient-to-b from-[#0C0B0A] via-[#141210] to-[#0F0E0D] relative overflow-hidden">
+      <section className="py-24 md:py-32 relative overflow-hidden bg-[#101010] border-b border-[#262320]">
         {/* 잔잔한 갤러리 앰비언트 조명 */}
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-[#B89B6A]/8 blur-[160px] rounded-full pointer-events-none" />
 
@@ -1115,7 +1115,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 11. 이런 분께 추천합니다
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -1150,7 +1150,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 12. 원데이와 자격과정의 차이
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -1189,7 +1189,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 13. 수강료 및 신청 안내
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer>
           <div className="max-w-2xl mx-auto text-center space-y-8">
             <div className="space-y-3">
@@ -1241,7 +1241,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 14. FAQ 및 취소/환불 안내
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -1264,7 +1264,7 @@ export default function AiEmotionalArtCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 15. 최종 CTA
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-24 md:py-32 text-center bg-gradient-to-b from-[#0C0B0A] via-[#141210] to-[#0A0908] relative overflow-hidden">
+      <section className="py-24 md:py-32 text-center relative overflow-hidden bg-[#101010] border-b border-[#262320]">
         {/* 잔잔한 광원 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#B89B6A]/10 blur-[150px] rounded-full pointer-events-none" />
 

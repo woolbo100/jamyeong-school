@@ -46,7 +46,7 @@ const CLASS_CONFIG = {
 
 export default function MotionGraphicsPage() {
   return (
-    <main className="min-h-screen bg-[#0D0B0A] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
+    <main className="min-h-screen bg-[#101010] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션
          ─────────────────────────────────────────────── */}
@@ -74,7 +74,7 @@ export default function MotionGraphicsPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 01. HERO (상단 소개 · 숏폼 프리뷰 목업)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3] pt-8 pb-12 md:py-16">
+      <section className="w-full bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5] pt-8 pb-12 md:py-16">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* 좌측 정보 영역 */}
@@ -239,7 +239,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 02. WHY MOTION GRAPHICS — 문제 제기
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -310,7 +310,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 03. TRANSFORMATION — BEFORE & AFTER
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -397,7 +397,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 04. TWO CREATIVE STYLES — 2가지 콘텐츠 콘셉트
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="text-center mb-16">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -531,7 +531,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 05. ONE DAY RESULT — 실습 결과물
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -601,7 +601,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 06. HOW IT WORKS — 실전 제작 과정
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
           <div className="site-container">
             <div className="text-center mb-16">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -669,7 +669,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 07. CLASS CURRICULUM — 원데이 커리큘럼
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
           <div className="site-container">
             <div className="text-center mb-16">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -808,7 +808,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 08. PREREQUISITES — 수강 전 준비 안내
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="max-w-3xl mx-auto text-center space-y-6">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase block">
@@ -867,7 +867,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 09. CLASS KIT — 제공 학습자료
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -905,7 +905,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 10. RECOMMENDED FOR — 추천 대상
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -942,7 +942,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 11. CREATIVE EXPANSION — 챌린지 확장
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#120E0C] border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -981,7 +981,7 @@ export default function MotionGraphicsPage() {
         {/* ───────────────────────────────────────────
             SECTION 12. FAQ — 자주 묻는 질문
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 border-b border-[#26201B]">
+        <section className="w-full py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1038,7 +1038,7 @@ export default function MotionGraphicsPage() {
            ─────────────────────────────────────────── */}
         <section
           id="apply"
-          className="w-full py-20 md:py-28 bg-gradient-to-b from-[#14100E] to-[#0A0807] relative overflow-hidden"
+          className="w-full py-20 md:py-28 relative overflow-hidden bg-[#101010] border-b border-[#262320]"
         >
           <div
             className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] pointer-events-none opacity-15 blur-[140px]"

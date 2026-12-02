@@ -46,7 +46,7 @@ const CLASS_CONFIG = {
 
 export default function SalesPageDesignPage() {
   return (
-    <main className="min-h-screen bg-[#0D0B0A] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
+    <main className="min-h-screen bg-[#101010] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션
          ─────────────────────────────────────────────── */}
@@ -74,7 +74,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 01. HERO (상단 소개 & 상세페이지 목업)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3] pt-8 pb-12 md:py-16">
+      <section className="w-full bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5] pt-8 pb-12 md:py-16">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* 좌측 정보 영역 */}
@@ -242,7 +242,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 02. PROBLEM — 문제 제기 (5대 문제 카드)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -300,7 +300,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 03. CUSTOMER PSYCHOLOGY — 소비자 심리 기반 기획
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -370,7 +370,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 04. BEFORE & AFTER (4대 비교)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -435,7 +435,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 05. PERSUASION STRUCTURE — 설득 기획 공식
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -489,7 +489,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 06. VISUAL SOURCE CREATION — 상세페이지용 소스 제작
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -584,7 +584,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 07. TEMPLATE DESIGN — 템플릿 배치 실습
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -626,7 +626,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 08. AI VISUAL CREATION — Flow 활용
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -666,7 +666,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 09. SPECIAL BENEFITS — 자동 제작 스킬 2종
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -765,7 +765,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 10. AUTOMATION WORKFLOW — 전체 제작 흐름
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -820,7 +820,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 11. ONE DAY RESULT — 수업 결과물 6종
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -870,7 +870,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 12. CURRICULUM — 단계별 강의 구성 (PART 01~07)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -945,7 +945,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 13. CLASS KIT — 수강 혜택
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1008,7 +1008,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 14. RECOMMENDED FOR — 추천 대상
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#120E0C]">
+      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1050,7 +1050,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 15. FAQ (자주 묻는 질문 6문항)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 border-b border-[#2A211B] bg-[#0D0B0A]">
+      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1112,7 +1112,7 @@ export default function SalesPageDesignPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 16. FINAL CTA & REFUND POLICY
          ═══════════════════════════════════════════════ */}
-      <section id="apply" className="py-20 md:py-28 bg-[#181310] border-b border-[#2A211B] text-center relative overflow-hidden">
+      <section id="apply" className="py-20 md:py-28 text-center relative overflow-hidden bg-[#101010] border-b border-[#262320]">
         {/* 은은한 배경 광원 효과 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#C6A66B]/10 rounded-full blur-3xl pointer-events-none"></div>
 

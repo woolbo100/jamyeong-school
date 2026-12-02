@@ -62,12 +62,12 @@ function CareerIcon({ type }: { type: "certificate" | "lecture" | "portfolio" | 
 
 export default function AiBrandingMasterCoursePage() {
   return (
-    <div className="min-h-screen bg-[#0C0B0A] text-white selection:bg-[#B89B6A]/30 selection:text-white overflow-x-hidden">
+    <div className="min-h-screen bg-[#101010] text-white selection:bg-[#B89B6A]/30 selection:text-white overflow-x-hidden">
       
       {/* ─────────────────────────────────────────────────────────────
           SECTION 01. 메인 히어로
          ───────────────────────────────────────────────────────────── */}
-      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 border-b border-[#B89B6A]/20 overflow-hidden">
+      <section className="relative pt-28 pb-20 md:pt-36 md:pb-28 overflow-hidden bg-[#101010] border-b border-[#262320]">
         {/* 은은한 샴페인 골드 오로라 배경 */}
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#B89B6A]/10 blur-[140px] rounded-full pointer-events-none" />
 
@@ -171,7 +171,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 02. 공감 영역
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -219,7 +219,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 03. 이 과정의 세 가지 핵심 결과
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-14">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -280,7 +280,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 04. 나만의 브랜드를 온라인 서비스로 확장하기
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer className="space-y-14">
           {/* 섹션 헤더 (지침 3번 요구사항) */}
           <div className="text-center space-y-4 max-w-3xl mx-auto">
@@ -407,7 +407,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           [신규 섹션: 전자책 판매 자동화 퍼널] (지침 4번)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-gradient-to-b from-[#12100E] via-[#16120F] to-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-12">
           {/* 섹션 헤더 */}
           <div className="text-center space-y-4 max-w-3xl mx-auto">
@@ -482,7 +482,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 05. 하나의 서비스가 완성되는 과정 (6단계 제작 로드맵)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -524,7 +524,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 06. 교육 커리큘럼 (6개 모듈)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-14">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -588,7 +588,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 07. 실제 서비스 제작 사례 (자명스쿨 실전 프로젝트)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -645,7 +645,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 08. 수강 후 남는 4대 결과물
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -682,7 +682,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 09. 수강 방식
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -728,7 +728,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 10. 자격 취득 및 검정 안내 (KDMCA 등록정보)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -785,7 +785,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 11. 강사 활동과 커리어 확장 (핵심 차별화 섹션)
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 relative overflow-hidden">
+      <section className="py-20 md:py-28 relative overflow-hidden bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         {/* 은은한 배경 광원 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#B89B6A]/5 blur-[120px] rounded-full pointer-events-none" />
 
@@ -882,7 +882,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 12. 실제 수강생 작품과 후기
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -951,7 +951,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 13. 이런 분께 추천합니다
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -986,7 +986,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 14. 원데이와 마스터 강사 과정 비교
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -1026,7 +1026,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 15. 수강료 및 신청
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5">
+      <section className="py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
         <CourseDetailContainer>
           <div className="max-w-2xl mx-auto text-center space-y-8">
             <div className="space-y-3">
@@ -1089,7 +1089,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 16. FAQ 및 환불 안내
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-20 md:py-28 border-b border-white/5 bg-[#0F0E0D]">
+      <section className="py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
@@ -1112,7 +1112,7 @@ export default function AiBrandingMasterCoursePage() {
       {/* ─────────────────────────────────────────────────────────────
           SECTION 17. 최종 CTA
          ───────────────────────────────────────────────────────────── */}
-      <section className="py-24 md:py-32 text-center bg-gradient-to-b from-[#0C0B0A] to-[#141210]">
+      <section className="py-24 md:py-32 text-center bg-[#101010] border-b border-[#262320]">
         <CourseDetailContainer>
           <div className="max-w-3xl mx-auto space-y-6">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-snug break-keep">
