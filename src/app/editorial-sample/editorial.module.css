@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "Editorial Batang";
+  src: url("/jamyeong-philosophy/jamyeong-serif.woff2") format("woff2");
+  font-display: swap;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.editorialRoot {
+  --paper-base: #faf6ef;
+  --paper-warm: #f3ece1;
+  --paper-sand: #e7ddd0;
+  --ink-deep: #241f1b;
+  --ink-muted: #665c52;
+  --ink-soft: #8c8073;
+  --accent-terracotta: #9e6246;
+  --accent-sage: #6b7463;
+  --hairline: rgba(36, 31, 27, 0.14);
+
+  background-color: var(--paper-base);
+  color: var(--ink-deep);
+  position: relative;
+}
+
+.serifDisplay {
+  font-family: "Editorial Batang", "Nanum Myeongjo", "Batang", Georgia, serif;
+}
+
+/* 미세 종이 질감 오버레이 (SVG Fractal Noise) */
+.paperGrain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+}
+
+/* 자연광 창살 빛 레이어 */
+.sunlightOverlay {
+  background:
+    radial-gradient(ellipse 65% 55% at 82% 18%, rgba(255, 246, 224, 0.85) 0%, rgba(250, 246, 239, 0) 70%),
+    linear-gradient(125deg, rgba(255, 250, 238, 0.55) 0%, rgba(243, 236, 225, 0) 48%, rgba(215, 198, 176, 0.22) 100%);
+}
+
+/* 매거진 드롭캡 */
+.dropCap::first-letter {
+  font-family: "Editorial Batang", Georgia, serif;
+  float: left;
+  font-size: 3.35rem;
+  line-height: 0.88;
+  padding-right: 0.65rem;
+  padding-top: 0.25rem;
+  color: var(--accent-terracotta);
+}
+
+/* 종이책 실물 감성 그림자 */
+.bookShadow {
+  box-shadow:
+    0 24px 48px -18px rgba(48, 36, 24, 0.18),
+    0 8px 18px -6px rgba(48, 36, 24, 0.1);
+}
