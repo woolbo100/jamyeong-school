@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
 import CourseRefundPolicySection from "@/components/CourseRefundPolicySection";
+import { COURSE_SECTION_THEMES as T } from "@/styles/courseSectionThemes";
 import {
   SAJU_CLASS_CONFIG,
   SAJU_IMAGES,
@@ -67,7 +68,7 @@ export default function SajuClassPage() {
   } as const;
 
   return (
-    <main className="min-h-screen bg-[#0D0B0A] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
+    <main className="min-h-screen bg-[#111110] text-[#F7F3EB] selection:bg-[#C7A97A]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션 (/miniapp 기준 디자인 체계 유지)
          ─────────────────────────────────────────────── */}
@@ -97,9 +98,9 @@ export default function SajuClassPage() {
       </nav>
 
       {/* ═══════════════════════════════════════════════
-          [2. 상단 히어로 영역]
+          [2. 상단 히어로 영역] — Theme C (Editorial Ivory)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3] pt-8 pb-12 md:py-16">
+      <section className={`w-full ${T.editorialIvory.sectionClass} pt-8 pb-12 md:py-16`}>
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* 좌측: 상단 배지, 메인 후킹 문구, 제목(H1), 서브 문구, 핵심 혜택 3가지, 수업 정보, 신청 버튼 */}
@@ -381,22 +382,22 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [신규 섹션 3: 왜 만세력 계산이 중요할까요?]
+          [신규 섹션 3: 왜 만세력 계산이 중요할까요?] — Theme A (Premium Black)
           히어로 영역 바로 아래, 커리큘럼 소개 전 배치
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className={`w-full py-16 md:py-24 ${T.premiumBlack.sectionClass}`}>
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-4">
-            <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
+            <span className={`inline-block px-3.5 py-1 rounded-full ${T.premiumBlack.badgeClass} text-xs font-bold tracking-wider uppercase`}>
               {SAJU_WHY_CALCULATION.badge}
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.premiumBlack.titleClass} leading-tight break-keep`}>
               {SAJU_WHY_CALCULATION.titleLine1} <br />
-              <span className="text-[#D6C6A8]">
+              <span className="text-[#E6D5B8]">
                 {SAJU_WHY_CALCULATION.titleLine2}
               </span>
             </h2>
-            <div className="space-y-2 text-sm sm:text-base text-[#B8A89A] leading-relaxed break-keep pt-2">
+            <div className={`space-y-2 text-sm sm:text-base ${T.premiumBlack.bodyClass} leading-relaxed break-keep pt-2`}>
               {SAJU_WHY_CALCULATION.description.map((p, idx) => (
                 <p key={idx}>{p}</p>
               ))}
@@ -406,57 +407,57 @@ export default function SajuClassPage() {
           {/* 비교 카드: PC 2열, 모바일 1열 / 오른쪽 카드 시각적 강조 */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
             {/* 좌측 카드: 일반적인 AI 사주 사이트 제작 */}
-            <div className="p-6 sm:p-8 rounded-3xl bg-[#17120F] border border-[#2B221D] flex flex-col justify-between space-y-6">
+            <div className={`p-6 sm:p-8 rounded-3xl ${T.premiumBlack.cardClass} flex flex-col justify-between space-y-6`}>
               <div className="space-y-3">
-                <span className="inline-block px-3 py-1 rounded-lg bg-zinc-800/80 border border-zinc-700 text-zinc-300 text-xs font-bold">
+                <span className="inline-block px-3 py-1 rounded-lg bg-[#2A2622] border border-[#3E3832] text-[#D4CBBF] text-xs font-bold">
                   기존 방식의 한계
                 </span>
-                <h3 className="text-lg sm:text-xl font-bold text-[#E5DCD3] break-keep">
+                <h3 className={`text-lg sm:text-xl font-bold ${T.premiumBlack.titleClass} break-keep`}>
                   {SAJU_WHY_CALCULATION.generalAi.title}
                 </h3>
               </div>
               <ul className="space-y-3">
                 {SAJU_WHY_CALCULATION.generalAi.points.map((pt, idx) => (
-                  <li key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-[#A8988B] leading-relaxed break-keep">
-                    <span className="w-5 h-5 rounded-full bg-zinc-800 text-zinc-400 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">
+                  <li key={idx} className={`flex items-start gap-3 text-xs sm:text-sm ${T.premiumBlack.mutedClass} leading-relaxed break-keep`}>
+                    <span className="w-5 h-5 rounded-full bg-[#2A2622] text-[#A89E92] flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">
                       ✕
                     </span>
                     <span>{pt}</span>
                   </li>
                 ))}
               </ul>
-              <div className="p-3.5 rounded-xl bg-[#130F0D] border border-zinc-800/80 text-center">
-                <p className="text-xs text-zinc-400">
+              <div className="p-3.5 rounded-xl bg-[#161513] border border-[#2D2925] text-center">
+                <p className="text-xs text-[#A89E92]">
                   ⚠️ 기초 데이터 오류로 인한 신뢰도 하락 위험
                 </p>
               </div>
             </div>
 
             {/* 우측 카드: 자명스쿨 실전 템플릿 활용 (시각적 강조) */}
-            <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-b from-[#221A14] to-[#18120E] border-2 border-[#C6A66B] shadow-2xl flex flex-col justify-between space-y-6 relative overflow-hidden">
-              <div className="absolute top-0 right-0 bg-[#C6A66B] text-[#140F0A] text-[10px] sm:text-xs font-black px-3.5 py-1 rounded-bl-xl tracking-wider">
+            <div className="p-6 sm:p-8 rounded-3xl bg-[#201E1C] border-2 border-[#C7A97A] shadow-xl flex flex-col justify-between space-y-6 relative overflow-hidden">
+              <div className="absolute top-0 right-0 bg-[#C7A97A] text-[#111110] text-[10px] sm:text-xs font-black px-3.5 py-1 rounded-bl-xl tracking-wider">
                 자명스쿨의 차별점
               </div>
               <div className="space-y-3">
-                <span className="inline-block px-3 py-1 rounded-lg bg-[#C6A66B]/20 border border-[#C6A66B]/40 text-[#C6A66B] text-xs font-extrabold">
+                <span className="inline-block px-3 py-1 rounded-lg bg-[#C7A97A]/20 border border-[#C7A97A]/40 text-[#C7A97A] text-xs font-extrabold">
                   검증된 솔루션
                 </span>
-                <h3 className="text-lg sm:text-xl font-extrabold text-[#FAF7F2] break-keep">
+                <h3 className="text-lg sm:text-xl font-extrabold text-[#F7F3EB] break-keep">
                   {SAJU_WHY_CALCULATION.jamyeongTemplate.title}
                 </h3>
               </div>
               <ul className="space-y-3">
                 {SAJU_WHY_CALCULATION.jamyeongTemplate.points.map((pt, idx) => (
-                  <li key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-[#EDE6DC] font-semibold leading-relaxed break-keep">
-                    <span className="w-5 h-5 rounded-full bg-[#C6A66B] text-[#1A1410] flex items-center justify-center text-xs font-black shrink-0 mt-0.5">
+                  <li key={idx} className="flex items-start gap-3 text-xs sm:text-sm text-[#F7F3EB] font-semibold leading-relaxed break-keep">
+                    <span className="w-5 h-5 rounded-full bg-[#C7A97A] text-[#111110] flex items-center justify-center text-xs font-black shrink-0 mt-0.5">
                       ✓
                     </span>
                     <span>{pt}</span>
                   </li>
                 ))}
               </ul>
-              <div className="p-3.5 rounded-xl bg-[#1C1510] border border-[#C6A66B]/40 text-center">
-                <p className="text-xs sm:text-sm font-bold text-[#D6C6A8]">
+              <div className="p-3.5 rounded-xl bg-[#161513] border border-[#C7A97A]/40 text-center">
+                <p className="text-xs sm:text-sm font-bold text-[#E6D5B8]">
                   ✨ 신뢰할 수 있는 만세력 엔진 탑재로 빠른 출시 가능
                 </p>
               </div>
@@ -466,21 +467,21 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [신규 섹션 4: 핵심 혜택 — 검증된 만세력 계산 웹 템플릿 제공]
+          [신규 섹션 4: 핵심 혜택 — 검증된 만세력 계산 웹 템플릿 제공] — Theme B (Signature Brown)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className={`w-full py-16 md:py-24 ${T.signatureBrown.sectionClass}`}>
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-3">
-            <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
+            <span className={`inline-block px-3.5 py-1 rounded-full ${T.signatureBrown.badgeClass} text-xs font-bold tracking-wider uppercase`}>
               {SAJU_CORE_BENEFITS.badge}
             </span>
-            <p className="text-sm sm:text-base font-bold text-[#D6C6A8]">
+            <p className={`text-sm sm:text-base font-bold ${T.signatureBrown.labelClass}`}>
               {SAJU_CORE_BENEFITS.titleSub}
             </p>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.signatureBrown.titleClass} leading-tight break-keep`}>
               {SAJU_CORE_BENEFITS.titleMain}
             </h2>
-            <p className="text-base md:text-lg text-[#A8988B] leading-[1.8] break-keep pt-2">
+            <p className={`text-base md:text-lg ${T.signatureBrown.bodyClass} leading-[1.8] break-keep pt-2`}>
               {SAJU_CORE_BENEFITS.description}
             </p>
           </div>
@@ -490,21 +491,21 @@ export default function SajuClassPage() {
             {SAJU_CORE_BENEFITS.cards.map((card) => (
               <div
                 key={card.num}
-                className="p-6 rounded-2xl bg-[#161210] border border-[#2E241E] hover:border-[#C6A66B]/60 transition-all flex flex-col justify-between space-y-4 group"
+                className={`p-6 rounded-2xl ${T.signatureBrown.cardClass} hover:border-[#E6D5B8]/60 transition-all flex flex-col justify-between space-y-4 group`}
               >
                 <div className="space-y-3">
                   <div className="flex items-center justify-between">
-                    <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-[#C6A66B]/15 border border-[#C6A66B]/40 text-[#C6A66B] text-sm font-black">
+                    <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-[#C7A97A]/20 border border-[#E6D5B8]/40 text-[#E6D5B8] text-sm font-black">
                       {card.num}
                     </span>
-                    <span className="text-[10px] font-bold text-[#C6A66B] px-2 py-0.5 rounded-full bg-[#201813] border border-[#34271D]">
+                    <span className="text-[10px] font-bold text-[#E6D5B8] px-2 py-0.5 rounded-full bg-[#38291F] border border-[#5C493B]">
                       {card.tag}
                     </span>
                   </div>
-                  <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep group-hover:text-[#D6C6A8] transition-colors">
+                  <h3 className={`text-base sm:text-lg font-extrabold ${T.signatureBrown.titleClass} break-keep group-hover:text-[#E6D5B8] transition-colors`}>
                     {card.title}
                   </h3>
-                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
+                  <p className={`text-base ${T.signatureBrown.mutedClass} leading-[1.75] break-keep`}>
                     {card.desc}
                   </p>
                 </div>
@@ -513,8 +514,8 @@ export default function SajuClassPage() {
           </div>
 
           {/* 하단 투명 안내 문구 */}
-          <div className="mt-8 p-4 rounded-xl bg-[#15110E] border border-[#2B211A] text-center max-w-3xl mx-auto">
-            <p className="text-base text-[#9E8B7C] leading-[1.75] break-keep">
+          <div className={`mt-8 p-4 rounded-xl ${T.signatureBrown.cardClass} text-center max-w-3xl mx-auto`}>
+            <p className={`text-base ${T.signatureBrown.mutedClass} leading-[1.75] break-keep`}>
               {SAJU_CORE_BENEFITS.notice}
             </p>
           </div>
@@ -522,15 +523,15 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [신규 섹션 5: 자동화 구조 시각화]
+          [신규 섹션 5: 자동화 구조 시각화] — Theme A (Premium Black)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className={`w-full py-16 md:py-24 ${T.premiumBlack.sectionClass}`}>
         <div className="site-container">
           <div className="text-center max-w-3xl mx-auto mb-12 space-y-3">
-            <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
+            <span className={`inline-block px-3.5 py-1 rounded-full ${T.premiumBlack.badgeClass} text-xs font-bold tracking-wider uppercase`}>
               {SAJU_AUTOMATION_STEPS.badge}
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.premiumBlack.titleClass} leading-tight break-keep`}>
               {SAJU_AUTOMATION_STEPS.title}
             </h2>
           </div>
@@ -540,25 +541,25 @@ export default function SajuClassPage() {
             {SAJU_AUTOMATION_STEPS.steps.map((step, idx) => (
               <div
                 key={step.step}
-                className="p-5 sm:p-6 rounded-2xl bg-[#17120F] border border-[#2F241C] flex flex-col justify-between space-y-3 relative group hover:border-[#C6A66B]/50 transition-colors"
+                className={`p-5 sm:p-6 rounded-2xl ${T.premiumBlack.cardClass} flex flex-col justify-between space-y-3 relative group hover:border-[#C7A97A]/50 transition-colors`}
               >
                 <div className="space-y-2.5">
                   <div className="flex items-center justify-between">
-                    <span className="text-xs font-black text-[#C6A66B] tracking-wider">
+                    <span className={`text-xs font-black ${T.premiumBlack.labelClass} tracking-wider`}>
                       {step.step}
                     </span>
                     <span className="text-xl">{step.icon}</span>
                   </div>
-                  <h3 className="text-base font-extrabold text-[#FAF7F2] break-keep">
+                  <h3 className={`text-base font-extrabold ${T.premiumBlack.titleClass} break-keep`}>
                     {step.title}
                   </h3>
-                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
+                  <p className={`text-base ${T.premiumBlack.mutedClass} leading-[1.75] break-keep`}>
                     {step.desc}
                   </p>
                 </div>
                 {/* 모바일/PC 단계 화살표 표시 */}
                 {idx < 3 && (
-                  <div className="hidden lg:block absolute -right-2.5 top-1/2 -translate-y-1/2 z-10 w-5 h-5 rounded-full bg-[#201813] border border-[#3E3024] text-[#C6A66B] text-[10px] font-bold flex items-center justify-center pointer-events-none text-center">
+                  <div className="hidden lg:flex absolute -right-2.5 top-1/2 -translate-y-1/2 z-10 w-5 h-5 rounded-full bg-[#201E1C] border border-[#3E3832] text-[#C7A97A] text-[10px] font-bold items-center justify-center pointer-events-none text-center">
                     →
                   </div>
                 )}
@@ -568,12 +569,12 @@ export default function SajuClassPage() {
 
           {/* 하단 강조 문구 & 안내 */}
           <div className="mt-8 max-w-2xl mx-auto text-center space-y-3">
-            <div className="p-4 rounded-xl bg-gradient-to-r from-[#1C1612] via-[#241B15] to-[#1C1612] border border-[#3E3024]">
-              <p className="text-sm sm:text-base font-extrabold text-[#FAF7F2] break-keep">
+            <div className={`p-4 rounded-xl ${T.premiumBlack.cardHighlightClass}`}>
+              <p className={`text-sm sm:text-base font-extrabold ${T.premiumBlack.titleClass} break-keep`}>
                 ✨ {SAJU_AUTOMATION_STEPS.highlightNotice}
               </p>
             </div>
-            <p className="text-xs text-[#8F7D6E] break-keep">
+            <p className={`text-xs ${T.premiumBlack.mutedClass} break-keep`}>
               {SAJU_AUTOMATION_STEPS.subNotice}
             </p>
           </div>
@@ -581,26 +582,26 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [3. 서비스 소개 — 기존 ‘앱인토스란?’ 영역 대응]
+          [3. 서비스 소개 — 기존 ‘앱인토스란?’ 영역 대응] — Theme E (Gold Accent)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-20 border-b border-[#221C18] bg-[#120E0C]">
+      <section className={`w-full py-16 md:py-20 ${T.goldAccent.sectionClass}`}>
         <div className="site-container text-center space-y-6">
-          <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
+          <span className={`inline-block px-3.5 py-1 rounded-full ${T.goldAccent.badgeClass} text-xs font-bold tracking-wider uppercase`}>
             ABOUT SAJU SERVICE
           </span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+          <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.goldAccent.titleClass} leading-tight break-keep`}>
             입력 한 번으로 <br />
-            <span className="text-[#D6C6A8]">
+            <span className="text-[#38291F]">
               사주 정보와 풀이가 펼쳐지는 서비스
             </span>
           </h2>
-          <div className="max-w-2xl mx-auto space-y-4 text-sm sm:text-base text-[#B8A89A] leading-relaxed break-keep">
+          <div className={`max-w-2xl mx-auto space-y-4 text-sm sm:text-base ${T.goldAccent.bodyClass} leading-relaxed break-keep`}>
             <p>
               사용자가 생년월일과 태어난 시간을 입력하면 <br className="hidden sm:inline" />
               만세력 계산 기능으로 사주 정보를 구하고, <br className="hidden sm:inline" />
               계산된 항목에 맞는 해석을 결과페이지에 표시합니다.
             </p>
-            <p className="text-[#FAF7F2] font-semibold">
+            <p className="text-[#111110] font-bold">
               이 수업에서는 입력 화면과 계산 기능, 해석 데이터를 연결하여 <br className="hidden sm:inline" />
               사용자가 직접 이용할 수 있는 작은 사주서비스를 만듭니다.
             </p>
@@ -608,11 +609,11 @@ export default function SajuClassPage() {
 
           {/* 하단 강조: 4단계 흐름 박스 */}
           <div className="pt-4 max-w-2xl mx-auto">
-            <div className="p-5 sm:p-6 rounded-2xl bg-[#181310] border border-[#322720] text-center space-y-2">
-              <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block">
+            <div className={`p-5 sm:p-6 rounded-2xl ${T.goldAccent.cardHighlightClass} text-center space-y-2`}>
+              <span className="text-xs font-bold text-[#C7A97A] uppercase tracking-wider block">
                 CORE PIPELINE
               </span>
-              <p className="text-sm sm:text-base font-extrabold text-[#FAF7F2] break-keep">
+              <p className="text-sm sm:text-base font-extrabold text-[#F7F3EB] break-keep">
                 입력 화면 → 만세력 계산 → 해석 연결 → 결과페이지 표시
               </p>
             </div>
@@ -621,21 +622,21 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [4. 고민 공감 — WHY SAJU SERVICE?]
+          [4. 고민 공감 — WHY SAJU SERVICE?] — Theme C (Editorial Ivory)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className={`w-full py-16 md:py-24 ${T.editorialIvory.sectionClass}`}>
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.editorialIvory.labelClass} uppercase block`}>
               WHY SAJU SERVICE?
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.editorialIvory.titleClass} leading-tight break-keep`}>
               사주사이트를 만들고 싶지만, <br />
-              <span className="text-[#D6C6A8]">
+              <span className="text-[#5C493B]">
                 어디서부터 시작해야 할지 막막했나요?
               </span>
             </h2>
-            <p className="text-sm sm:text-base text-[#A8988B] max-w-2xl mx-auto pt-2 leading-relaxed break-keep">
+            <p className={`text-sm sm:text-base ${T.editorialIvory.mutedClass} max-w-2xl mx-auto pt-2 leading-relaxed break-keep`}>
               사주부터 공부해야 할 것 같고, 생년월일을 어떻게 계산하는지도 어렵고, <br className="hidden sm:inline" />
               결과를 자동으로 보여주는 기능은 더 복잡하게 느껴집니다.
             </p>
@@ -646,17 +647,17 @@ export default function SajuClassPage() {
             {SAJU_PROBLEM_CARDS.map((card, idx) => (
               <div
                 key={idx}
-                className="p-6 rounded-2xl bg-[#161210] border border-[#2B221D] flex flex-col justify-between space-y-4"
+                className={`p-6 rounded-2xl ${T.editorialIvory.cardClass} flex flex-col justify-between space-y-4`}
               >
                 <div className="space-y-2.5">
-                  <span className="inline-block text-xs font-bold text-[#C6A66B] px-2.5 py-1 rounded-md bg-[#221B16] border border-[#362B23]">
+                  <span className={`inline-block text-xs font-bold px-2.5 py-1 rounded-md ${T.editorialIvory.badgeClass}`}>
                     {card.number}
                   </span>
-                  <h3 className="text-lg font-extrabold text-[#FAF7F2] break-keep">
+                  <h3 className={`text-lg font-extrabold ${T.editorialIvory.titleClass} break-keep`}>
                     {card.title}
                   </h3>
                 </div>
-                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
+                <p className={`text-base ${T.editorialIvory.mutedClass} leading-[1.75] break-keep`}>
                   {card.description}
                 </p>
               </div>
@@ -664,11 +665,11 @@ export default function SajuClassPage() {
           </div>
 
           {/* 마무리 문장 */}
-          <div className="mt-10 p-6 sm:p-7 rounded-2xl bg-gradient-to-r from-[#1D1612] via-[#241B16] to-[#1D1612] border border-[#3E3024] text-center space-y-1.5">
-            <p className="text-sm sm:text-base text-[#D6C6A8] font-medium break-keep">
+          <div className="mt-10 p-6 sm:p-7 rounded-2xl bg-[#E5D7C0] border border-[#CFC0A7] text-center space-y-1.5">
+            <p className="text-sm sm:text-base text-[#38291F] font-medium break-keep">
               계산에 필요한 기능과 결과를 보여주는 구조를 나누면,
             </p>
-            <p className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep">
+            <p className="text-base sm:text-lg font-extrabold text-[#111110] break-keep">
               처음 시작하는 분도 템플릿을 활용해 차근차근 제작할 수 있습니다.
             </p>
           </div>
@@ -676,17 +677,17 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [5. 수강 전후 변화 — TRANSFORMATION]
+          [5. 수강 전후 변화 — TRANSFORMATION] — Theme D (Warm Beige)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className={`w-full py-16 md:py-24 ${T.warmBeige.sectionClass}`}>
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.warmBeige.labelClass} uppercase block`}>
               TRANSFORMATION
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.warmBeige.titleClass} leading-tight break-keep`}>
               막연했던 사주서비스 아이디어가 <br />
-              <span className="text-[#D6C6A8]">
+              <span className="text-[#5C493B]">
                 직접 실행하는 사이트로 바뀝니다
               </span>
             </h2>
@@ -696,27 +697,27 @@ export default function SajuClassPage() {
             {SAJU_BEFORE_AFTER.map((item, idx) => (
               <div
                 key={idx}
-                className="grid grid-cols-1 md:grid-cols-11 gap-3 md:gap-4 items-center p-4 sm:p-5 rounded-2xl bg-[#17120F] border border-[#2B221D]"
+                className={`grid grid-cols-1 md:grid-cols-11 gap-3 md:gap-4 items-center p-4 sm:p-5 rounded-2xl ${T.warmBeige.cardClass}`}
               >
-                <div className="md:col-span-5 flex items-center gap-3 p-3.5 rounded-xl bg-[#120E0C] border border-[#251E19]">
-                  <span className="px-2 py-0.5 rounded bg-zinc-800 text-zinc-400 text-[10px] font-bold uppercase shrink-0">
+                <div className="md:col-span-5 flex items-center gap-3 p-3.5 rounded-xl bg-[#EDE4D4] border border-[#D4C4AA]">
+                  <span className="px-2 py-0.5 rounded bg-[#5C493B]/15 text-[#5C493B] text-[10px] font-bold uppercase shrink-0">
                     BEFORE
                   </span>
-                  <span className="text-xs sm:text-sm text-[#A8988B] break-keep">
+                  <span className="text-xs sm:text-sm text-[#5C493B] break-keep">
                     {item.before}
                   </span>
                 </div>
 
-                <div className="md:col-span-1 flex items-center justify-center text-[#C6A66B] font-bold text-sm">
+                <div className="md:col-span-1 flex items-center justify-center text-[#5C493B] font-bold text-sm">
                   <span className="hidden md:inline">→</span>
                   <span className="md:hidden">↓</span>
                 </div>
 
-                <div className="md:col-span-5 flex items-center gap-3 p-3.5 rounded-xl bg-[#211A14] border border-[#C6A66B]/40">
-                  <span className="px-2 py-0.5 rounded bg-[#C6A66B] text-[#1A1410] text-[10px] font-extrabold uppercase shrink-0">
+                <div className="md:col-span-5 flex items-center gap-3 p-3.5 rounded-xl bg-[#201E1C] border border-[#38291F]">
+                  <span className="px-2 py-0.5 rounded bg-[#C7A97A] text-[#111110] text-[10px] font-extrabold uppercase shrink-0">
                     AFTER
                   </span>
-                  <strong className="text-xs sm:text-sm text-[#FAF7F2] font-bold break-keep">
+                  <strong className="text-xs sm:text-sm text-[#F7F3EB] font-bold break-keep">
                     {item.after}
                   </strong>
                 </div>
@@ -724,24 +725,24 @@ export default function SajuClassPage() {
             ))}
           </div>
 
-          <p className="mt-5 text-center text-xs text-[#8F7D6E] break-keep">
+          <p className={`mt-5 text-center text-xs ${T.warmBeige.mutedClass} break-keep`}>
             * 계산은 검증된 만세력 오픈소스를 연결하고 동일 계산 기준의 참고 결과와 비교·점검하며 안전하게 실습합니다.
           </p>
         </div>
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [6. 하루 완성 결과물 — ONE DAY RESULT]
+          [6. 하루 완성 결과물 — ONE DAY RESULT] — Theme A (Premium Black)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className={`w-full py-16 md:py-24 ${T.premiumBlack.sectionClass}`}>
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.premiumBlack.labelClass} uppercase block`}>
               ONE DAY RESULT
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.premiumBlack.titleClass} leading-tight break-keep`}>
               하루 3~4시간, <br />
-              <span className="text-[#D6C6A8]">
+              <span className="text-[#E6D5B8]">
                 나만의 사주서비스 첫 버전을 완성합니다
               </span>
             </h2>
@@ -752,21 +753,21 @@ export default function SajuClassPage() {
             {SAJU_ONE_DAY_RESULTS.map((card, idx) => (
               <div
                 key={idx}
-                className="p-6 rounded-2xl bg-[#161210] border border-[#2E241E] hover:border-[#C6A66B]/45 transition-colors flex flex-col justify-between space-y-4"
+                className={`p-6 rounded-2xl ${T.premiumBlack.cardClass} hover:border-[#C7A97A]/45 transition-colors flex flex-col justify-between space-y-4`}
               >
                 <div className="space-y-2.5">
-                  <span className="text-[11px] font-bold tracking-wider text-[#C6A66B] uppercase block">
+                  <span className={`text-[11px] font-bold tracking-wider ${T.premiumBlack.labelClass} uppercase block`}>
                     {card.step}
                   </span>
-                  <h3 className="text-lg sm:text-xl font-extrabold text-[#FAF7F2] break-keep">
+                  <h3 className={`text-lg sm:text-xl font-extrabold ${T.premiumBlack.titleClass} break-keep`}>
                     {card.title}
                   </h3>
-                  <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
+                  <p className={`text-base ${T.premiumBlack.mutedClass} leading-[1.75] break-keep`}>
                     {card.description}
                   </p>
                 </div>
-                <div className="pt-3 border-t border-[#241C17]">
-                  <span className="text-xs text-[#D6C6A8] font-medium">
+                <div className={`pt-3 border-t ${T.premiumBlack.dividerClass}`}>
+                  <span className="text-xs text-[#E6D5B8] font-medium">
                     {card.tag}
                   </span>
                 </div>
@@ -775,8 +776,8 @@ export default function SajuClassPage() {
           </div>
 
           {/* 하단 안내 */}
-          <div className="mt-6 p-4 sm:p-5 rounded-xl bg-[#17120F] border border-[#2E241D] text-center">
-            <p className="text-xs sm:text-sm text-[#C4B5A6] leading-relaxed break-keep">
+          <div className={`mt-6 p-4 sm:p-5 rounded-xl ${T.premiumBlack.cardClass} text-center`}>
+            <p className={`text-xs sm:text-sm ${T.premiumBlack.bodyClass} leading-relaxed break-keep`}>
               ※ 제공 템플릿을 바탕으로 기본 기능이 작동하는 첫 버전을 만듭니다.{" "}
               <br className="hidden sm:inline" />
               복잡한 종합 감정이나 고급 기능은 이후 확장할 수 있습니다.
@@ -786,17 +787,17 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [7. 수업 구성 요약 — PACKAGE INCLUDED]
+          [7. 수업 구성 요약 — PACKAGE INCLUDED] — Theme B (Signature Brown)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className={`w-full py-16 md:py-24 ${T.signatureBrown.sectionClass}`}>
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.signatureBrown.labelClass} uppercase block`}>
               PACKAGE INCLUDED
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.signatureBrown.titleClass} leading-tight break-keep`}>
               계산부터 디자인까지, <br />
-              <span className="text-[#D6C6A8]">
+              <span className="text-[#E6D5B8]">
                 처음 만드는 데 필요한 흐름을 함께 배웁니다
               </span>
             </h2>
@@ -806,15 +807,15 @@ export default function SajuClassPage() {
             {SAJU_PACKAGE_SUMMARY.map((item) => (
               <div
                 key={item.number}
-                className="p-5 sm:p-6 rounded-2xl bg-[#181310] border border-[#2F251E] space-y-2.5"
+                className={`p-5 sm:p-6 rounded-2xl ${T.signatureBrown.cardClass} space-y-2.5`}
               >
-                <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#C6A66B]/15 border border-[#C6A66B]/40 text-[#C6A66B] text-xs font-extrabold">
+                <span className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-[#C7A97A]/20 border border-[#E6D5B8]/40 text-[#E6D5B8] text-xs font-extrabold">
                   {item.number}
                 </span>
-                <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep">
+                <h3 className={`text-base sm:text-lg font-extrabold ${T.signatureBrown.titleClass} break-keep`}>
                   {item.title}
                 </h3>
-                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
+                <p className={`text-base ${T.signatureBrown.mutedClass} leading-[1.75] break-keep`}>
                   {item.description}
                 </p>
               </div>
@@ -824,21 +825,21 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [8. 디자인 예시 — 기존 APP EXAMPLES 영역 대응]
+          [8. 디자인 예시 — 기존 APP EXAMPLES 영역 대응] — Theme A (Premium Black)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className={`w-full py-16 md:py-24 ${T.premiumBlack.sectionClass}`}>
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.premiumBlack.labelClass} uppercase block`}>
               DESIGN EXAMPLES
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.premiumBlack.titleClass} leading-tight break-keep`}>
               사주사이트도 <br />
-              <span className="text-[#D6C6A8]">
+              <span className="text-[#E6D5B8]">
                 내 취향과 브랜드에 맞게 만들 수 있습니다
               </span>
             </h2>
-            <p className="text-xs sm:text-sm text-[#A8988B] break-keep">
+            <p className={`text-xs sm:text-sm ${T.premiumBlack.mutedClass} break-keep`}>
               같은 기능이라도 색감과 문장, 화면 배치에 따라 전혀 다른 분위기의 서비스가 됩니다. (디자인 콘셉트 예시)
             </p>
           </div>
@@ -850,21 +851,21 @@ export default function SajuClassPage() {
               return (
                 <div
                   key={concept.id}
-                  className="p-5 sm:p-6 rounded-2xl bg-[#161210] border border-[#2E241E] flex flex-col justify-between space-y-4"
+                  className={`p-5 sm:p-6 rounded-2xl ${T.premiumBlack.cardClass} flex flex-col justify-between space-y-4`}
                 >
                   <div className="flex items-start justify-between gap-3">
                     <div className="space-y-1">
                       <div className="flex items-center gap-2">
                         <span className="text-lg">{concept.icon}</span>
-                        <h3 className="text-lg font-extrabold text-[#FAF7F2] break-keep">
+                        <h3 className={`text-lg font-extrabold ${T.premiumBlack.titleClass} break-keep`}>
                           {concept.title}
                         </h3>
                       </div>
-                      <p className="text-xs sm:text-sm text-[#A8988B] break-keep">
+                      <p className={`text-xs sm:text-sm ${T.premiumBlack.mutedClass} break-keep`}>
                         {concept.description}
                       </p>
                     </div>
-                    <span className="px-2.5 py-1 rounded-full bg-[#221A14] border border-[#3A2D23] text-[10px] font-bold text-[#C6A66B] shrink-0">
+                    <span className={`px-2.5 py-1 rounded-full ${T.premiumBlack.badgeClass} text-[10px] font-bold shrink-0`}>
                       디자인 콘셉트 예시
                     </span>
                   </div>
@@ -881,18 +882,18 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [9. 핵심 차별점 — 만세력 계산과 결과 자동화]
+          [9. 핵심 차별점 — 만세력 계산과 결과 자동화] — Theme B (Signature Brown)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#14100D]">
+      <section className={`w-full py-16 md:py-24 ${T.signatureBrown.sectionClass}`}>
         <div className="site-container">
-          <div className="p-6 sm:p-10 rounded-3xl bg-gradient-to-b from-[#1E1713] to-[#15100D] border-2 border-[#C6A66B]/45 shadow-2xl space-y-8">
+          <div className={`p-6 sm:p-10 rounded-3xl ${T.signatureBrown.cardHighlightClass} shadow-xl space-y-8`}>
             <div className="text-center space-y-3">
-              <span className="inline-block px-3.5 py-1 rounded-full bg-[#C6A66B]/15 border border-[#C6A66B]/40 text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
+              <span className={`inline-block px-3.5 py-1 rounded-full ${T.signatureBrown.badgeClass} text-xs font-bold tracking-wider uppercase`}>
                 CORE DIFFERENTIATOR · CALCULATION & AUTOMATION
               </span>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+              <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.signatureBrown.titleClass} leading-tight break-keep`}>
                 사주 계산과 풀이 연결, <br />
-                <span className="text-[#D6C6A8]">
+                <span className="text-[#E6D5B8]">
                   두 가지를 나누면 구조가 보입니다
                 </span>
               </h2>
@@ -900,26 +901,26 @@ export default function SajuClassPage() {
 
             {/* 2가지 핵심 기둥 설명 */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-              <div className="p-6 rounded-2xl bg-[#161210] border border-[#342820] space-y-3">
-                <span className="inline-block text-xs font-extrabold text-[#C6A66B] px-2.5 py-1 rounded-md bg-[#241B15] border border-[#3E3024]">
+              <div className="p-6 rounded-2xl bg-[#38291F]/80 border border-[#5C493B]/60 space-y-3">
+                <span className="inline-block text-xs font-extrabold text-[#E6D5B8] px-2.5 py-1 rounded-md bg-[#2B1F17] border border-[#5C493B]">
                   첫 번째 기둥
                 </span>
-                <h3 className="text-lg font-extrabold text-[#FAF7F2] break-keep">
+                <h3 className={`text-lg font-extrabold ${T.signatureBrown.titleClass} break-keep`}>
                   계산은 만세력 오픈소스로
                 </h3>
-                <p className="text-xs sm:text-sm text-[#B8A89A] leading-relaxed break-keep">
+                <p className={`text-xs sm:text-sm ${T.signatureBrown.bodyClass} leading-relaxed break-keep`}>
                   생년월일을 AI가 임의로 해석하게 두는 대신, 만세력 계산 기능을 연결해 사주 정보를 구합니다. 어떤 입력 조건과 계산 기준을 사용하는지 확인하고, 참고 결과와 비교하며 점검하는 방법을 배웁니다.
                 </p>
               </div>
 
-              <div className="p-6 rounded-2xl bg-[#161210] border border-[#342820] space-y-3">
-                <span className="inline-block text-xs font-extrabold text-[#C6A66B] px-2.5 py-1 rounded-md bg-[#241B15] border border-[#3E3024]">
+              <div className="p-6 rounded-2xl bg-[#38291F]/80 border border-[#5C493B]/60 space-y-3">
+                <span className="inline-block text-xs font-extrabold text-[#E6D5B8] px-2.5 py-1 rounded-md bg-[#2B1F17] border border-[#5C493B]">
                   두 번째 기둥
                 </span>
-                <h3 className="text-lg font-extrabold text-[#FAF7F2] break-keep">
+                <h3 className={`text-lg font-extrabold ${T.signatureBrown.titleClass} break-keep`}>
                   풀이는 준비된 해석 데이터로
                 </h3>
-                <p className="text-xs sm:text-sm text-[#B8A89A] leading-relaxed break-keep">
+                <p className={`text-xs sm:text-sm ${T.signatureBrown.bodyClass} leading-relaxed break-keep`}>
                   계산된 항목에 해당하는 설명을 찾아 결과페이지에 자동으로 표시합니다. 결과를 매번 수작업으로 작성하지 않아도 되는 구조를 만듭니다.
                 </p>
               </div>
@@ -927,11 +928,11 @@ export default function SajuClassPage() {
 
             {/* 시각 자료: 입력 화면 / 계산된 사주 정보 / 연결된 풀이 결과 3개 화면 */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
-              <div className="p-4 rounded-2xl bg-[#130F0C] border border-[#2E241E] space-y-2">
-                <span className="text-xs font-bold text-[#C6A66B] block">
+              <div className="p-4 rounded-2xl bg-[#201E1C] border border-[#342F2A] space-y-2">
+                <span className="text-xs font-bold text-[#C7A97A] block">
                   화면 01
                 </span>
-                <h4 className="text-sm font-extrabold text-[#EDE6DC]">
+                <h4 className="text-sm font-extrabold text-[#F7F3EB]">
                   입력 화면
                 </h4>
                 <SajuReplaceableImage
@@ -940,11 +941,11 @@ export default function SajuClassPage() {
                 />
               </div>
 
-              <div className="p-4 rounded-2xl bg-[#130F0C] border border-[#2E241E] space-y-2">
-                <span className="text-xs font-bold text-[#C6A66B] block">
+              <div className="p-4 rounded-2xl bg-[#201E1C] border border-[#342F2A] space-y-2">
+                <span className="text-xs font-bold text-[#C7A97A] block">
                   화면 02
                 </span>
-                <h4 className="text-sm font-extrabold text-[#EDE6DC]">
+                <h4 className="text-sm font-extrabold text-[#F7F3EB]">
                   계산된 사주 정보
                 </h4>
                 <SajuReplaceableImage
@@ -953,11 +954,11 @@ export default function SajuClassPage() {
                 />
               </div>
 
-              <div className="p-4 rounded-2xl bg-[#130F0C] border border-[#2E241E] space-y-2">
-                <span className="text-xs font-bold text-[#C6A66B] block">
+              <div className="p-4 rounded-2xl bg-[#201E1C] border border-[#342F2A] space-y-2">
+                <span className="text-xs font-bold text-[#C7A97A] block">
                   화면 03
                 </span>
-                <h4 className="text-sm font-extrabold text-[#EDE6DC]">
+                <h4 className="text-sm font-extrabold text-[#F7F3EB]">
                   연결된 풀이 결과
                 </h4>
                 <SajuReplaceableImage
@@ -968,8 +969,8 @@ export default function SajuClassPage() {
             </div>
 
             {/* 주의사항 투명 안내 */}
-            <div className="p-4 sm:p-5 rounded-xl bg-[#130F0C] border border-[#2E241D] text-xs text-[#9E8B7C] leading-relaxed break-keep space-y-1">
-              <p className="font-semibold text-[#D6C6A8]">
+            <div className="p-4 sm:p-5 rounded-xl bg-[#201E1C] border border-[#38291F] text-xs text-[#CBBBA9] leading-relaxed break-keep space-y-1">
+              <p className="font-semibold text-[#E6D5B8]">
                 ※ 오픈소스 계산 기준 안내:
               </p>
               <p>
@@ -981,18 +982,18 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [10. 제작 과정 — HOW IT WORKS]
+          [10. 제작 과정 — HOW IT WORKS] — Theme C (Editorial Ivory)
           8단계 커리큘럼 + 4시간 기준 시간 구성안 표
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className={`w-full py-16 md:py-24 ${T.editorialIvory.sectionClass}`}>
         <div className="site-container space-y-12">
           <div className="text-center space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.editorialIvory.labelClass} uppercase block`}>
               HOW IT WORKS
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.editorialIvory.titleClass} leading-tight break-keep`}>
               생년월일 입력부터 결과페이지까지 <br />
-              <span className="text-[#D6C6A8]">8단계로 연결합니다</span>
+              <span className="text-[#5C493B]">8단계로 연결합니다</span>
             </h2>
           </div>
 
@@ -1001,21 +1002,21 @@ export default function SajuClassPage() {
             {SAJU_CURRICULUM_STEPS.map((item) => (
               <div
                 key={item.step}
-                className="p-5 rounded-2xl bg-[#161210] border border-[#2D231C] flex flex-col justify-between space-y-4"
+                className={`p-5 rounded-2xl ${T.editorialIvory.cardClass} flex flex-col justify-between space-y-4`}
               >
                 <div className="space-y-2">
-                  <span className="inline-block px-2.5 py-0.5 rounded bg-[#231B15] border border-[#3B2E24] text-[11px] font-extrabold text-[#C6A66B]">
+                  <span className={`inline-block px-2.5 py-0.5 rounded ${T.editorialIvory.badgeClass} text-[11px] font-extrabold`}>
                     {item.step}
                   </span>
-                  <h3 className="text-base font-extrabold text-[#FAF7F2] leading-snug break-keep">
+                  <h3 className={`text-base font-extrabold ${T.editorialIvory.titleClass} leading-snug break-keep`}>
                     {item.title}
                   </h3>
                 </div>
-                <div className="pt-3 border-t border-[#241C17]">
-                  <span className="text-[11px] text-[#8F7D6E] block mb-0.5">
+                <div className={`pt-3 border-t ${T.editorialIvory.dividerClass}`}>
+                  <span className={`text-[11px] ${T.editorialIvory.mutedClass} block mb-0.5`}>
                     단계 결과물
                   </span>
-                  <strong className="text-xs text-[#D6C6A8] font-semibold break-keep">
+                  <strong className="text-xs text-[#38291F] font-semibold break-keep">
                     {item.output}
                   </strong>
                 </div>
@@ -1024,17 +1025,17 @@ export default function SajuClassPage() {
           </div>
 
           {/* 시간 구성안 (4시간 기준) */}
-          <div className="p-6 sm:p-8 rounded-2xl bg-[#15110E] border border-[#2E241E] space-y-5">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-[#261E18] pb-4">
+          <div className={`p-6 sm:p-8 rounded-2xl ${T.editorialIvory.cardClass} space-y-5`}>
+            <div className={`flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b ${T.editorialIvory.dividerClass} pb-4`}>
               <div>
-                <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block">
+                <span className={`text-xs font-bold ${T.editorialIvory.labelClass} uppercase tracking-wider block`}>
                   TIME SCHEDULE
                 </span>
-                <h3 className="text-lg sm:text-xl font-extrabold text-[#FAF7F2]">
+                <h3 className={`text-lg sm:text-xl font-extrabold ${T.editorialIvory.titleClass}`}>
                   운영용 시간 구성안 (4시간 기준)
                 </h3>
               </div>
-              <span className="text-xs text-[#A8988B]">
+              <span className={`text-xs ${T.editorialIvory.mutedClass}`}>
                 총 240분 (실습 중심 진행)
               </span>
             </div>
@@ -1042,21 +1043,21 @@ export default function SajuClassPage() {
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>
-                  <tr className="border-b border-[#2B221C] text-xs text-[#9E8B7C]">
+                  <tr className={`border-b ${T.editorialIvory.dividerClass} text-xs ${T.editorialIvory.mutedClass}`}>
                     <th className="py-3 px-4 font-bold">구간</th>
                     <th className="py-3 px-4 font-bold text-right">시간</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[#221A15] text-xs sm:text-sm">
+                <tbody className="divide-y divide-[#EFE7D8] text-xs sm:text-sm">
                   {SAJU_TIME_SCHEDULE.map((row, idx) => (
                     <tr
                       key={idx}
-                      className="hover:bg-[#1B1511] transition-colors"
+                      className="hover:bg-[#FAF7F2] transition-colors"
                     >
-                      <td className="py-3.5 px-4 font-semibold text-[#FAF7F2]">
+                      <td className={`py-3.5 px-4 font-semibold ${T.editorialIvory.titleClass}`}>
                         {row.phase}
                       </td>
-                      <td className="py-3.5 px-4 text-right font-bold text-[#C6A66B]">
+                      <td className={`py-3.5 px-4 text-right font-bold ${T.editorialIvory.labelClass}`}>
                         {row.duration}
                       </td>
                     </tr>
@@ -1065,7 +1066,7 @@ export default function SajuClassPage() {
               </table>
             </div>
 
-            <p className="text-xs text-[#9E8B7C] pt-1 break-keep">
+            <p className={`text-xs ${T.editorialIvory.mutedClass} pt-1 break-keep`}>
               * 3시간 운영 시에는 계산 연동이 준비된 템플릿을 활용하고, 핵심 연결 구조를 확인한 뒤 디자인과 결과 수정에 집중합니다.
             </p>
           </div>
@@ -1073,22 +1074,22 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [11. API 비용 설명 — 기존 핵심 철학 영역 대응]
+          [11. API 비용 설명 — 기존 핵심 철학 영역 대응] — Theme E (Gold Accent)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className={`w-full py-16 md:py-24 ${T.goldAccent.sectionClass}`}>
         <div className="site-container">
-          <div className="p-6 sm:p-10 rounded-3xl bg-[#181310] border border-[#382C23] space-y-6">
+          <div className={`p-6 sm:p-10 rounded-3xl ${T.goldAccent.cardClass} space-y-6`}>
             <div className="text-center space-y-3">
-              <span className="inline-block px-3.5 py-1 rounded-full bg-[#241B15] border border-[#3E3024] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
+              <span className={`inline-block px-3.5 py-1 rounded-full ${T.goldAccent.badgeClass} text-xs font-bold tracking-wider uppercase`}>
                 NO AI CALL COST FOR RESULTS
               </span>
-              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+              <h2 className="text-2xl sm:text-3xl font-extrabold text-[#111110] leading-tight break-keep">
                 결과를 확인할 때마다 <br />
-                <span className="text-[#D6C6A8]">
+                <span className="text-[#5C493B]">
                   AI 해석 API를 호출하지 않아도 됩니다
                 </span>
               </h2>
-              <p className="text-sm sm:text-base text-[#B8A89A] max-w-2xl mx-auto leading-relaxed break-keep">
+              <p className="text-sm sm:text-base text-[#38291F] max-w-2xl mx-auto leading-relaxed break-keep">
                 만세력 계산으로 필요한 정보를 구하고, 해당 항목에 맞는 해석을 미리 준비해 연결합니다.{" "}
                 <br className="hidden sm:inline" />
                 제작 과정에서는 AI의 도움을 받되, 완성된 기본 서비스는 계산 기능과 해석 데이터로 작동합니다.
@@ -1096,14 +1097,14 @@ export default function SajuClassPage() {
             </div>
 
             {/* 강조 박스 */}
-            <div className="p-4 rounded-xl bg-[#221A14] border border-[#C6A66B]/50 text-center">
-              <p className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep">
+            <div className="p-4 rounded-xl bg-[#111110] text-center">
+              <p className="text-base sm:text-lg font-extrabold text-[#E6D5B8] break-keep">
                 ✨ AI로 제작하고, 준비된 구조로 자동 실행합니다.
               </p>
             </div>
 
             {/* 하단 안내 */}
-            <div className="p-4 rounded-xl bg-[#130F0C] border border-[#281F19] text-center text-xs text-[#9E8B7C] leading-relaxed break-keep">
+            <div className="p-4 rounded-xl bg-[#E5D7C0]/70 border border-[#C7A97A]/50 text-center text-xs text-[#38291F] leading-relaxed break-keep">
               기본 실습은 계산 결과에 준비된 해석을 연결하는 방식입니다. 자유로운 질문에 답하는 실시간 AI 상담과는 구분됩니다. 제작 도구 구독료와 호스팅·도메인 비용은 선택한 환경에 따라 별도로 발생할 수 있습니다.
             </div>
           </div>
@@ -1111,17 +1112,17 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [12. 혜택 자료 — CLASS KIT]
+          [12. 혜택 자료 — CLASS KIT] — Theme B (Signature Brown)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className={`w-full py-16 md:py-24 ${T.signatureBrown.sectionClass}`}>
         <div className="site-container space-y-10">
           <div className="text-center space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.signatureBrown.labelClass} uppercase block`}>
               CLASS KIT
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.signatureBrown.titleClass} leading-tight break-keep`}>
               처음부터 헤매지 않도록 <br />
-              <span className="text-[#D6C6A8]">
+              <span className="text-[#E6D5B8]">
                 제작에 필요한 자료를 함께 드립니다
               </span>
             </h2>
@@ -1131,15 +1132,15 @@ export default function SajuClassPage() {
             {SAJU_CLASS_KITS.map((kit) => (
               <div
                 key={kit.code}
-                className="p-6 rounded-2xl bg-[#161210] border border-[#2F251E] space-y-2.5"
+                className={`p-6 rounded-2xl ${T.signatureBrown.cardClass} space-y-2.5`}
               >
-                <span className="inline-block px-2.5 py-0.5 rounded bg-[#C6A66B]/15 border border-[#C6A66B]/40 text-xs font-extrabold text-[#C6A66B]">
+                <span className={`inline-block px-2.5 py-0.5 rounded ${T.signatureBrown.badgeClass} text-xs font-extrabold`}>
                   {kit.code}
                 </span>
-                <h3 className="text-lg font-extrabold text-[#FAF7F2] break-keep">
+                <h3 className={`text-lg font-extrabold ${T.signatureBrown.titleClass} break-keep`}>
                   {kit.title}
                 </h3>
-                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
+                <p className={`text-base ${T.signatureBrown.mutedClass} leading-[1.75] break-keep`}>
                   {kit.description}
                 </p>
               </div>
@@ -1147,11 +1148,11 @@ export default function SajuClassPage() {
           </div>
 
           {/* 활용 흐름 */}
-          <div className="p-5 sm:p-6 rounded-2xl bg-[#181310] border border-[#342921] text-center space-y-2">
-            <span className="text-xs font-bold text-[#C6A66B] uppercase tracking-wider block">
+          <div className={`p-5 sm:p-6 rounded-2xl ${T.signatureBrown.cardHighlightClass} text-center space-y-2`}>
+            <span className={`text-xs font-bold ${T.signatureBrown.labelClass} uppercase tracking-wider block`}>
               HOW TO USE CLASS KIT
             </span>
-            <p className="text-xs sm:text-sm md:text-base font-bold text-[#FAF7F2] break-keep">
+            <p className={`text-xs sm:text-sm md:text-base font-bold ${T.signatureBrown.titleClass} break-keep`}>
               템플릿 복사 → 서비스 이름·디자인 수정 → 계산·해석 확인 → 실행 점검
             </p>
           </div>
@@ -1159,21 +1160,21 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [13. 실제 제작 사례 — REAL EXPERIENCE]
+          [13. 실제 제작 사례 — REAL EXPERIENCE] — Theme A (Premium Black)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className={`w-full py-16 md:py-24 ${T.premiumBlack.sectionClass}`}>
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.premiumBlack.labelClass} uppercase block`}>
               REAL EXPERIENCE
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.premiumBlack.titleClass} leading-tight break-keep`}>
               입력한 정보가 <br />
-              <span className="text-[#D6C6A8]">
+              <span className="text-[#E6D5B8]">
                 나만의 사주 결과페이지로 펼쳐집니다
               </span>
             </h2>
-            <p className="text-xs sm:text-sm text-[#A8988B] break-keep">
+            <p className={`text-xs sm:text-sm ${T.premiumBlack.mutedClass} break-keep`}>
               강사 제작 화면을 기준으로 수업에서 실습할 결과페이지 흐름을 미리 확인해보세요.
             </p>
           </div>
@@ -1185,16 +1186,16 @@ export default function SajuClassPage() {
               return (
                 <div
                   key={item.number}
-                  className="p-5 rounded-2xl bg-[#161210] border border-[#2E241E] flex flex-col justify-between space-y-4"
+                  className={`p-5 rounded-2xl ${T.premiumBlack.cardClass} flex flex-col justify-between space-y-4`}
                 >
                   <div className="space-y-1.5">
-                    <span className="text-xs font-extrabold text-[#C6A66B]">
+                    <span className={`text-xs font-extrabold ${T.premiumBlack.labelClass}`}>
                       CASE {item.number}
                     </span>
-                    <h3 className="text-base font-extrabold text-[#FAF7F2] break-keep">
+                    <h3 className={`text-base font-extrabold ${T.premiumBlack.titleClass} break-keep`}>
                       {item.title}
                     </h3>
-                    <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
+                    <p className={`text-base ${T.premiumBlack.mutedClass} leading-[1.75] break-keep`}>
                       {item.description}
                     </p>
                   </div>
@@ -1211,20 +1212,20 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [14. 후속 확장 — FIRST RELEASE]
+          [14. 후속 확장 — FIRST RELEASE] — Theme D (Warm Beige)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-20 border-b border-[#221C18]">
+      <section className={`w-full py-16 md:py-20 ${T.warmBeige.sectionClass}`}>
         <div className="site-container text-center space-y-6">
-          <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
+          <span className={`inline-block px-3.5 py-1 rounded-full ${T.warmBeige.badgeClass} text-xs font-bold tracking-wider uppercase`}>
             FIRST RELEASE & EXPANSION
           </span>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+          <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.warmBeige.titleClass} leading-tight break-keep`}>
             첫 번째 사이트를 만들면, <br />
-            <span className="text-[#D6C6A8]">
+            <span className="text-[#5C493B]">
               내 콘텐츠를 더해 발전시킬 수 있습니다
             </span>
           </h2>
-          <p className="text-sm sm:text-base text-[#B8A89A] max-w-2xl mx-auto leading-relaxed break-keep">
+          <p className={`text-sm sm:text-base ${T.warmBeige.bodyClass} max-w-2xl mx-auto leading-relaxed break-keep`}>
             서비스 이름과 디자인을 바꾸고, 결과 설명을 다듬고, 새로운 해석 항목을 추가하며 나만의 콘텐츠를 담아갈 수 있습니다. 먼저 작은 서비스를 완성한 뒤 사용자 반응을 보며 필요한 기능을 더해보세요.
           </p>
 
@@ -1232,7 +1233,7 @@ export default function SajuClassPage() {
             {SAJU_EXPANSION_POINTS.map((pt, idx) => (
               <div
                 key={idx}
-                className="p-3.5 rounded-xl bg-[#161210] border border-[#2D231C] text-xs sm:text-sm font-bold text-[#FAF7F2]"
+                className={`p-3.5 rounded-xl ${T.warmBeige.cardClass} text-xs sm:text-sm font-bold ${T.warmBeige.titleClass}`}
               >
                 + {pt}
               </div>
@@ -1242,15 +1243,15 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [15. 추천 대상 — RECOMMENDED FOR]
+          [15. 추천 대상 — RECOMMENDED FOR] — Theme D (Warm Beige)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className={`w-full py-16 md:py-24 ${T.warmBeige.sectionClass}`}>
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.warmBeige.labelClass} uppercase block`}>
               RECOMMENDED FOR
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.warmBeige.titleClass} leading-tight break-keep`}>
               이런 분이라면 함께하세요
             </h2>
           </div>
@@ -1259,12 +1260,12 @@ export default function SajuClassPage() {
             {SAJU_RECOMMENDED_FOR.map((text, idx) => (
               <div
                 key={idx}
-                className="p-4 sm:p-5 rounded-2xl bg-[#17120F] border border-[#2D231C] flex items-start gap-3"
+                className={`p-4 sm:p-5 rounded-2xl ${T.warmBeige.cardClass} flex items-start gap-3`}
               >
-                <span className="w-6 h-6 rounded-full bg-[#C6A66B]/20 border border-[#C6A66B]/50 text-[#C6A66B] flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5">
+                <span className="w-6 h-6 rounded-full bg-[#38291F] text-[#E6D5B8] flex items-center justify-center text-xs font-extrabold shrink-0 mt-0.5">
                   ✓
                 </span>
-                <span className="text-xs sm:text-sm text-[#FAF7F2] font-semibold leading-relaxed break-keep">
+                <span className={`text-xs sm:text-sm ${T.warmBeige.titleClass} font-semibold leading-relaxed break-keep`}>
                   {text}
                 </span>
               </div>
@@ -1274,17 +1275,17 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [16. 활용 방향 — BUSINESS EXPANSION]
+          [16. 활용 방향 — BUSINESS EXPANSION] — Theme C (Editorial Ivory)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18]">
+      <section className={`w-full py-16 md:py-24 ${T.editorialIvory.sectionClass}`}>
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.editorialIvory.labelClass} uppercase block`}>
               BUSINESS EXPANSION
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.editorialIvory.titleClass} leading-tight break-keep`}>
               나만의 사주사이트가 <br />
-              <span className="text-[#D6C6A8]">
+              <span className="text-[#5C493B]">
                 브랜드를 경험하는 입구가 됩니다
               </span>
             </h2>
@@ -1294,15 +1295,15 @@ export default function SajuClassPage() {
             {SAJU_EXPANSION_IDEAS.map((idea) => (
               <div
                 key={idea.number}
-                className="p-6 rounded-2xl bg-[#161210] border border-[#2E241E] space-y-2.5"
+                className={`p-6 rounded-2xl ${T.editorialIvory.cardClass} space-y-2.5`}
               >
-                <span className="text-xs font-extrabold text-[#C6A66B] block">
+                <span className={`text-xs font-extrabold ${T.editorialIvory.labelClass} block`}>
                   USE CASE {idea.number}
                 </span>
-                <h3 className="text-base sm:text-lg font-extrabold text-[#FAF7F2] break-keep">
+                <h3 className={`text-base sm:text-lg font-extrabold ${T.editorialIvory.titleClass} break-keep`}>
                   {idea.title}
                 </h3>
-                <p className="text-base text-[#A8988B] leading-[1.75] break-keep">
+                <p className={`text-base ${T.editorialIvory.mutedClass} leading-[1.75] break-keep`}>
                   {idea.description}
                 </p>
               </div>
@@ -1310,111 +1311,111 @@ export default function SajuClassPage() {
           </div>
 
           {/* 하단 문구 */}
-          <div className="mt-8 text-center text-xs sm:text-sm text-[#A8988B]">
+          <div className={`mt-8 text-center text-xs sm:text-sm ${T.editorialIvory.mutedClass}`}>
             완성한 사이트를 내 활동에 연결하고, 방문자가 직접 경험할 수 있는 콘텐츠로 활용해보세요.
           </div>
         </div>
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [17. 클래스 안내 — CLASS INFO]
+          [17. 클래스 안내 — CLASS INFO] — Theme B (Signature Brown)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 border-b border-[#221C18] bg-[#120E0C]">
+      <section className={`w-full py-16 md:py-24 ${T.signatureBrown.sectionClass}`}>
         <div className="site-container space-y-8">
           <div className="text-center space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.signatureBrown.labelClass} uppercase block`}>
               CLASS INFO
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.signatureBrown.titleClass} leading-tight break-keep`}>
               수강 안내
             </h2>
           </div>
 
-          <div className="rounded-2xl bg-[#161210] border border-[#2F251E] overflow-hidden">
-            <dl className="divide-y divide-[#251D17] text-xs sm:text-sm">
+          <div className={`rounded-2xl ${T.signatureBrown.cardClass} overflow-hidden`}>
+            <dl className="divide-y divide-[#4E3A2D] text-xs sm:text-sm">
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">강의명</dt>
-                <dd className="sm:col-span-3 font-bold text-[#FAF7F2]">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>강의명</dt>
+                <dd className={`sm:col-span-3 font-bold ${T.signatureBrown.titleClass}`}>
                   {SAJU_CLASS_CONFIG.courseTitle}
                 </dd>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">부제</dt>
-                <dd className="sm:col-span-3 text-[#EDE6DC]">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>부제</dt>
+                <dd className={`sm:col-span-3 ${T.signatureBrown.bodyClass}`}>
                   {SAJU_CLASS_CONFIG.courseSubtitle}
                 </dd>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">진행 방식</dt>
-                <dd className="sm:col-span-3 text-[#EDE6DC]">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>진행 방식</dt>
+                <dd className={`sm:col-span-3 ${T.signatureBrown.bodyClass}`}>
                   {SAJU_CLASS_CONFIG.format}
                 </dd>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">수업 시간</dt>
-                <dd className="sm:col-span-3 text-[#EDE6DC]">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>수업 시간</dt>
+                <dd className={`sm:col-span-3 ${T.signatureBrown.bodyClass}`}>
                   {SAJU_CLASS_CONFIG.duration}
                 </dd>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">개강 일정</dt>
-                <dd className="sm:col-span-3 font-semibold text-[#D6C6A8]">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>개강 일정</dt>
+                <dd className="sm:col-span-3 font-semibold text-[#E6D5B8]">
                   {SAJU_CLASS_CONFIG.schedule}
                 </dd>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">난이도</dt>
-                <dd className="sm:col-span-3 text-[#EDE6DC]">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>난이도</dt>
+                <dd className={`sm:col-span-3 ${T.signatureBrown.bodyClass}`}>
                   {SAJU_CLASS_CONFIG.difficulty}
                 </dd>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">완성 목표</dt>
-                <dd className="sm:col-span-3 text-[#EDE6DC]">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>완성 목표</dt>
+                <dd className={`sm:col-span-3 ${T.signatureBrown.bodyClass}`}>
                   {SAJU_CLASS_CONFIG.goalSummary}
                 </dd>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">제공 자료</dt>
-                <dd className="sm:col-span-3 text-[#EDE6DC]">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>제공 자료</dt>
+                <dd className={`sm:col-span-3 ${T.signatureBrown.bodyClass}`}>
                   {SAJU_CLASS_CONFIG.materialsSummary}
                 </dd>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">준비물</dt>
-                <dd className="sm:col-span-3 text-[#EDE6DC]">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>준비물</dt>
+                <dd className={`sm:col-span-3 ${T.signatureBrown.bodyClass}`}>
                   {SAJU_CLASS_CONFIG.preparationSummary}
                 </dd>
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">사전 준비 안내</dt>
-                <dd className="sm:col-span-3 text-[#A8988B] leading-relaxed break-keep">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>사전 준비 안내</dt>
+                <dd className={`sm:col-span-3 ${T.signatureBrown.mutedClass} leading-relaxed break-keep`}>
                   {SAJU_CLASS_CONFIG.preClassNotice}
                 </dd>
               </div>
               {SAJU_CLASS_CONFIG.replayPolicy && (
                 <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                  <dt className="font-bold text-[#C6A66B]">다시보기</dt>
-                  <dd className="sm:col-span-3 text-[#EDE6DC]">
+                  <dt className={`font-bold ${T.signatureBrown.labelClass}`}>다시보기</dt>
+                  <dd className={`sm:col-span-3 ${T.signatureBrown.bodyClass}`}>
                     {SAJU_CLASS_CONFIG.replayPolicy}
                   </dd>
                 </div>
               )}
               {SAJU_CLASS_CONFIG.questionSupportPolicy && (
                 <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                  <dt className="font-bold text-[#C6A66B]">질문 지원</dt>
-                  <dd className="sm:col-span-3 text-[#EDE6DC]">
+                  <dt className={`font-bold ${T.signatureBrown.labelClass}`}>질문 지원</dt>
+                  <dd className={`sm:col-span-3 ${T.signatureBrown.bodyClass}`}>
                     {SAJU_CLASS_CONFIG.questionSupportPolicy}
                   </dd>
                 </div>
               )}
               <div className="grid grid-cols-1 sm:grid-cols-4 p-4 sm:p-5 gap-1 sm:gap-4">
-                <dt className="font-bold text-[#C6A66B]">환불 기준</dt>
-                <dd className="sm:col-span-3 text-[#A8988B]">
+                <dt className={`font-bold ${T.signatureBrown.labelClass}`}>환불 기준</dt>
+                <dd className={`sm:col-span-3 ${T.signatureBrown.mutedClass}`}>
                   자명스쿨{" "}
                   <Link
                     href={SAJU_CLASS_CONFIG.termsUrl}
-                    className="text-[#D6C6A8] underline underline-offset-4 hover:text-[#C6A66B]"
+                    className="text-[#E6D5B8] underline underline-offset-4 hover:text-[#C7A97A]"
                   >
                     공통 취소·환불 규정
                   </Link>{" "}
@@ -1425,12 +1426,12 @@ export default function SajuClassPage() {
           </div>
 
           {/* 수강 후 안내: 자명스쿨 커뮤니티 초대 */}
-          <div className="p-6 rounded-2xl bg-gradient-to-r from-[#1C1612] via-[#231B15] to-[#1C1612] border border-[#3E3024] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className={`p-6 rounded-2xl ${T.signatureBrown.cardHighlightClass} flex flex-col sm:flex-row sm:items-center justify-between gap-4`}>
             <div className="space-y-1">
-              <span className="text-xs font-extrabold text-[#C6A66B] block">
+              <span className={`text-xs font-extrabold ${T.signatureBrown.labelClass} block`}>
                 수강 후 안내 · 자명스쿨 커뮤니티 초대
               </span>
-              <p className="text-xs sm:text-sm text-[#FAF7F2] leading-relaxed break-keep">
+              <p className={`text-xs sm:text-sm ${T.signatureBrown.titleClass} leading-relaxed break-keep`}>
                 {SAJU_CLASS_CONFIG.communityInviteText}
               </p>
             </div>
@@ -1439,15 +1440,15 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [18. 자주 묻는 질문 — FAQ 9문항]
+          [18. 자주 묻는 질문 — FAQ 9문항] — Theme C (Editorial Ivory)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3]">
+      <section className={`w-full py-16 md:py-24 ${T.editorialIvory.sectionClass}`}>
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#8E6D38] uppercase block">
+            <span className={`text-xs font-bold tracking-widest ${T.editorialIvory.labelClass} uppercase block`}>
               FAQ
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#2E2723] leading-tight break-keep">
+            <h2 className={`text-2xl sm:text-3xl md:text-4xl font-extrabold ${T.editorialIvory.titleClass} leading-tight break-keep`}>
               자주 묻는 질문
             </h2>
           </div>
@@ -1457,20 +1458,20 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [7. 수강 혜택 강조 배너]
+          [7. 수강 혜택 강조 배너] — Theme E (Gold Accent)
           기존 신청 CTA 바로 위에 배치
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-14 md:py-20 bg-gradient-to-b from-[#16110E] via-[#1F1712] to-[#120E0C] border-b border-[#34271D]">
+      <section className={`w-full py-14 md:py-20 ${T.goldAccent.sectionClass}`}>
         <div className="site-container">
-          <div className="max-w-3xl mx-auto p-8 sm:p-10 rounded-3xl bg-gradient-to-b from-[#221A14] to-[#17120F] border-2 border-[#C6A66B] shadow-2xl text-center space-y-6 relative overflow-hidden">
-            <div className="inline-block px-4 py-1.5 rounded-full bg-[#C6A66B]/20 border border-[#C6A66B]/50 text-[#C6A66B] text-xs sm:text-sm font-extrabold tracking-wider uppercase">
+          <div className={`max-w-3xl mx-auto p-8 sm:p-10 rounded-3xl ${T.goldAccent.cardClass} shadow-xl text-center space-y-6 relative overflow-hidden`}>
+            <div className={`inline-block px-4 py-1.5 rounded-full ${T.goldAccent.badgeClass} text-xs sm:text-sm font-extrabold tracking-wider uppercase`}>
               🎁 {SAJU_TEMPLATE_OFFER_BANNER.topLabel}
             </div>
             <div className="space-y-3">
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#111110] leading-tight break-keep">
                 {SAJU_TEMPLATE_OFFER_BANNER.mainTitle}
               </h2>
-              <p className="text-sm sm:text-base text-[#D6C6A8] leading-relaxed break-keep whitespace-pre-line max-w-xl mx-auto font-medium">
+              <p className="text-sm sm:text-base text-[#38291F] leading-relaxed break-keep whitespace-pre-line max-w-xl mx-auto font-medium">
                 {SAJU_TEMPLATE_OFFER_BANNER.subTitle}
               </p>
             </div>
@@ -1491,45 +1492,45 @@ export default function SajuClassPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════
-          [19. 마지막 신청 영역]
+          [19. 마지막 신청 영역] — Theme A (Premium Black)
          ═══════════════════════════════════════════════ */}
       <section
         id="apply"
-        className="w-full py-20 md:py-28 bg-gradient-to-b from-[#120E0C] to-[#0D0B0A]"
+        className="w-full py-20 md:py-28 bg-[#111110] text-[#F7F3EB]"
       >
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center space-y-8">
           <div className="space-y-3">
-            <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
+            <span className="text-xs font-bold tracking-widest text-[#C7A97A] uppercase block">
               FROM YOUR IDEA TO YOUR SAJU SERVICE
             </span>
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] leading-tight break-keep">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F7F3EB] leading-tight break-keep">
               만들고 싶었던 나만의 사주사이트, <br />
-              <span className="text-[#D6C6A8]">
+              <span className="text-[#E6D5B8]">
                 이제 직접 완성해보세요.
               </span>
             </h2>
-            <p className="text-base md:text-lg text-[#A8988B] leading-[1.8] break-keep max-w-xl mx-auto">
+            <p className="text-base md:text-lg text-[#D4CBBF] leading-[1.8] break-keep max-w-xl mx-auto">
               사주를 몰라서, 코딩을 몰라서 미뤄두었던 아이디어. <br className="hidden sm:inline" />
               기본 템플릿과 AI를 활용해 생년월일 입력부터 결과 확인까지 이어지는 서비스로 만들어봅니다.
             </p>
           </div>
 
           {/* 수업을 마치면 남는 4가지 */}
-          <div className="p-6 sm:p-8 rounded-3xl bg-[#17120F] border border-[#352A21] text-left space-y-5">
-            <span className="text-xs font-extrabold text-[#C6A66B] block">
+          <div className={`p-6 sm:p-8 rounded-3xl ${T.premiumBlack.cardHighlightClass} text-left space-y-5`}>
+            <span className="text-xs font-extrabold text-[#C7A97A] block">
               수업을 마치면 남는 4가지
             </span>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {SAJU_FINAL_COMPLETION_ITEMS.map((item, idx) => (
                 <div
                   key={idx}
-                  className="p-3.5 rounded-xl bg-[#120E0C] border border-[#2B221C] flex items-center gap-2.5"
+                  className="p-3.5 rounded-xl bg-[#111110] border border-[#2D2925] flex items-center gap-2.5"
                 >
-                  <span className="w-5 h-5 rounded-full bg-[#C6A66B]/20 text-[#C6A66B] flex items-center justify-center text-xs font-extrabold shrink-0">
+                  <span className="w-5 h-5 rounded-full bg-[#C7A97A]/20 text-[#C7A97A] flex items-center justify-center text-xs font-extrabold shrink-0">
                     ✓
                   </span>
-                  <span className="text-xs sm:text-sm font-bold text-[#FAF7F2] break-keep">
+                  <span className="text-xs sm:text-sm font-bold text-[#F7F3EB] break-keep">
                     {item}
                   </span>
                 </div>

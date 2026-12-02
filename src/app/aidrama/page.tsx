@@ -3,12 +3,14 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import CourseRefundPolicySection from "@/components/CourseRefundPolicySection";
 import CinematicHero from "@/components/course-detail/CinematicHero";
+import ViewerToCreatorSection from "@/components/course-detail/ViewerToCreatorSection";
 import CinematicMarquee from "@/components/course-detail/CinematicMarquee";
 import PortfolioGallery from "@/components/course-detail/PortfolioGallery";
 import ProblemEmpathy from "@/components/course-detail/ProblemEmpathy";
 import FeaturedProject from "@/components/course-detail/FeaturedProject";
 import CreativeProcess from "@/components/course-detail/CreativeProcess";
 import BeforeAfter from "@/components/course-detail/BeforeAfter";
+import StorytellingElementsSection from "@/components/course-detail/StorytellingElementsSection";
 import SkillDemo from "@/components/course-detail/SkillDemo";
 import CurriculumSection from "@/components/course-detail/CurriculumSection";
 import DigitalToolkit from "@/components/course-detail/DigitalToolkit";
@@ -21,7 +23,8 @@ import {
   SHOW_DRAFT_PLACEHOLDERS,
   AIDRAMA_TOOLKIT_BUNDLE_IMAGE,
   AIDRAMA_CLASS_CONFIG,
-  AIDRAMA_TOP_SHOWCASE_ITEMS,
+  AIDRAMA_VIEWER_TO_CREATOR,
+  AIDRAMA_STORYTELLING_ELEMENTS,
   AIDRAMA_STORYTELLING_ROW1_ITEMS,
   AIDRAMA_STORYTELLING_ROW2_ITEMS,
   AIDRAMA_GENRE_GALLERY,
@@ -96,19 +99,31 @@ export default function AidramaPage() {
         videoUrl={AIDRAMA_CLASS_CONFIG.heroVideoUrl}
       />
 
-      {/* 신규 영역 A. 상단 시네마틱 쇼케이스 (1280px 풀폭 · 세로형 무빙 갤러리) */}
+      {/* 추가 영역 A. 시청자에서 창작자로 (FROM VIEWER TO CREATOR) */}
+      <ViewerToCreatorSection
+        engLabel="FROM VIEWER TO CREATOR"
+        titleLine1="다음 화를 기다리던 당신,"
+        titleLine2="이제 다음 이야기를 만들어보세요."
+        items={AIDRAMA_VIEWER_TO_CREATOR}
+        bottomCopy="이제 당신이 직접 감독이 될 차례입니다."
+      />
+
+      {/* 추가 영역 C. 시네마틱 무한 흐름 이미지 갤러리 (2행 · 16:9 · PC 260~300px / 모바일 200px) */}
       <CinematicMarquee
         engLabel="CINEMATIC SHOWCASE"
         title="상상하던 세계가 작품이 되다"
         subtitle="캐릭터부터 장면, 이야기와 연출까지. AI로 펼쳐지는 나만의 시네마틱 세계."
-        items={AIDRAMA_TOP_SHOWCASE_ITEMS}
-        mode="single"
-        aspectRatio="3/4"
+        items={AIDRAMA_STORYTELLING_ROW1_ITEMS}
+        secondRowItems={AIDRAMA_STORYTELLING_ROW2_ITEMS}
+        mode="double"
+        aspectRatio="16/9"
         direction="left"
+        secondDirection="right"
         speedSeconds={44}
-        gapPx={10}
-        itemWidthClass="w-[56vw] sm:w-[210px] md:w-[235px] lg:w-[250px]"
-        backgroundColor="#0D0B0A"
+        secondSpeedSeconds={52}
+        gapPx={12}
+        itemWidthClass="w-[200px] sm:w-[260px] lg:w-[300px]"
+        backgroundColor="#09090B"
         maxWidth="1280px"
         fadeMask
         priority
@@ -134,27 +149,6 @@ export default function AidramaPage() {
         transitionSub="불필요한 시행착오는 줄이고, 사람의 마음을 움직이는 스토리텔링과 연출에 집중할 수 있도록 돕습니다."
       />
 
-      {/* 신규 영역 B. 중앙 더블 시네마틱 갤러리 (1280px 풀폭 · 16:9 더블 스트립) */}
-      <CinematicMarquee
-        engLabel="THE ART OF STORYTELLING"
-        title="한 장면마다 살아나는 이야기"
-        subtitle="인물의 감정, 카메라의 시선, 공간의 분위기. 모든 장면이 하나의 이야기로 연결됩니다."
-        items={AIDRAMA_STORYTELLING_ROW1_ITEMS}
-        secondRowItems={AIDRAMA_STORYTELLING_ROW2_ITEMS}
-        mode="double"
-        aspectRatio="16/9"
-        direction="left"
-        secondDirection="right"
-        speedSeconds={40}
-        secondSpeedSeconds={50}
-        gapPx={10}
-        itemWidthClass="w-[74vw] sm:w-[300px] md:w-[340px] lg:w-[380px]"
-        backgroundColor="#0B090C"
-        maxWidth="1280px"
-        fadeMask
-        className="border-b border-[#26201B]"
-      />
-
       {/* 04. 대표 실습 작품 소개 */}
       <FeaturedProject
         engLabel="YOUR FIRST SHORT DRAMA"
@@ -178,6 +172,14 @@ export default function AidramaPage() {
         title="같은 이야기라도 연출에 따라 전혀 다른 작품이 됩니다."
         subtitle="캐릭터 일관성, 카메라 구도, 스토리텔링 구조의 차이를 비교해 보세요."
         items={AIDRAMA_BEFORE_AFTER}
+      />
+
+      {/* 추가 영역 B. 드라마를 완성하는 네 가지 요소 (THE ART OF STORYTELLING) */}
+      <StorytellingElementsSection
+        engLabel="THE ART OF STORYTELLING"
+        title="예쁜 영상과 좋은 드라마는 다릅니다."
+        elements={AIDRAMA_STORYTELLING_ELEMENTS}
+        bottomCopy="AI 도구 사용법을 넘어 이야기와 연출의 원리를 배웁니다."
       />
 
       {/* 07. 자명스쿨 전용 제작 스킬 시연 */}

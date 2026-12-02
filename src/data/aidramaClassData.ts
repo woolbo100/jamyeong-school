@@ -1,4 +1,6 @@
 import type { MarqueeMediaItem } from "@/components/course-detail/CinematicMarquee";
+import type { ViewerToCreatorItem } from "@/components/course-detail/ViewerToCreatorSection";
+import type { StorytellingElementItem } from "@/components/course-detail/StorytellingElementsSection";
 
 export interface AidramaGenreWork {
   id: string;
@@ -184,6 +186,66 @@ export const AIDRAMA_CLASS_CONFIG = {
   applicationUrl: null as string | null,
   tags: ["AI영상", "숏드라마", "스토리텔링", "캐릭터고정", "1Day실습"],
 };
+
+// ─────────────────────────────────────────────────────────────
+// [V1.2 추가 영역 A] 시청자에서 창작자로 (FROM VIEWER TO CREATOR)
+// ─────────────────────────────────────────────────────────────
+export const AIDRAMA_VIEWER_TO_CREATOR: ViewerToCreatorItem[] = [
+  {
+    id: "vtc-1",
+    label: "내가 원하는 주인공",
+    imageUrl: "", // 예: "/images/aidrama/vtc-protagonist.webp"
+  },
+  {
+    id: "vtc-2",
+    label: "내가 원하는 이야기",
+    imageUrl: "", // 예: "/images/aidrama/vtc-story.webp"
+  },
+  {
+    id: "vtc-3",
+    label: "내가 원하는 세계관",
+    imageUrl: "", // 예: "/images/aidrama/vtc-world.webp"
+  },
+  {
+    id: "vtc-4",
+    label: "내가 원하는 결말",
+    imageUrl: "", // 예: "/images/aidrama/vtc-ending.webp"
+  },
+];
+
+// ─────────────────────────────────────────────────────────────
+// [V1.2 추가 영역 B] 드라마를 완성하는 네 가지 요소 (THE ART OF STORYTELLING)
+// ─────────────────────────────────────────────────────────────
+export const AIDRAMA_STORYTELLING_ELEMENTS: StorytellingElementItem[] = [
+  {
+    number: "01",
+    engTitle: "STORY",
+    korTitle: "몰입하게 만드는 서사",
+    keywords: ["후킹", "갈등", "반전", "결말"],
+    imageUrl: "", // 예: "/images/aidrama/element-story.webp"
+  },
+  {
+    number: "02",
+    engTitle: "CHARACTER",
+    korTitle: "살아 있는 등장인물",
+    keywords: ["인물 성격", "관계성", "캐릭터 일관성", "의상과 표정"],
+    imageUrl: "", // 예: "/images/aidrama/element-character.webp"
+  },
+  {
+    number: "03",
+    engTitle: "DIRECTING",
+    korTitle: "감정을 전달하는 연출",
+    keywords: ["카메라 구도", "인물의 시선", "감정 표현", "카메라 무빙"],
+    imageUrl: "", // 예: "/images/aidrama/element-directing.webp"
+  },
+  {
+    number: "04",
+    engTitle: "SOUND & EDITING",
+    korTitle: "몰입을 완성하는 편집",
+    keywords: ["대사", "배경음악", "효과음", "장면 연결"],
+    imageUrl: "", // 예: "/images/aidrama/element-sound.webp"
+  },
+];
 
 // ─────────────────────────────────────────────────────────────
 // [시네마틱 무빙 갤러리 데이터 슬롯]
