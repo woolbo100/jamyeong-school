@@ -4,7 +4,8 @@ import type { Metadata } from "next";
 import CourseRefundPolicySection from "@/components/CourseRefundPolicySection";
 import CinematicHero from "@/components/course-detail/CinematicHero";
 import ViewerToCreatorSection from "@/components/course-detail/ViewerToCreatorSection";
-import CinematicMarquee from "@/components/course-detail/CinematicMarquee";
+import JamyeongPortfolioMarquee from "@/components/common/JamyeongPortfolioMarquee";
+import { COURSE_PORTFOLIO_MARQUEES } from "@/data/portfolioMarqueeData";
 import PortfolioGallery from "@/components/course-detail/PortfolioGallery";
 import ProblemEmpathy from "@/components/course-detail/ProblemEmpathy";
 import FeaturedProject from "@/components/course-detail/FeaturedProject";
@@ -25,8 +26,6 @@ import {
   AIDRAMA_CLASS_CONFIG,
   AIDRAMA_VIEWER_TO_CREATOR,
   AIDRAMA_STORYTELLING_ELEMENTS,
-  AIDRAMA_STORYTELLING_ROW1_ITEMS,
-  AIDRAMA_STORYTELLING_ROW2_ITEMS,
   AIDRAMA_GENRE_GALLERY,
   AIDRAMA_PROBLEMS,
   AIDRAMA_FEATURED_PROJECT,
@@ -108,26 +107,9 @@ export default function AidramaPage() {
         bottomCopy="이제 당신이 직접 감독이 될 차례입니다."
       />
 
-      {/* 추가 영역 C. 시네마틱 무한 흐름 이미지 갤러리 (2행 · 16:9 · PC 260~300px / 모바일 200px) */}
-      <CinematicMarquee
-        engLabel="CINEMATIC SHOWCASE"
-        title="상상하던 세계가 작품이 되다"
-        subtitle="캐릭터부터 장면, 이야기와 연출까지. AI로 펼쳐지는 나만의 시네마틱 세계."
-        items={AIDRAMA_STORYTELLING_ROW1_ITEMS}
-        secondRowItems={AIDRAMA_STORYTELLING_ROW2_ITEMS}
-        mode="double"
-        aspectRatio="16/9"
-        direction="left"
-        secondDirection="right"
-        speedSeconds={44}
-        secondSpeedSeconds={52}
-        gapPx={12}
-        itemWidthClass="w-[200px] sm:w-[260px] lg:w-[300px]"
-        backgroundColor="#000000"
-        maxWidth="1280px"
-        fadeMask
-        priority
-        className="border-b border-white/10"
+      {/* 추가 영역 C. 공통 풀폭 모션 작품 갤러리 (CINEMATIC 프리셋) */}
+      <JamyeongPortfolioMarquee
+        {...COURSE_PORTFOLIO_MARQUEES.aidrama}
       />
 
       {/* 02. 장르별 작품 갤러리 */}

@@ -1,4 +1,6 @@
 import React from "react";
+import JamyeongPortfolioMarquee from "@/components/common/JamyeongPortfolioMarquee";
+import { COURSE_PORTFOLIO_MARQUEES } from "@/data/portfolioMarqueeData";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
@@ -146,6 +148,9 @@ export default function CanvaContentMasterCoursePage() {
           </div>
         </CourseDetailContainer>
       </section>
+
+      {/* 공통 풀폭 모션 작품 갤러리 */}
+      <JamyeongPortfolioMarquee {...COURSE_PORTFOLIO_MARQUEES["canva-content-master"]} />
 
       {/* ─────────────────────────────────────────────────────────────
           SECTION 02. 공감 영역

@@ -1,4 +1,6 @@
 import React from "react";
+import JamyeongPortfolioMarquee from "@/components/common/JamyeongPortfolioMarquee";
+import { COURSE_PORTFOLIO_MARQUEES } from "@/data/portfolioMarqueeData";
 import Link from "next/link";
 import type { Metadata } from "next";
 import CourseRefundPolicySection from "@/components/CourseRefundPolicySection";
@@ -229,6 +231,9 @@ export default function HealingPlaylistPage() {
           </div>
         </div>
       </section>
+
+      {/* 공통 풀폭 모션 작품 갤러리 */}
+      <JamyeongPortfolioMarquee {...COURSE_PORTFOLIO_MARQUEES["healing-playlist"]} />
 
       {/* ═══════════════════════════════════════════════
           SECTION 02. RESULT PREVIEW (완성 결과물 예시 3종)
