@@ -66,7 +66,7 @@ export default function TarotClassPage() {
   } as const;
 
   return (
-    <main className="min-h-screen bg-[#101010] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
+    <main className="min-h-screen bg-[#000000] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션 (/miniapp 기준 디자인 체계 유지)
          ─────────────────────────────────────────────── */}
@@ -98,7 +98,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [2. 상단 히어로]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5] pt-8 pb-12 md:py-16">
+      <section className="w-full  pt-8 pb-12 md:py-16 bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3]">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* 좌측: 상단 영문, 메인 제목(H1), 설명, 강조 문구, 핵심 배지, 안내 항목, 신청 버튼 */}
@@ -361,7 +361,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [3. 서비스 소개 — 기존 ‘앱인토스란?’ 영역 대응]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-20 bg-[#24211E] border-b border-[#36312C]">
+      <section className="w-full py-16 md:py-20 bg-[#000000] border-b border-white/10">
         <div className="site-container text-center space-y-6">
           <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
             ABOUT THIS CLASS
@@ -403,7 +403,7 @@ export default function TarotClassPage() {
           [3-1. 신규 기능 소개 — AI 음성 타로 리딩]
           핵심 홍보 문구 + 3대 기능 소개 카드 + 음성 시연 UI
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container space-y-12 md:space-y-16">
           {/* 섹션 헤더: 핵심 홍보 문구 */}
           <div className="text-center max-w-3xl mx-auto space-y-4">
@@ -475,7 +475,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [4. 고민 공감 — WHY TAROT CREATIVE?]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
+      <section className="w-full py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -530,7 +530,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [5. 수강 전후 변화 — TRANSFORMATION]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -582,7 +582,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [6. 하루 완성 결과물 — ONE DAY RESULT]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
+      <section className="w-full py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -634,7 +634,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [7. 수업 구성 요약 — PACKAGE INCLUDED]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -672,7 +672,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [8. 제작 예시 — 기존 ‘4가지 미니앱’ 영역 대응]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
+      <section className="w-full py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -727,7 +727,7 @@ export default function TarotClassPage() {
           [9. 핵심 차별점 — 카드 스타일 일관성]
           제작 예시 바로 아래 강조 섹션
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="p-6 sm:p-10 rounded-3xl bg-gradient-to-b from-[#1E1713] to-[#15100D] border-2 border-[#C6A66B]/45 shadow-2xl space-y-8">
             <div className="text-center space-y-3">
@@ -814,7 +814,7 @@ export default function TarotClassPage() {
           [10. 제작 과정 — HOW IT WORKS]
           8단계 커리큘럼 + 4시간 기준 시간 구성안 표
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
+      <section className="w-full py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -953,7 +953,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [11. API 호출 없는 기본 구조 설명]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="p-6 sm:p-10 rounded-3xl bg-[#181310] border border-[#382C23] space-y-6">
             <div className="text-center space-y-3">
@@ -1029,7 +1029,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [12. 혜택 자료 — CLASS KIT]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+      <section className="w-full py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container space-y-10">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1077,7 +1077,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [13. 실제 제작 사례 — REAL EXPERIENCE]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1126,7 +1126,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [14. 확장 가능성 — FIRST RELEASE]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-20 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+      <section className="w-full py-16 md:py-20 bg-[#000000] border-b border-white/10">
         <div className="site-container text-center space-y-5">
           <span className="inline-block px-3.5 py-1 rounded-full bg-[#1F1915] border border-[#362B24] text-[#C6A66B] text-xs font-bold tracking-wider uppercase">
             FIRST RELEASE & EXPANSION
@@ -1148,7 +1148,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [15. 추천 대상 — RECOMMENDED FOR]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1180,7 +1180,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [16. 활용 방향 — BUSINESS EXPANSION]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
+      <section className="w-full py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1215,7 +1215,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [17. 수강 안내 — CLASS INFO]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
+      <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container space-y-8">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase block">
@@ -1331,7 +1331,7 @@ export default function TarotClassPage() {
       {/* ═══════════════════════════════════════════════
           [18. 자주 묻는 질문 — FAQ]
          ═══════════════════════════════════════════════ */}
-      <section className="w-full py-16 md:py-24 bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5]">
+      <section className="w-full py-16 md:py-24 bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3]">
         <div className="site-container">
           <div className="text-center mb-12 space-y-3">
             <span className="text-xs font-bold tracking-widest text-[#8E6D38] uppercase block">
@@ -1351,7 +1351,7 @@ export default function TarotClassPage() {
          ═══════════════════════════════════════════════ */}
       <section
         id="apply"
-        className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]"
+        className="w-full py-20 md:py-28 bg-[#000000] border-b border-white/10"
       >
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center space-y-8">

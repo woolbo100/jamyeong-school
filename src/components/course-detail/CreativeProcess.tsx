@@ -164,7 +164,7 @@ export default function CreativeProcess({
   steps,
 }: CreativeProcessProps) {
   return (
-    <section className="w-full bg-[#0D0B0A] text-[#F7F3EB] py-16 md:py-24 border-b border-[#26201B]">
+    <section className="w-full bg-[#000000] text-[#FAF7F2] py-16 md:py-24 border-b border-white/10">
       <div className="site-container">
         <div className="max-w-2xl mb-12 md:mb-14 space-y-3">
           <span className="inline-block text-xs sm:text-sm font-bold tracking-[0.22em] uppercase text-[#C7A97A]">

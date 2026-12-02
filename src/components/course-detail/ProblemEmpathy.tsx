@@ -23,7 +23,7 @@ export default function ProblemEmpathy({
   transitionSub,
 }: ProblemEmpathyProps) {
   return (
-    <section className="w-full bg-[#161311] text-[#F7F3EB] py-16 md:py-24 border-b border-[#2E2723]">
+    <section className="w-full bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] text-[#FAF7F2] py-16 md:py-24 border-b border-[#2E2723]">
       <div className="site-container">
         <div className="max-w-3xl mb-12 space-y-3">
           <span className="inline-block text-xs sm:text-sm font-bold tracking-[0.22em] uppercase text-[#C7A97A]">

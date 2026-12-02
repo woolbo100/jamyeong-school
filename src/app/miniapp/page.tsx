@@ -33,7 +33,7 @@ const CLASS_CONFIG = {
 
 export default function MiniappPage() {
   return (
-    <main className="min-h-screen bg-[#101010] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans">
+    <main className="min-h-screen bg-[#000000] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans">
       {/* ───────────────────────────────────────────────
           공통 서브 헤더 네비게이션
          ─────────────────────────────────────────────── */}
@@ -61,7 +61,7 @@ export default function MiniappPage() {
       {/* ═══════════════════════════════════════════════
           섹션 1. HERO (강의 제목 · 핵심 정보 · 앱 프리뷰 목업)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5] pt-8 pb-12 md:py-16">
+      <section className="w-full  pt-8 pb-12 md:py-16 bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3]">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             
@@ -271,7 +271,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             01. INTRO STORY (감성 도입 스토리)
            ─────────────────────────────────────────── */}
-        <section className="w-full pt-16 md:pt-24 pb-12 md:pb-16 bg-[#24211E] border-b border-[#36312C]">
+        <section className="w-full pt-16 md:pt-24 pb-12 md:pb-16 bg-[#000000] border-b border-white/10">
           <div className="site-container">
             <div className="max-w-3xl mx-auto text-center space-y-8">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase block">
@@ -307,7 +307,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             01.2. INSPIRATION (이런 마음을 담은 앱을 만들 수 있어요)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
+        <section className="w-full py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-12">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -396,7 +396,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             01.5. 앱인토스 미니앱 개념 안내 (INFO BOX)
            ─────────────────────────────────────────── */}
-        <section className="w-full pt-12 md:pt-16 bg-[#35251C] border-b border-[#4A3528]">
+        <section className="w-full pt-12 md:pt-16 bg-[#000000] border-b border-white/10">
           <div className="site-container">
           <div className="p-6 md:p-7 rounded-2xl bg-[#15110E] border border-[#2E241D] flex flex-col md:flex-row md:items-center gap-5 shadow-lg">
             <div className="w-12 h-12 rounded-2xl bg-[#0064FF]/15 border border-[#0064FF]/30 flex items-center justify-center text-[#60A5FA] text-xl shrink-0 font-bold">
@@ -420,7 +420,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             02. PROBLEM (WHY MINI APP?)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
           <div className="site-container">
           <div className="text-center mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -491,7 +491,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             03. BEFORE → AFTER (핵심 비교 3개)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+        <section className="w-full py-20 md:py-28 bg-[#000000] border-b border-white/10">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -556,7 +556,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             04. 수업 핵심 결과 (ONE DAY RESULT)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
           <div className="site-container">
           <div className="text-center mb-14">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -724,7 +724,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             05. 이런 앱을 만들 수 있습니다
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
+        <section className="w-full py-20 md:py-28 bg-[#000000] border-b border-white/10">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -824,7 +824,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             06. 실제 제작 과정 (HOW IT WORKS) - STEP 01 ~ 08
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
           <div className="site-container">
           <div className="text-center mb-16">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1037,7 +1037,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             07. 단순 코딩수업이 아닙니다 (짧은 인용 박스로 축소)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-12 md:py-16 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+        <section className="w-full py-12 md:py-16 bg-[#000000] border-b border-white/10">
           <div className="site-container">
             <div className="p-6 md:p-8 rounded-2xl bg-gradient-to-b from-[#1C1510] to-[#140F0D] border border-[#3E3024] text-center shadow-lg">
               <span className="text-[11px] font-bold text-[#C6A66B] uppercase tracking-widest block mb-2">
@@ -1057,7 +1057,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             08. 등록까지 쉽게 만드는 제공 자료 7종 (CLASS KIT)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
           <div className="site-container">
           <div className="text-center mb-16">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1175,7 +1175,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             09. 실제 승인 사례 (REAL EXPERIENCE)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
+        <section className="w-full py-20 md:py-28 bg-[#000000] border-b border-white/10">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1315,7 +1315,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             10. 완벽한 앱을 만드는 것이 목표가 아닙니다
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
           <div className="site-container">
           <div className="text-center mb-12">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1358,7 +1358,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             11. 이런 분께 추천합니다
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#24211E] border-b border-[#36312C]">
+        <section className="w-full py-20 md:py-28 bg-[#000000] border-b border-white/10">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1435,7 +1435,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             12. 향후 확장 (BUSINESS EXPANSION)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#101010] border-b border-[#262320]">
+        <section className="w-full py-20 md:py-28 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
           <div className="site-container">
             <div className="text-center mb-14">
               <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-3 block">
@@ -1494,7 +1494,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             13. CLASS INFO (클래스 안내 및 사전 준비·비용 정보)
            ─────────────────────────────────────────── */}
-        <section className="w-full py-20 md:py-28 bg-[#35251C] border-b border-[#4A3528]">
+        <section className="w-full py-20 md:py-28 bg-[#000000] border-b border-white/10">
           <div className="site-container">
           <div className="text-center mb-12">
             <span className="text-xs font-bold text-[#C6A66B] tracking-[0.25em] uppercase mb-2.5 block">
@@ -1623,7 +1623,7 @@ export default function MiniappPage() {
         {/* ───────────────────────────────────────────
             15. FAQ (자주 묻는 질문) - 자명스쿨 시그니처 웜베이지 배경
            ─────────────────────────────────────────── */}
-        <section className="w-full bg-[#F5F0E7] text-[#2E2723] py-20 md:py-28 border-b border-[#E5D7C5]">
+        <section className="w-full  py-20 md:py-28 bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3]">
           <div className="site-container">
             <div className="text-center mb-16">
               <span className="text-xs md:text-sm font-bold tracking-[0.2em] text-[#8E6D38] uppercase mb-3 block">
@@ -1762,7 +1762,7 @@ export default function MiniappPage() {
             15. FINAL CTA (#apply)
            ─────────────────────────────────────────── */}
         <section id="apply"
-          className="w-full py-20 md:py-28 relative overflow-hidden bg-[#101010] border-b border-[#262320]"
+          className="w-full py-20 md:py-28 relative overflow-hidden bg-[#000000] border-b border-white/10"
         >
           <div
             className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] pointer-events-none opacity-15 blur-[140px]"

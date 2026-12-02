@@ -27,7 +27,7 @@ export default function ViewerToCreatorSection({
   bottomCopy,
 }: ViewerToCreatorSectionProps) {
   return (
-    <section className="w-full bg-[#120F0D] text-[#F7F3EB] py-16 md:py-24 border-b border-[#2E2723]">
+    <section className="w-full bg-[#000000] text-[#FAF7F2] py-16 md:py-24 border-b border-white/10">
       <div className="site-container">
         <div className="max-w-2xl mb-10 md:mb-12 space-y-3">
           <span className="inline-block text-xs sm:text-sm font-bold tracking-[0.22em] uppercase text-[#C7A97A]">

@@ -54,9 +54,9 @@ export const metadata: Metadata = {
 
 export default function AidramaPage() {
   return (
-    <main className="min-h-screen bg-[#0D0B0A] text-[#F7F3EB] selection:bg-[#C7A97A]/30 selection:text-white font-sans overflow-x-hidden pb-20 md:pb-0">
+    <main className="min-h-screen bg-[#000000] text-[#FAF7F2] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-20 md:pb-0">
       {/* 공통 서브 헤더 네비게이션 */}
-      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#161311]/90 border-b border-[#2E2723] py-3.5 transition-all">
+      <nav className="sticky top-0 z-40 backdrop-blur-md bg-[#000000]/90 border-b border-white/10 py-3.5 transition-all">
         <div className="site-container flex items-center justify-between gap-3">
           <Link
             href="/oneday"
@@ -123,11 +123,11 @@ export default function AidramaPage() {
         secondSpeedSeconds={52}
         gapPx={12}
         itemWidthClass="w-[200px] sm:w-[260px] lg:w-[300px]"
-        backgroundColor="#09090B"
+        backgroundColor="#000000"
         maxWidth="1280px"
         fadeMask
         priority
-        className="border-b border-[#26201B]"
+        className="border-b border-white/10"
       />
 
       {/* 02. 장르별 작품 갤러리 */}
@@ -273,7 +273,7 @@ export default function AidramaPage() {
       <CourseRefundPolicySection />
 
       {/* 모바일 하단 고정 CTA 바 */}
-      <div className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-[#161311]/95 backdrop-blur-md border-t border-[#342B24] px-4 py-3 flex items-center justify-between gap-3">
+      <div className="fixed bottom-0 inset-x-0 z-40 md:hidden bg-[#000000]/95 backdrop-blur-md border-t border-white/10 px-4 py-3 flex items-center justify-between gap-3">
         <div>
           <span className="text-[11px] text-[#C7A97A] block">
             {AIDRAMA_CLASS_CONFIG.price.badge}

@@ -120,7 +120,7 @@ export default function DigitalToolkit({
   );
 
   return (
-    <section className="w-full bg-[#0D0B0A] text-[#F7F3EB] py-16 md:py-24 border-b border-[#26201B]">
+    <section className="w-full bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] text-[#FAF7F2] py-16 md:py-24 border-b border-[#2E2723]">
       <div className="site-container">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-12">
           <div className="lg:col-span-7 space-y-3">

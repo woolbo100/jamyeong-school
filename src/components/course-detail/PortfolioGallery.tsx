@@ -29,7 +29,7 @@ export default function PortfolioGallery({
   const [activeWork, setActiveWork] = useState<AidramaGenreWork | null>(null);
 
   return (
-    <section className="w-full bg-[#F7F3EB] text-[#24211F] py-16 md:py-24 border-b border-[#E8DFD2]">
+    <section className="w-full bg-[#F9F6F0] text-[#2E2723] py-16 md:py-24 border-b border-[#E8DFD3]">
       <div className="site-container">
         {/* 상단 헤더 */}
         <div className="max-w-2xl mb-10 md:mb-14 space-y-3">

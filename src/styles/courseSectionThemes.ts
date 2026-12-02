@@ -1,30 +1,32 @@
 /**
- * 자명스쿨 전체 상세페이지 공통 컬러 팔레트 및 섹션 테마 시스템 (V1.1)
+ * 자명스쿨 상세페이지 공식 배경 스타일 시스템 (V2.1)
  *
- * - 원데이 클래스 및 자격 과정, 향후 VOD·전자책 상세페이지에서 공통 활용
- * - 권장 비중: 블랙·차콜 ~50% / 브라운 ~30% / 베이지·아이보리 ~17% / 골드 최대 1곳 ~3%
- * - 전역 CSS나 상세페이지 외 영역(메인, 로그인, 마이페이지, 결제)에 영향을 주지 않음
+ * 신규 컬러 창작을 금지하고, 기존 자명스쿨 브랜드의 공식 배경 3종(+ 예외적 골드 배너)만 재사용합니다.
+ * 1. BLACK — 기존 메인페이지 순수 블랙 (#000000) [참조: src/components/Hero.tsx, CosmicBackground.tsx]
+ * 2. SIGNATURE BROWN — 기존 숏드라마 히어로 브라운 그라데이션 (#161311 + radial-gradient) [참조: CinematicHero.tsx]
+ * 3. HANJI BEIGE — 기존 한지 베이지 (#F9F6F0 + #E8DFD3) [참조: 기존 원데이 상세페이지, hanji-background.webp]
+ * 4. SIGNATURE GOLD — 예외적 핵심 강조 배너용 (페이지당 최대 1곳 이하, 생략 가능)
  */
 
-export const COURSE_COLOR_PALETTE = {
-  premiumBlack: "#101010",
-  warmCharcoal: "#24211E",
-  deepBrown: "#35251C",
-  signatureBrown: "#6B5040",
-  champagneGold: "#C7A97A",
-  sandGold: "#E6D5B8",
-  warmBeige: "#E5D7C5",
-  creamIvory: "#F5F0E7",
-  antiqueGold: "#92734B",
+export const OFFICIAL_BRAND_BACKGROUNDS = {
+  // 1. 메인페이지 공식 블랙
+  blackHex: "#000000",
+  // 2. 숏드라마 히어로 공식 브라운 그라데이션
+  brownBaseHex: "#161311",
+  brownGradientCss:
+    "radial-gradient(ellipse at 78% 35%, rgba(199,169,122,0.12) 0%, rgba(36,33,31,0.85) 55%, #161311 100%)",
+  // 3. 한지 베이지 공식 색상 및 질감 경로
+  hanjiBeigeHex: "#F9F6F0",
+  hanjiTextureUrl: "/jamyeong-philosophy/hanji-background.webp",
+  // 4. 시그니처 골드
+  signatureGoldHex: "#C6A66B",
 } as const;
 
 export type CourseThemeKey =
-  | "premiumBlack"
-  | "warmCharcoal"
-  | "signatureBrown"
-  | "goldAccent"
-  | "warmBeige"
-  | "creamIvory";
+  | "officialBlack"
+  | "officialBrown"
+  | "officialHanjiBeige"
+  | "officialGoldBanner";
 
 export interface CourseSectionTheme {
   key: CourseThemeKey;
@@ -40,93 +42,59 @@ export interface CourseSectionTheme {
   dividerClass: string;
 }
 
-/**
- * 6가지 공통 섹션 테마 (V1.1)
- * - premium-black: 메인 히어로, 대표 작품/영상, 실습 결과물, 마키 갤러리, 최종 CTA
- * - warm-charcoal: 결과물 전시, 포트폴리오, 제작 과정, UI/프로그램 시연
- * - signature-brown: 핵심 솔루션, 상품 차별화, 전용 스킬, 제공 자료, 교육 가치
- * - gold-accent: 페이지당 가장 중요한 핵심 강조 영역 1곳 (짧은 배너/선언문)
- * - warm-beige: 강사 소개, 브랜드 스토리, 추천 수강 대상, 신뢰 및 후기
- * - cream-ivory: 고객 고민, 비교 분석, 상세 설명, 커리큘럼, FAQ
- */
 export const COURSE_SECTION_THEMES: Record<CourseThemeKey, CourseSectionTheme> = {
-  premiumBlack: {
-    key: "premiumBlack",
-    name: "BLACK — 프리미엄 블랙",
-    sectionClass: "bg-[#101010] text-[#F5F0E7] border-b border-[#262320]",
-    cardClass: "bg-[#1B1917] border border-[#2F2B27]",
-    cardHighlightClass: "bg-[#1B1917] border border-[#C7A97A]/50",
-    titleClass: "text-[#F5F0E7]",
-    bodyClass: "text-[#D9D0C5]",
-    mutedClass: "text-[#A89E92]",
-    labelClass: "text-[#C7A97A]",
-    badgeClass: "bg-[#1B1917] border border-[#C7A97A]/35 text-[#C7A97A]",
-    dividerClass: "border-[#2A2622]",
+  officialBlack: {
+    key: "officialBlack",
+    name: "BLACK — 메인페이지 공식 블랙",
+    sectionClass: "bg-[#000000] text-[#FAF7F2] border-b border-white/10",
+    cardClass: "bg-[#111111] border border-white/10",
+    cardHighlightClass: "bg-[#111111] border border-[#C6A66B]/50",
+    titleClass: "text-[#FAF7F2]",
+    bodyClass: "text-[#EDE6DC]",
+    mutedClass: "text-[#A8988B]",
+    labelClass: "text-[#C6A66B]",
+    badgeClass: "bg-[#161311] border border-[#C6A66B]/35 text-[#C6A66B]",
+    dividerClass: "border-white/10",
   },
-  warmCharcoal: {
-    key: "warmCharcoal",
-    name: "CHARCOAL — 웜 차콜",
-    sectionClass: "bg-[#24211E] text-[#F5F0E7] border-b border-[#36312C]",
-    cardClass: "bg-[#1A1715] border border-[#3B352F]",
-    cardHighlightClass: "bg-[#1A1715] border border-[#C7A97A]/50",
-    titleClass: "text-[#F5F0E7]",
-    bodyClass: "text-[#DFD6CB]",
-    mutedClass: "text-[#B5AAA0]",
-    labelClass: "text-[#C7A97A]",
-    badgeClass: "bg-[#1A1715] border border-[#6B5040]/60 text-[#E6D5B8]",
-    dividerClass: "border-[#36312C]",
-  },
-  signatureBrown: {
-    key: "signatureBrown",
-    name: "BROWN — 시그니처 브라운",
+  officialBrown: {
+    key: "officialBrown",
+    name: "SIGNATURE BROWN — 숏드라마 히어로 브라운 그라데이션",
     sectionClass:
-      "bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] text-[#F5F0E7] border-b border-[#4A3528]",
-    cardClass: "bg-[#241912] border border-[#6B5040]/55",
-    cardHighlightClass: "bg-[#241912] border border-[#E6D5B8]/50",
-    titleClass: "text-[#F5F0E7]",
-    bodyClass: "text-[#E5D7C5]",
-    mutedClass: "text-[#C7B8A8]",
-    labelClass: "text-[#E6D5B8]",
-    badgeClass: "bg-[#241912] border border-[#6B5040] text-[#E6D5B8]",
-    dividerClass: "border-[#4A3528]",
+      "bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] text-[#FAF7F2] border-b border-[#2E2723]",
+    cardClass: "bg-[#1B1613] border border-[#362B24]",
+    cardHighlightClass: "bg-[#1B1613] border border-[#C6A66B]/50",
+    titleClass: "text-[#FAF7F2]",
+    bodyClass: "text-[#EDE6DC]",
+    mutedClass: "text-[#A8988B]",
+    labelClass: "text-[#C6A66B]",
+    badgeClass: "bg-[#221A14] border border-[#C6A66B]/40 text-[#D6C6A8]",
+    dividerClass: "border-[#2E2723]",
   },
-  goldAccent: {
-    key: "goldAccent",
-    name: "GOLD — 골드 포인트",
-    sectionClass: "bg-[#C7A97A] text-[#101010] border-b border-[#92734B]",
-    cardClass: "bg-[#F5F0E7] border border-[#35251C]/20 text-[#101010]",
-    cardHighlightClass: "bg-[#101010] border border-[#35251C] text-[#F5F0E7]",
-    titleClass: "text-[#101010]",
-    bodyClass: "text-[#24211E]",
-    mutedClass: "text-[#35251C]",
-    labelClass: "text-[#35251C]",
-    badgeClass: "bg-[#101010] border border-[#101010] text-[#E6D5B8]",
-    dividerClass: "border-[#35251C]/20",
+  officialHanjiBeige: {
+    key: "officialHanjiBeige",
+    name: "HANJI BEIGE — 기존 한지 베이지",
+    sectionClass: "bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3]",
+    cardClass: "bg-white border border-[#E8DFD3]",
+    cardHighlightClass: "bg-[#FAF2E6] border border-[#C6A66B]",
+    titleClass: "text-[#2E2723]",
+    bodyClass: "text-[#4A3F35]",
+    mutedClass: "text-[#7C6656]",
+    labelClass: "text-[#8E6D38]",
+    badgeClass: "bg-[#FAF2E6] border border-[#E8DFD3] text-[#8E6D38]",
+    dividerClass: "border-[#E8DFD3]",
   },
-  warmBeige: {
-    key: "warmBeige",
-    name: "BEIGE — 웜 베이지",
-    sectionClass: "bg-[#E5D7C5] text-[#24211E] border-b border-[#D2C1AB]",
-    cardClass: "bg-[#F5F0E7] border border-[#CFC0AC]",
-    cardHighlightClass: "bg-[#F5F0E7] border border-[#6B5040]/60",
-    titleClass: "text-[#101010]",
-    bodyClass: "text-[#35251C]",
-    mutedClass: "text-[#6B5040]",
-    labelClass: "text-[#6B5040]",
-    badgeClass: "bg-[#F5F0E7] border border-[#92734B]/40 text-[#35251C]",
-    dividerClass: "border-[#D2C1AB]",
-  },
-  creamIvory: {
-    key: "creamIvory",
-    name: "IVORY — 크림 아이보리",
-    sectionClass: "bg-[#F5F0E7] text-[#24211E] border-b border-[#E5D7C5]",
-    cardClass: "bg-white border border-[#E2D6C5]",
-    cardHighlightClass: "bg-[#FAF7F2] border border-[#92734B]",
-    titleClass: "text-[#101010]",
-    bodyClass: "text-[#35251C]",
-    mutedClass: "text-[#6B5040]",
-    labelClass: "text-[#92734B]",
-    badgeClass: "bg-[#EFE7DA] border border-[#92734B]/40 text-[#6B5040]",
-    dividerClass: "border-[#E5D7C5]",
+  officialGoldBanner: {
+    key: "officialGoldBanner",
+    name: "SIGNATURE GOLD — 예외적 짧은 강조 배너",
+    sectionClass:
+      "bg-gradient-to-br from-[#D6C6A8] via-[#C6A66B] to-[#9E7C47] text-[#1A1410] border-b border-[#8E6D38]/40",
+    cardClass: "bg-[#F9F6F0] border border-[#8E6D38]/30 text-[#2E2723]",
+    cardHighlightClass: "bg-[#000000] border border-[#2E2723] text-[#FAF7F2]",
+    titleClass: "text-[#1A1410]",
+    bodyClass: "text-[#2E2723]",
+    mutedClass: "text-[#4A3F35]",
+    labelClass: "text-[#2E2723]",
+    badgeClass: "bg-[#000000] border border-[#000000] text-[#D6C6A8]",
+    dividerClass: "border-[#2E2723]/20",
   },
 };

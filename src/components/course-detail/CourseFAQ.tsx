@@ -38,7 +38,7 @@ export default function CourseFAQ({
   const [openId, setOpenId] = useState<string | null>(faqs[0]?.id ?? null);
 
   return (
-    <section className="w-full bg-[#F7F3EB] text-[#24211F] py-16 md:py-24 border-b border-[#E8DFD2]">
+    <section className="w-full bg-[#F9F6F0] text-[#2E2723] py-16 md:py-24 border-b border-[#E8DFD3]">
       <div className="site-container space-y-16">
         {/* 1. 수업 전 준비물 및 확인 사항 */}
         <div>

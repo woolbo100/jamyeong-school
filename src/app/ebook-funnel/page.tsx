@@ -46,7 +46,7 @@ const CLASS_CONFIG = {
 
 export default function EbookFunnelPage() {
   return (
-    <main className="min-h-screen bg-[#101010] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
+    <main className="min-h-screen bg-[#000000] text-[#EDE6DC] selection:bg-[#C6A66B]/30 selection:text-white font-sans overflow-x-hidden pb-24 md:pb-0">
       {/* ───────────────────────────────────────────────
           공통 상단 서브 내비게이션
          ─────────────────────────────────────────────── */}
@@ -74,7 +74,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 01. HERO (상단 소개 & 퍼널 비주얼 목업)
          ═══════════════════════════════════════════════ */}
-      <section className="w-full bg-[#F5F0E7] text-[#2E2723] border-b border-[#E5D7C5] pt-8 pb-12 md:py-16">
+      <section className="w-full  pt-8 pb-12 md:py-16 bg-[#F9F6F0] text-[#2E2723] border-b border-[#E8DFD3]">
         <div className="site-container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             {/* 좌측 정보 영역 */}
@@ -255,7 +255,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 02. PROBLEM — 문제 제기 (5대 문제 카드)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+      <section className="py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="max-w-3xl mx-auto text-center mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -307,7 +307,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 03. BEFORE & AFTER (5대 비교)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -376,7 +376,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 04. THE FUNNEL — 7단계 판매 시스템 다이어그램
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
+      <section className="py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -471,7 +471,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 05. KNOWLEDGE ASSET — 지식 상품 준비
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -523,7 +523,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 06. LANDING PAGE — 고객 유입 랜딩페이지
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+      <section className="py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -592,7 +592,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 07. SNS MULTI-USE — 콘텐츠 멀티유즈
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -656,7 +656,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 08. SPECIAL SKILL 01 — SNS 멀티유즈 스킬
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
+      <section className="py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -731,7 +731,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 09. SNS PUBLISHING — SNS 발행 자동화
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -796,7 +796,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 10. LEAD MAGNET — 무료 콘텐츠와 DB 수집
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+      <section className="py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -874,7 +874,7 @@ export default function EbookFunnelPage() {
           SECTION 11. NO-CODE DIGITAL SALES — 간편 디지털 자동판매
           (플랫폼 브랜드명 비공개 원칙 완벽 준수)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -954,7 +954,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 12. EMAIL AUTOMATION — 이메일 마케팅
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#35251C] border-b border-[#4A3528]">
+      <section className="py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1021,7 +1021,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 13. AUTOMATION SKILLS — 제공 스킬 및 템플릿
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1090,7 +1090,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 14. ONE DAY RESULT — 수업 결과물 7대 산출물
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
+      <section className="py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1141,7 +1141,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 15. CLASS CURRICULUM — 실전 커리큘럼 7단계
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1216,7 +1216,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 16. BEGINNER & ADVANCED — 수강 대상과 난이도
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#24211E] border-b border-[#36312C]">
+      <section className="py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1263,7 +1263,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 17. EXPANSION — 자체 브랜드 시스템 확장
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-[#101010] border-b border-[#262320]">
+      <section className="py-16 md:py-24 bg-[#161311] bg-[radial-gradient(ellipse_at_78%_35%,rgba(199,169,122,0.12)_0%,rgba(36,33,31,0.85)_55%,#161311_100%)] border-b border-[#2E2723]">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1310,7 +1310,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 18. FAQ (자주 묻는 질문 8문항 - 수정안 적용)
          ═══════════════════════════════════════════════ */}
-      <section className="py-16 md:py-24 bg-gradient-to-b from-[#101010] via-[#261B14] to-[#35251C] border-b border-[#4A3528]">
+      <section className="py-16 md:py-24 bg-[#000000] border-b border-white/10">
         <div className="site-container">
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold tracking-widest text-[#C6A66B] uppercase">
@@ -1388,7 +1388,7 @@ export default function EbookFunnelPage() {
       {/* ═══════════════════════════════════════════════
           SECTION 19. FINAL CTA & REFUND POLICY
          ═══════════════════════════════════════════════ */}
-      <section id="apply" className="py-20 md:py-28 text-center relative overflow-hidden bg-[#101010] border-b border-[#262320]">
+      <section id="apply" className="py-20 md:py-28 text-center relative overflow-hidden bg-[#000000] border-b border-white/10">
         {/* 은은한 배경 광원 효과 */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-[#C6A66B]/10 rounded-full blur-3xl pointer-events-none"></div>
 

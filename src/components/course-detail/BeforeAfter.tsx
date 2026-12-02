@@ -27,7 +27,7 @@ export default function BeforeAfter({
   if (!current) return null;
 
   return (
-    <section className="w-full bg-[#E8DFD2] text-[#24211F] py-16 md:py-24 border-b border-[#D8CCB9]">
+    <section className="w-full bg-[#F9F6F0] text-[#2E2723] py-16 md:py-24 border-b border-[#E8DFD3]">
       <div className="site-container">
         <div className="max-w-2xl mb-10 space-y-3">
           <span className="inline-block text-xs sm:text-sm font-bold tracking-[0.22em] uppercase text-[#5C493B]">

@@ -44,7 +44,7 @@ export default function CourseOffer({
   return (
     <section
       id="apply"
-      className="w-full bg-[#0D0B0A] text-[#F7F3EB] py-16 md:py-24 border-b border-[#26201B]"
+      className="w-full bg-[#000000] text-[#FAF7F2] py-16 md:py-24 border-b border-white/10"
     >
       <div className="site-container">
         <div className="max-w-3xl mx-auto text-center space-y-4 mb-10">
