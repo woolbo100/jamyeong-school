@@ -1,6 +1,5 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import Reveal from "@/components/Reveal";
@@ -95,87 +94,187 @@ const SIX_CREATIVE_EXPERIENCES = [
   },
 ];
 
-// 3. 신규 섹션 C: 확장된 6주 AI 감성 아트 커리큘럼
-const EXPANDED_6WEEKS_CURRICULUM = [
+// 3. 신규 6주 커리큘럼 (WEEK 01 ~ 06)
+const CURRICULUM_6WEEKS = [
   {
     week: "WEEK 01",
     theme: "마음을 읽다",
-    title: "감정 시각화 & 감성 무드보드",
-    topics: [
-      "나의 감정과 마음의 색 찾기",
-      "감정 은유화와 이미지 표현",
-      "AI 이미지 생성 기초",
-      "나만의 화풍과 무드보드 설계",
+    title: "AI 아트 디렉팅 & 감성 무드보드",
+    details: [
+      "나의 감성과 예술적 취향 발견",
+      "아트 키워드와 미학적 스타일 태그",
+      "화풍, 색채, 구도, 조명, 질감 설계",
+      "AI 이미지 프롬프트 구조와 활용",
+      "나만의 감성 무드보드 제작",
     ],
-    result: "감성 무드보드",
+    result: "아트 스타일 도감 및 감성 무드보드",
     icon: "🌿",
   },
   {
     week: "WEEK 02",
-    theme: "마음을 정화하다",
-    title: "만다라 & 명상적 패턴 아트",
-    topics: [
-      "만다라와 젠탱글 창작",
-      "컬러링 아트 디자인",
-      "AI 심리스 패턴 제작",
-      "반복 패턴의 감성 굿즈 활용",
+    theme: "마음을 창조하다",
+    title: "나만의 예술 세계관 & 창작 IP",
+    details: [
+      "창작 콘셉트와 세계관 기획",
+      "시그니처 화풍과 컬러 시스템 구축",
+      "캐릭터 설정 및 일관성 유지",
+      "감성 패턴, 만다라, 아트 시리즈 창작",
+      "나만의 아트 컬렉션 및 IP 기획",
     ],
-    result: "만다라 도안 및 패턴 아트",
-    icon: "💮",
+    result: "시그니처 아트 컬렉션 또는 캐릭터 IP 기획서",
+    icon: "✨",
   },
   {
     week: "WEEK 03",
-    theme: "마음을 소장하다",
-    title: "오라클 카드 & 감성 아트 굿즈",
-    topics: [
-      "긍정 확언 문장 기획",
-      "오라클 카드 12종 디자인",
-      "Canva를 활용한 카드와 달력 편집",
-      "POD 굿즈 제작 및 상품화 기초",
+    theme: "마음을 쓰다",
+    title: "감성 스토리텔링 & 아트 출판",
+    details: [
+      "이미지와 감성 글의 결합",
+      "비주얼 에세이 및 시화집 기획",
+      "감성 스토리보드와 일관된 장면 제작",
+      "아트북, 감성 그림책, 명상 에세이",
+      "전자책 및 POD 출판 디자인 기초",
     ],
-    result: "오라클 카드 및 굿즈 디자인 시안",
-    icon: "🎴",
+    result: "감성 아트북 또는 비주얼 에세이 시안",
+    icon: "📚",
   },
   {
     week: "WEEK 04",
-    theme: "마음을 쓰다",
-    title: "그림책 & 명상 에세이",
-    topics: [
-      "감성 스토리보드 구성",
-      "일관된 화풍과 장면 제작",
-      "이미지와 명상 산문 결합",
-      "전자책 및 POD 출판 기초",
+    theme: "마음을 소장하다",
+    title: "아트 굿즈 & 감성 브랜드 디자인",
+    details: [
+      "아트 굿즈 컬렉션 기획",
+      "달력, 노트, 다이어리, 엽서 디자인",
+      "오라클 카드 및 긍정 확언 카드",
+      "반복 패턴과 브랜드 디자인 활용",
+      "상품 목업 및 POD 제작 기초",
     ],
-    result: "감성 그림책 또는 명상 에세이 원고",
-    icon: "📚",
+    result: "나만의 아트 굿즈 컬렉션 시안",
+    icon: "🎴",
   },
   {
     week: "WEEK 05",
     theme: "마음을 흐르게 하다",
-    title: "AI 감성 영상 & 시각 명상 콘텐츠",
-    topics: [
-      "AI 이미지 모션 연출",
-      "움직이는 만다라 영상 제작",
-      "AI 명상 음악 및 배경음 활용",
-      "릴스·쇼츠 감성 영상 편집",
+    title: "시네마틱 아트 & 트렌드 영상",
+    details: [
+      "시네마틱 영상 프롬프트 설계",
+      "카메라 무빙, 렌즈, 조명, 장면 연출",
+      "로맨스 판타지 및 감성 세계관 영상",
+      "미니어처, 초현실주의 등 트렌드 영상",
+      "감성 음악, 사운드 및 영상 편집",
     ],
-    result: "1분 감성 영상",
+    result: "30~60초 시네마틱 아트 영상",
     icon: "🎥",
   },
   {
     week: "WEEK 06",
-    theme: "마음을 나누다",
-    title: "온라인 아트 전시회 & 창작 포트폴리오",
-    topics: [
-      "대표 작품 선정 및 큐레이션",
-      "작가 노트 작성",
-      "온라인 웹 갤러리 구성",
-      "나만의 창작 포트폴리오 정리",
-      "감성 아트 수업 기획 기초",
+    theme: "마음을 세상에 펼치다",
+    title: "시네마틱 브랜드 광고 & 창작 포트폴리오",
+    details: [
+      "감성 브랜드 스토리와 광고 콘셉트",
+      "시네마틱 광고 스토리보드 제작",
+      "상품 이미지와 영상의 브랜드 연출",
+      "대표 작품 선정 및 작가 노트 작성",
+      "온라인 아트 전시 및 포트폴리오 구성",
     ],
-    result: "온라인 작품 전시 및 포트폴리오",
+    result: "브랜드 광고 영상 또는 창작 포트폴리오",
     icon: "🕊️",
   },
+];
+
+// 3-1. 신규 창작 영역 01~04 (CREATIVE POSSIBILITIES)
+const CREATIVE_POSSIBILITIES_AREAS = [
+  {
+    num: "01",
+    eng: "CREATE YOUR OWN WORLD",
+    title: "나만의 예술 세계관과 창작 IP",
+    desc: "나만의 감성과 철학을 담은 독창적인 예술 세계를 설계합니다. 시그니처 화풍과 캐릭터, 컬러, 스토리를 연결하여 지속적으로 발전시킬 수 있는 창작 자산을 만들어 봅니다.",
+    projects: [
+      "시그니처 아트 컬렉션",
+      "로맨스 판타지 캐릭터",
+      "감성 캐릭터 IP",
+      "세계관 및 캐릭터 도감",
+      "나만의 아트 브랜드",
+    ],
+    image: "/images/courses/fire/gallery1.png",
+    imageAlt: "나만의 예술 세계관과 창작 IP 예시",
+  },
+  {
+    num: "02",
+    eng: "ART PUBLISHING & GOODS",
+    title: "감성 출판과 아트 굿즈 컬렉션",
+    desc: "나의 작품을 감상하는 데서 그치지 않고, 소장하고 싶은 아름다운 출판물과 아트 상품으로 발전시킵니다.",
+    projects: [
+      "감성 아트북 및 비주얼 에세이",
+      "시화집과 감성 전자책",
+      "12개월 아트 달력",
+      "아트 노트와 다이어리",
+      "오라클 카드와 메시지 카드",
+      "엽서, 북마크, 포스터",
+      "POD 출판 및 굿즈 디자인",
+    ],
+    image: "/images/about/creative-publishing.webp",
+    imageAlt: "감성 출판과 아트 굿즈 컬렉션 예시",
+  },
+  {
+    num: "03",
+    eng: "FANTASY & TREND ART FILM",
+    title: "로맨스 판타지와 트렌드 영상",
+    desc: "상상 속 세계를 살아 움직이는 영상으로 표현합니다. 감성적인 판타지 세계관부터 새로운 영상 트렌드까지 다양한 창작 스타일을 경험합니다.",
+    projects: [
+      "로맨스 판타지 시네마틱 티저",
+      "동양 판타지 세계관 영상",
+      "몽환적인 감성 아트 필름",
+      "미니어처 세계관 영상",
+      "초현실주의 아트 영상",
+      "움직이는 명화와 아트 포스터",
+      "감성 숏폼 콘텐츠",
+    ],
+    image: "/images/courses/fire/gallery2.png",
+    imageAlt: "로맨스 판타지와 트렌드 영상 예시",
+  },
+  {
+    num: "04",
+    eng: "CINEMATIC BRAND STORY",
+    title: "시네마틱 브랜드 광고",
+    desc: "상품을 단순히 소개하는 영상이 아닌, 브랜드의 감성과 이야기를 전달하는 영화 같은 광고를 제작합니다.",
+    projects: [
+      "프리미엄 향수 광고",
+      "감성 화장품 광고",
+      "주얼리 브랜드 필름",
+      "차와 라이프스타일 브랜드 광고",
+      "아트 굿즈 홍보 영상",
+      "가상 브랜드 캠페인",
+      "감성적인 출판물 북트레일러",
+    ],
+    image: "/images/about/creative-branding.webp",
+    imageAlt: "시네마틱 브랜드 광고 예시",
+  },
+];
+
+// 3-2. 신규 창작 영역 05: 창작 프로젝트 갤러리 (THE CREATIVE GALLERY)
+const CREATIVE_GALLERY_ITEMS = [
+  { title: "아트 달력", category: "ART GOODS", image: "/images/courses/fire/gallery3.png" },
+  { title: "아트 노트", category: "STATIONERY", image: "/images/editorial-sample/paperbook-mockup.jpg" },
+  { title: "감성 아트북", category: "PUBLISHING", image: "/images/about/creative-ebook.webp" },
+  { title: "오라클 카드", category: "ORACLE DECK", image: "/images/about/creative-emotional-art.webp" },
+  { title: "로맨스 판타지 캐릭터", category: "CHARACTER IP", image: "/images/courses/fire/hero.png" },
+  { title: "시네마틱 광고", category: "BRAND FILM", image: "/images/about/creative-branding.webp" },
+  { title: "명상 아트 영상", category: "MEDITATION FILM", image: "/images/about/creative-healing-music.webp" },
+  { title: "시그니처 아트 컬렉션", category: "ART COLLECTION", image: "/images/courses/fire/gallery1.png" },
+  { title: "브랜드 패키지 디자인", category: "PACKAGE", image: "/images/about/creative-publishing.webp" },
+  { title: "디지털 아트 전시", category: "EXHIBITION", image: "/images/courses/fire/gallery2.png" },
+];
+
+// 3-3. 교육의 확장성 7대 요소
+const EXPANSION_PILLARS = [
+  { eng: "ART PUBLISHING", kor: "감성 출판" },
+  { eng: "ART GOODS", kor: "아트 굿즈" },
+  { eng: "CHARACTER IP", kor: "캐릭터 창작" },
+  { eng: "CINEMATIC FILM", kor: "감성 영상" },
+  { eng: "BRAND DESIGN", kor: "브랜드 콘텐츠" },
+  { eng: "EXHIBITION", kor: "작품 전시" },
+  { eng: "EDUCATION", kor: "창작 교육" },
 ];
 
 // 4. 신규 섹션 D: 온라인 아트 전시회 5단계
@@ -198,89 +297,11 @@ const RECOMMENDED_AUDIENCE = [
 ];
 
 export default function FireCoursePage() {
-  const [expandedWeek, setExpandedWeek] = useState<number | null>(0);
-  const curriculumData = [
-    {
-      week: "1주차",
-      title: "미드저니 기본문법 정복",
-      summary: "AI 아트의 기초와 이미지 제작 입문",
-      details: [
-        "미드저니 AI 아트 이미지 기초, UI정복",
-        "미드저니 기본 파라미터 사용 및 실습",
-        "무드보드, 옴니, 스타일 레퍼런스 일관성",
-        "아트, 감성 이미지 만들기 정복"
-      ],
-      result: "아트 이미지 제작"
-    },
-    {
-      week: "2주차",
-      title: "미드저니 이미지 생성 심화",
-      summary: "감성 아트 에세이 제작 및 심화 기법",
-      details: [
-        "미드저니 이미지 + 감성글로 표현",
-        "감성 아트 에세이 제작 (감성작가 챗봇 제공)",
-        "이미지 생성에 대한 심층 연습",
-        "유명 화가 스타일 및 다양한 작품 기법"
-      ],
-      result: "감성 아트 에세이 제작"
-    },
-    {
-      week: "3주차",
-      title: "왕초보 영상 기초 정복",
-      summary: "미드저니를 활용한 아트워크 및 영상 기초",
-      details: [
-        "미드저니 아트 영상 기초, 영상 문법",
-        "시선을 사로잡는 감성 영상 기획",
-        "미드저니 영상 모션 사용법, 핵심 키워드",
-        "프롬프트 및 모션 전용 챗봇 활용"
-      ],
-      result: "아트워크, 비전보드 영상"
-    },
-    {
-      week: "4주차",
-      title: "영상 핵심 스킬 터득",
-      summary: "고퀄리티 영상 효과와 트렌틱한 쇼츠 제작",
-      details: [
-        "미드저니 영상 레퍼런스 활용법",
-        "고퀄리티 영상 효과 비법, 비밀 AI툴 공개",
-        "SUNO 4.5 버전으로 감성 영상 구현",
-        "트렌드 영상 분석 및 쇼츠 영상 제작"
-      ],
-      result: "SNS 유행 쇼츠 영상"
-    },
-    {
-      week: "5주차",
-      title: "고퀄 영상 편집 마스터",
-      summary: "전문적인 영상 편집 및 광고 제작 실습",
-      details: [
-        "캔바, 캡컷을 활용한 영상 편집",
-        "고급 영상 편집 및 고도화된 전환 기례",
-        "그록(Grok), 소라(Sora) 등 최신 툴 활용",
-        "소상공인 쇼츠 광고, 명품 스타일 광고"
-      ],
-      result: "쇼츠 광고, 명품 스타일 광고"
-    },
-    {
-      week: "6주차",
-      title: "브랜드 확장 및 전시",
-      summary: "굿즈 제작, 출판 그리고 온라인 전시회",
-      details: [
-        "미드저니 이미지으로 나만의 굿즈 만들기",
-        "메타버스 온라인 전시 및 플레이리스트",
-        "나의 작품 영상 SNS 홍보 마케팅",
-        "완성 책 출판 등록 및 광고 소재 제작"
-      ],
-      result: "굿즈, 아트 온라인 전시"
-    }
-  ];
-
-  const part1 = curriculumData.slice(0, 3);
-  const part2 = curriculumData.slice(3, 6);
+  const part1 = CURRICULUM_6WEEKS.slice(0, 3);
+  const part2 = CURRICULUM_6WEEKS.slice(3, 6);
 
   const GOLD = "#A68253";
   const ORANGE = "#FF6A3D";
-  const CARD_BG = "#14161A";
-  const SUB_TEXT = "#BFBFBF";
 
   return (
     <div className="bg-black min-h-screen text-white font-sans selection:bg-[#FF6A3D]/30 overflow-x-hidden">
@@ -311,7 +332,7 @@ export default function FireCoursePage() {
               </div>
               
               <div className="course-caption tracking-[0.4rem] mb-4 uppercase font-display opacity-90 font-medium" style={{ color: GOLD }}>
-                Fire Curriculum • 6 Weeks
+                AI Creative Art &amp; IP Studio • 6 Weeks
               </div>
               
               <h1 className="course-hero-title font-display mb-8 leading-tight tracking-[0.02em] italic">
@@ -319,7 +340,7 @@ export default function FireCoursePage() {
               </h1>
 
               <p className="course-hero-sub text-[#BFBFBF] font-light leading-relaxed max-w-3xl mx-auto mb-14">
-                이미지 제작부터 브랜드 완성까지, <span className="text-white font-medium">나만의 세계를 구축하는 첫 단계</span>
+                AI 감성아트 6주 마스터 클래스 — <span className="text-white font-medium">나만의 예술 세계와 창작 IP를 완성하다</span>
               </p>
             </Reveal>
 
@@ -328,10 +349,9 @@ export default function FireCoursePage() {
               <div className="max-w-2xl mx-auto p-8 md:p-12 rounded-[2.5rem] bg-gradient-to-br from-[#1c1914] to-[#14161A] border border-[rgba(166,130,83,0.15)] mb-12 relative overflow-hidden group shadow-[0_40px_100px_rgba(0,0,0,0.6)]">
                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-700" style={{ backgroundColor: `${GOLD}0D` }}></div>
                 <p className="relative z-10 course-quote text-[#D9D9D9] leading-[1.6] italic font-light">
-                  “단순한 도구의 학습을 넘어 <br />
-                  나의 감각이 하나의 브랜드가 되고 <br />
-                  <span className="text-white font-semibold">‘작품’</span>으로 탄생하는 과정, <br />
-                  그것이 <span style={{ color: GOLD }} className="font-semibold">아트 크리에이터</span>의 시작입니다.”
+                  “마음에서 시작하는 AI.<br />
+                  상상이 예술이 되고,<br />
+                  <span className="text-white font-semibold">예술이 나만의 세계</span>가 되는 시간.”
                 </p>
               </div>
             </Reveal>
@@ -361,36 +381,46 @@ export default function FireCoursePage() {
 
           <div className="w-full h-[1px] bg-white/5 mb-24 md:mb-28" />
 
-          {/* B. Split Visual Section (Restored Favored Design) */}
+          {/* B. Split Visual Section (Restored Favored Design + 지침 3번 교육 과정 소개 문구 개선) */}
           <div className="flex flex-col lg:flex-row items-center gap-16 lg:gap-24">
             <div className="lg:w-1/2 text-left">
               <Reveal delayMs={600} slideFrom="left">
                 <div className="flex items-center gap-3 mb-6">
                   <div className="w-10 h-[1px]" style={{ background: `linear-gradient(to right, transparent, ${GOLD})` }}></div>
                   <span className="course-caption tracking-[0.3rem] uppercase font-display font-medium" style={{ color: GOLD }}>
-                    Creator Academy
+                    AI CREATIVE ART &amp; IP STUDIO
                   </span>
                 </div>
                 <h2 className="course-section-title font-display mb-8 leading-tight tracking-tight italic">
-                  AI 아트 &<br />
-                  <span style={{ color: GOLD }}>영상 창작 과정</span>
+                  상상이 <span style={{ color: GOLD }}>예술이 되는 시간</span>
                 </h2>
                 
                 <div className="space-y-6 mb-10">
-                  <h3 className="course-mid-title font-light text-white leading-tight">
-                    당신의 감성이<br />
-                    <span className="font-bold underline underline-offset-8" style={{ textDecorationColor: ORANGE }}>작품이 되는 순간</span>
+                  <h3 className="course-mid-title font-light text-white leading-tight break-keep">
+                    한 장의 이미지에서 시작해<br />
+                    <span className="font-bold underline underline-offset-8" style={{ textDecorationColor: ORANGE }}>나만의 예술 세계와 창작 IP를 완성하다.</span>
                   </h3>
-                  <p className="course-body text-[#BFBFBF] font-light leading-relaxed max-w-xl">
-                    보이지 않는 감각을 시각적 실체로 만드는<br />
-                    <span className="text-white font-medium italic">당신만의 전시가 시작됩니다.</span>
-                  </p>
+                  <div className="space-y-4 course-body text-[#BFBFBF] font-light leading-relaxed max-w-xl break-keep">
+                    <p>
+                      아름다운 이미지를 만드는 것을 넘어,<br />
+                      나만의 감각으로 하나의 세계를 창조합니다.
+                    </p>
+                    <p>
+                      감성적인 아트북과 출판물,<br />
+                      소장하고 싶은 아트 굿즈,<br />
+                      영화처럼 아름다운 판타지 영상과 시네마틱 광고까지.
+                    </p>
+                    <p className="text-white/90">
+                      AI라는 새로운 창작 도구를 통해 내 안의 감성과 상상력을 발견하고,<br />
+                      세상에 하나뿐인 나만의 작품으로 표현하는 과정입니다.
+                    </p>
+                  </div>
                 </div>
 
                 <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/[0.05] inline-block mb-8">
                    <p className="course-caption text-[#BFBFBF] italic leading-relaxed">
-                    단순한 기술 습득을 넘어 매력적인 콘텐츠를 설계하는<br />
-                    <span className="text-white font-medium">프로페셔널 아트 크리에이터 양성 과정</span>입니다
+                    단순한 도구 활용을 넘어 내 안의 감각과 상상력을 발견하고,<br />
+                    <span className="text-white font-medium">지속 가능한 나만의 창작 자산을 설계하는 6주 마스터 클래스</span>입니다.
                   </p>
                 </div>
               </Reveal>
@@ -411,8 +441,8 @@ export default function FireCoursePage() {
                   {/* Floating Narrative Box */}
                   <div className="absolute bottom-8 left-8 p-6 rounded-2xl bg-black/60 backdrop-blur-xl border border-white/10 max-w-[280px]">
                     <p className="course-caption font-light text-white/90 italic leading-relaxed">
-                      "도구를 배우는 단계에서 <br />
-                      전문가로 거듭나는 경험"
+                      &ldquo;도구를 배우는 단계에서 <br />
+                      전문가로 거듭나는 경험&rdquo;
                     </p>
                   </div>
                 </div>
@@ -763,183 +793,81 @@ export default function FireCoursePage() {
         </div>
       </section>
 
-      {/* 6. 상세 커리큘럼 */}
-      <section className="py-24 md:py-28 bg-[#050505]">
-        <div className="site-container">
-          <Reveal>
-            <div className="relative p-8 md:p-16 rounded-[3rem] border border-white/[0.05] shadow-[0_40px_120px_rgba(0,0,0,0.8)] overflow-hidden bg-[#0a0a0a]">
-              <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#A68253]/5 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2" />
-              
-              <div className="relative z-10 text-center mb-16 md:mb-20">
-                <h2 className="course-section-title font-display mb-6 tracking-tight italic text-white">Curriculum</h2>
-                <div className="w-24 h-[1px] mx-auto mb-8 bg-[#A68253]/30" />
-                
-                <p className="course-hero-sub text-white font-light max-w-3xl mx-auto leading-relaxed mb-10 italic">
-                  이 6주 과정은<br />
-                  <span className="text-white font-bold">이미지 → 영상 → 브랜드 → 수익화</span>까지<br />
-                  <span style={{ color: GOLD }}>단계적으로 완성</span>하는 과정입니다
-                </p>
-
-                <div className="inline-flex items-center px-8 py-3 rounded-full bg-white/[0.03] border border-white/10 backdrop-blur-md">
-                  <span className="text-[#BFBFBF] course-caption tracking-widest font-light">
-                     실시간 코칭 • 매주 과제 완성 • 디지털 전시 연계
-                  </span>
-                </div>
-              </div>
-
-              {/* Part 1 */}
-              <div className="mb-20 md:mb-24">
-                <div className="flex items-center gap-6 mb-12">
-                  <div className="h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#A68253]/20" />
-                  <h3 className="course-mid-title font-display tracking-[0.2em] px-4 italic text-[#A68253] text-center">
-                    Phase 1. <span className="text-white font-normal uppercase">Foundation</span>
-                  </h3>
-                  <div className="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#A68253]/20" />
-                </div>
-
-                <div className="grid md:grid-cols-3 gap-6 md:gap-8">
-                  {part1.map((item, i) => (
-                    <Reveal key={i} delayMs={i * 200} slideFrom="bottom">
-                      <div className="group relative p-8 md:p-10 rounded-[2.5rem] border border-white/[0.06] transition-all duration-700 h-full bg-[#14161A] hover:bg-[#1a1c22] hover:border-[#A68253]/30 hover:-translate-y-2 shadow-2xl flex flex-col justify-between">
-                        <div>
-                          <div className="text-3xl font-display font-bold mb-4 tracking-tighter text-[#A68253]/30 group-hover:text-[#A68253]/60 transition-colors uppercase italic">{item.week}</div>
-                          <h4 className="course-card-title font-bold mb-6 text-white leading-tight">
-                            {item.title}
-                          </h4>
-                          
-                          <ul className="space-y-4 mb-8">
-                            {item.details.map((detail, idx) => (
-                              <li key={idx} className="flex items-start gap-3 text-[#BFBFBF] group-hover:text-white transition-colors course-caption">
-                                <span style={{ color: GOLD }} className="text-xs mt-1.5 opacity-60">■</span>
-                                <span className="font-light">{detail}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-
-                        <div className="pt-6 border-t border-white/5 flex items-center justify-between">
-                          <span className="font-bold course-body italic tracking-wide" style={{ color: GOLD }}>
-                             {item.result}
-                          </span>
-                          <span className="text-xl group-hover:translate-x-2 transition-transform duration-500 opacity-30">→</span>
-                        </div>
-                      </div>
-                    </Reveal>
-                  ))}
-                </div>
-              </div>
-
-              {/* Part 2 */}
-              <div>
-                <div className="flex items-center gap-6 mb-12">
-                  <div className="h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#A68253]/20" />
-                  <h3 className="course-mid-title font-display tracking-[0.2em] px-4 italic text-[#FF6A3D] text-center">
-                    Phase 2. <span className="text-white font-normal uppercase">Expansion</span>
-                  </h3>
-                  <div className="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#A68253]/20" />
-                </div>
-
-                <div className="grid md:grid-cols-3 gap-6 md:gap-8">
-                  {part2.map((item, i) => (
-                    <Reveal key={i} delayMs={i * 200} slideFrom="bottom">
-                      <div className="group relative p-8 md:p-10 rounded-[2.5rem] border border-white/[0.06] transition-all duration-700 h-full bg-[#14161A] hover:bg-[#1a1c22] hover:border-[#FF6A3D]/30 hover:-translate-y-2 shadow-2xl flex flex-col justify-between">
-                        <div>
-                          <div className="text-3xl font-display font-bold mb-4 tracking-tighter text-[#FF6A3D]/30 group-hover:text-[#FF6A3D]/60 transition-colors uppercase italic">{item.week}</div>
-                          <h4 className="course-card-title font-bold mb-6 text-white leading-tight">
-                            {item.title}
-                          </h4>
-                          
-                          <ul className="space-y-4 mb-8">
-                            {item.details.map((detail, idx) => (
-                              <li key={idx} className="flex items-start gap-3 text-[#BFBFBF] group-hover:text-white transition-colors course-caption">
-                                <span style={{ color: ORANGE }} className="text-xs mt-1.5 opacity-60">■</span>
-                                <span className="font-light">{detail}</span>
-                              </li>
-                            ))}
-                          </ul>
-                        </div>
-
-                        <div className="pt-6 border-t border-white/5 flex items-center justify-between">
-                          <span className="font-bold course-body italic tracking-wide" style={{ color: ORANGE }}>
-                             {item.result}
-                          </span>
-                          <span className="text-xl group-hover:translate-x-2 transition-transform duration-500 opacity-30">→</span>
-                        </div>
-                      </div>
-                    </Reveal>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* 신규 SECTION C. 확장된 6주 AI 감성 아트 커리큘럼 (지침 6번) */}
-      <section className="py-24 md:py-28 bg-[#070707] border-b border-white/5 relative overflow-hidden">
+      {/* 5-2. 신규 창작 영역: CREATIVE POSSIBILITIES (지침 4번) */}
+      <section className="py-24 md:py-32 bg-black border-b border-white/5 relative overflow-hidden">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[900px] h-[500px] bg-[#A68253]/5 blur-[160px] rounded-full pointer-events-none" />
         <div className="site-container relative z-10">
           <Reveal>
-            <div className="text-center max-w-3xl mx-auto mb-16 md:mb-20 space-y-4">
-              <div className="inline-block px-4 py-1.5 rounded-full border border-[#A68253]/30 text-[#A68253] text-[11px] tracking-widest uppercase">
-                Expanded Roadmap
+            <div className="text-center max-w-3xl mx-auto mb-20 md:mb-24 space-y-5">
+              <div className="inline-block px-4 py-1.5 rounded-full border border-[#A68253]/30 text-[#A68253] text-[11px] tracking-[0.25em] uppercase">
+                CREATIVE POSSIBILITIES
               </div>
-              <h2 className="course-section-title font-display text-white italic">
-                마음을 읽고, 표현하고, <br className="hidden sm:inline" />
-                <span style={{ color: GOLD }}>소장하고, 나누는 6주</span>
+              <h2 className="course-section-title font-display text-white italic leading-tight">
+                당신의 상상은 <span style={{ color: GOLD }}>어디까지 확장</span>될 수 있을까요?
               </h2>
-              <p className="course-hero-sub text-[#BFBFBF] font-light italic">
-                기존 실무 테크닉을 넘어, 감성 예술과 창작 브랜드로 확장되는 6주 심화 로드맵입니다.
+              <p className="course-body text-[#BFBFBF] font-light leading-relaxed break-keep">
+                하나의 감성, 하나의 세계관에서 시작된 작품은 출판, 굿즈, 영상, 캐릭터, 브랜드 등 다양한 창작 콘텐츠로 확장될 수 있습니다.
               </p>
-              <div className="w-16 h-[1px] bg-white/20 mx-auto pt-2" />
+              <div className="w-16 h-[1px] bg-[#A68253]/30 mx-auto pt-2" />
             </div>
           </Reveal>
 
-          {/* 6주차 아코디언 / 타임라인 카드 그리드 */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full mx-auto mb-12">
-            {EXPANDED_6WEEKS_CURRICULUM.map((wk, wIdx) => {
-              const isOpen = expandedWeek === wIdx;
+          {/* 01 ~ 04 에디토리얼 교차 레이아웃 */}
+          <div className="space-y-20 md:space-y-28 mb-24 md:mb-32">
+            {CREATIVE_POSSIBILITIES_AREAS.map((area, idx) => {
+              const isEven = idx % 2 === 1;
               return (
-                <Reveal key={wk.week} delayMs={wIdx * 100} slideFrom="bottom">
-                  <div
-                    onClick={() => setExpandedWeek(isOpen ? null : wIdx)}
-                    className={`p-7 sm:p-8 rounded-[2.5rem] border transition-all duration-500 cursor-pointer flex flex-col justify-between h-full shadow-2xl ${
-                      isOpen
-                        ? "bg-[#16181D] border-[#A68253]/60 shadow-[0_0_50px_rgba(166,130,83,0.15)]"
-                        : "bg-[#14161A] border-white/[0.08] hover:border-[#A68253]/40 hover:-translate-y-1"
-                    }`}
-                  >
-                    <div className="space-y-4">
-                      <div className="flex items-center justify-between">
-                        <span className="text-xs font-mono font-bold px-3 py-1 rounded-full bg-[#A68253]/15 text-[#A68253] border border-[#A68253]/30">
-                          {wk.week}
-                        </span>
-                        <div className="flex items-center gap-2">
-                          <span className="text-xs font-medium text-[#D9D9D9]">
-                            {wk.theme}
-                          </span>
-                          <span className="text-lg">{wk.icon}</span>
+                <Reveal key={area.num} delayMs={100} slideFrom="bottom">
+                  <div className={`flex flex-col ${isEven ? "lg:flex-row-reverse" : "lg:flex-row"} items-center gap-10 lg:gap-16`}>
+                    {/* 대표 이미지 */}
+                    <div className="lg:w-1/2 w-full">
+                      <div className="relative aspect-[4/3] rounded-[2rem] overflow-hidden border border-white/10 bg-[#14161A] shadow-[0_30px_80px_rgba(0,0,0,0.7)] group">
+                        <Image
+                          src={area.image}
+                          alt={area.imageAlt}
+                          fill
+                          className="object-cover group-hover:scale-105 transition-transform duration-[2000ms]"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent" />
+                        <div className="absolute top-5 left-5 px-3.5 py-1 rounded-full bg-black/70 backdrop-blur-md border border-[#A68253]/40 text-[11px] font-mono text-[#A68253]">
+                          교육용 창작 예시 · {area.num}
                         </div>
                       </div>
-
-                      <h3 className="course-card-title font-bold text-white leading-tight">
-                        {wk.title}
-                      </h3>
-
-                      <ul className="space-y-2 pt-2 border-t border-white/5">
-                        {wk.topics.map((tpc, tIdx) => (
-                          <li key={tIdx} className="text-xs text-[#BFBFBF] font-light flex items-start gap-2">
-                            <span style={{ color: GOLD }} className="shrink-0 mt-0.5">•</span>
-                            <span className="break-keep">{tpc}</span>
-                          </li>
-                        ))}
-                      </ul>
                     </div>
 
-                    <div className="pt-4 border-t border-white/10 flex items-center justify-between text-xs mt-4">
-                      <span className="text-white/40 font-light">대표 결과물</span>
-                      <span className="font-semibold text-[#A68253] bg-[#A68253]/10 px-2.5 py-1 rounded-md border border-[#A68253]/20">
-                        {wk.result}
-                      </span>
+                    {/* 에디토리얼 텍스트 & 대표 프로젝트 */}
+                    <div className="lg:w-1/2 w-full space-y-6 text-left">
+                      <div className="flex items-center gap-3">
+                        <span className="text-xs font-mono font-bold text-[#A68253]">{area.num}</span>
+                        <span className="w-8 h-[1px] bg-[#A68253]/40" />
+                        <span className="text-xs tracking-[0.2em] uppercase text-[#A68253]/90 font-medium">
+                          {area.eng}
+                        </span>
+                      </div>
+
+                      <h3 className="course-mid-title font-display font-bold text-white leading-tight">
+                        {area.title}
+                      </h3>
+
+                      <p className="course-body text-[#BFBFBF] font-light leading-relaxed break-keep">
+                        {area.desc}
+                      </p>
+
+                      <div className="pt-4 border-t border-white/10 space-y-3">
+                        <p className="text-xs uppercase tracking-[0.18em] text-white/50 font-medium">
+                          대표 창작 프로젝트
+                        </p>
+                        <div className="flex flex-wrap gap-2">
+                          {area.projects.map((proj) => (
+                            <span
+                              key={proj}
+                              className="px-3.5 py-1.5 rounded-full bg-[#14161A] border border-white/10 text-xs text-[#D9D9D9] hover:border-[#A68253]/50 transition-colors"
+                            >
+                              {proj}
+                            </span>
+                          ))}
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </Reveal>
@@ -947,11 +875,228 @@ export default function FireCoursePage() {
             })}
           </div>
 
-          <div className="text-center">
-            <p className="text-xs text-[#BFBFBF]/60 font-light">
-              ※ 본 6주 확장 로드맵은 AI 아트 테크닉을 감성 콘텐츠와 브랜드로 승화시키는 추천 심화 실습 구성입니다.
-            </p>
-          </div>
+          {/* 05. 창작 프로젝트 갤러리 (THE CREATIVE GALLERY) */}
+          <Reveal delayMs={150}>
+            <div className="p-8 md:p-14 rounded-[3rem] bg-[#080808] border border-white/10 shadow-2xl space-y-12">
+              <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-white/10 pb-8">
+                <div className="space-y-3 text-left">
+                  <div className="flex items-center gap-3">
+                    <span className="text-xs font-mono font-bold text-[#A68253]">05</span>
+                    <span className="w-8 h-[1px] bg-[#A68253]/40" />
+                    <span className="text-xs tracking-[0.2em] uppercase text-[#A68253] font-medium">
+                      THE CREATIVE GALLERY
+                    </span>
+                  </div>
+                  <h3 className="course-mid-title font-display font-bold text-white">
+                    창작 프로젝트 갤러리
+                  </h3>
+                  <p className="text-xs sm:text-sm text-[#BFBFBF] font-light leading-relaxed max-w-xl break-keep">
+                    다양한 창작 프로젝트를 시각적으로 경험할 수 있는 프리미엄 갤러리입니다.
+                  </p>
+                </div>
+                <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#A68253]/10 border border-[#A68253]/30 shrink-0 self-start md:self-auto">
+                  <span className="w-2 h-2 rounded-full bg-[#A68253]" />
+                  <span className="text-[11px] text-[#A68253] font-medium">
+                    교육용 제작 예시 · Curriculum Showcase
+                  </span>
+                </div>
+              </div>
+
+              <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 md:gap-6">
+                {CREATIVE_GALLERY_ITEMS.map((item, gIdx) => (
+                  <div
+                    key={item.title}
+                    className="group relative rounded-2xl overflow-hidden bg-[#14161A] border border-white/10 hover:border-[#A68253]/50 transition-all duration-500"
+                  >
+                    <div className="relative aspect-[3/4] overflow-hidden">
+                      <Image
+                        src={item.image}
+                        alt={`${item.title} 교육용 창작 예시`}
+                        fill
+                        className="object-cover group-hover:scale-105 transition-transform duration-1000"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black via-black/30 to-transparent opacity-85" />
+                      <div className="absolute top-3 left-3 px-2 py-0.5 rounded bg-black/70 border border-white/15 text-[10px] font-mono text-white/70">
+                        {String(gIdx + 1).padStart(2, "0")}
+                      </div>
+                      <div className="absolute bottom-3 left-3 right-3 text-left space-y-1">
+                        <p className="text-[10px] font-mono tracking-wider text-[#A68253] uppercase">
+                          {item.category}
+                        </p>
+                        <p className="text-xs sm:text-sm font-semibold text-white leading-snug break-keep">
+                          {item.title}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+
+              <p className="text-center text-xs text-[#BFBFBF]/70 font-light break-keep">
+                ※ 위 갤러리는 교육 과정 중 제작 가능한 프로젝트 방향을 보여주는 교육용 제작 예시이며, 실제 수강생 작품과 구분하여 안내합니다.
+              </p>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* 6. 신규 6주 커리큘럼 (지침 6번) */}
+      <section className="py-24 md:py-28 bg-[#050505]">
+        <div className="site-container">
+          <Reveal>
+            <div className="relative p-8 md:p-16 rounded-[3rem] border border-white/[0.05] shadow-[0_40px_120px_rgba(0,0,0,0.8)] overflow-hidden bg-[#0a0a0a]">
+              <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#A68253]/5 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2" />
+              
+              <div className="relative z-10 text-center mb-16 md:mb-20">
+                <div className="inline-block px-4 py-1.5 rounded-full border border-[#A68253]/30 text-[#A68253] text-[11px] tracking-widest uppercase mb-4">
+                  6-Week Master Class
+                </div>
+                <h2 className="course-section-title font-display mb-6 tracking-tight italic text-white">Curriculum</h2>
+                <div className="w-24 h-[1px] mx-auto mb-8 bg-[#A68253]/30" />
+                
+                <p className="course-hero-sub text-white font-light max-w-3xl mx-auto leading-relaxed mb-10 italic break-keep">
+                  이 6주 과정은<br />
+                  <span className="text-white font-bold">감성 디렉팅 → 세계관 &amp; IP → 출판 &amp; 굿즈 → 시네마틱 영상 &amp; 포트폴리오</span>까지<br />
+                  <span style={{ color: GOLD }}>나만의 예술 세계를 단계적으로 완성</span>하는 과정입니다
+                </p>
+
+                <div className="inline-flex items-center px-8 py-3 rounded-full bg-white/[0.03] border border-white/10 backdrop-blur-md">
+                  <span className="text-[#BFBFBF] course-caption tracking-widest font-light">
+                     AI 아트 디렉팅 • 창작 IP • 감성 출판 &amp; 굿즈 • 시네마틱 영상 &amp; 전시
+                  </span>
+                </div>
+              </div>
+
+              {/* Phase 1: WEEK 01 ~ 03 */}
+              <div className="mb-20 md:mb-24">
+                <div className="flex items-center gap-6 mb-12">
+                  <div className="h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#A68253]/20" />
+                  <h3 className="course-mid-title font-display tracking-[0.2em] px-4 italic text-[#A68253] text-center">
+                    Phase 1. <span className="text-white font-normal uppercase">World &amp; Story</span>
+                  </h3>
+                  <div className="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#A68253]/20" />
+                </div>
+
+                <div className="grid md:grid-cols-3 gap-6 md:gap-8">
+                  {part1.map((item, i) => (
+                    <Reveal key={item.week} delayMs={i * 150} slideFrom="bottom">
+                      <div className="group relative p-8 md:p-10 rounded-[2.5rem] border border-white/[0.06] transition-all duration-700 h-full bg-[#14161A] hover:bg-[#1a1c22] hover:border-[#A68253]/40 hover:-translate-y-2 shadow-2xl flex flex-col justify-between">
+                        <div>
+                          <div className="flex items-center justify-between mb-4">
+                            <span className="text-xs font-mono font-bold px-3 py-1 rounded-full bg-[#A68253]/15 text-[#A68253] border border-[#A68253]/30">
+                              {item.week}
+                            </span>
+                            <span className="text-xs text-[#D9D9D9] font-light flex items-center gap-1.5">
+                              <span>{item.theme}</span>
+                              <span>{item.icon}</span>
+                            </span>
+                          </div>
+                          <h4 className="course-card-title font-bold mb-6 text-white leading-tight break-keep">
+                            {item.title}
+                          </h4>
+                          
+                          <ul className="space-y-3.5 mb-8">
+                            {item.details.map((detail, idx) => (
+                              <li key={idx} className="flex items-start gap-3 text-[#BFBFBF] group-hover:text-white transition-colors course-caption">
+                                <span style={{ color: GOLD }} className="text-xs mt-1 opacity-70">■</span>
+                                <span className="font-light break-keep">{detail}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+
+                        <div className="pt-5 border-t border-white/5 space-y-1.5">
+                          <span className="text-[11px] text-white/40 uppercase tracking-wider block">대표 결과물</span>
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="font-semibold text-sm italic tracking-wide break-keep" style={{ color: GOLD }}>
+                              {item.result}
+                            </span>
+                            <span className="text-lg group-hover:translate-x-1.5 transition-transform duration-500 opacity-40 shrink-0">→</span>
+                          </div>
+                        </div>
+                      </div>
+                    </Reveal>
+                  ))}
+                </div>
+              </div>
+
+              {/* Phase 2: WEEK 04 ~ 06 */}
+              <div>
+                <div className="flex items-center gap-6 mb-12">
+                  <div className="h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#A68253]/20" />
+                  <h3 className="course-mid-title font-display tracking-[0.2em] px-4 italic text-[#FF6A3D] text-center">
+                    Phase 2. <span className="text-white font-normal uppercase">Goods &amp; Cinema</span>
+                  </h3>
+                  <div className="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#A68253]/20" />
+                </div>
+
+                <div className="grid md:grid-cols-3 gap-6 md:gap-8">
+                  {part2.map((item, i) => (
+                    <Reveal key={item.week} delayMs={i * 150} slideFrom="bottom">
+                      <div className="group relative p-8 md:p-10 rounded-[2.5rem] border border-white/[0.06] transition-all duration-700 h-full bg-[#14161A] hover:bg-[#1a1c22] hover:border-[#FF6A3D]/40 hover:-translate-y-2 shadow-2xl flex flex-col justify-between">
+                        <div>
+                          <div className="flex items-center justify-between mb-4">
+                            <span className="text-xs font-mono font-bold px-3 py-1 rounded-full bg-[#FF6A3D]/15 text-[#FF6A3D] border border-[#FF6A3D]/30">
+                              {item.week}
+                            </span>
+                            <span className="text-xs text-[#D9D9D9] font-light flex items-center gap-1.5">
+                              <span>{item.theme}</span>
+                              <span>{item.icon}</span>
+                            </span>
+                          </div>
+                          <h4 className="course-card-title font-bold mb-6 text-white leading-tight break-keep">
+                            {item.title}
+                          </h4>
+                          
+                          <ul className="space-y-3.5 mb-8">
+                            {item.details.map((detail, idx) => (
+                              <li key={idx} className="flex items-start gap-3 text-[#BFBFBF] group-hover:text-white transition-colors course-caption">
+                                <span style={{ color: ORANGE }} className="text-xs mt-1 opacity-70">■</span>
+                                <span className="font-light break-keep">{detail}</span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+
+                        <div className="pt-5 border-t border-white/5 space-y-1.5">
+                          <span className="text-[11px] text-white/40 uppercase tracking-wider block">대표 결과물</span>
+                          <div className="flex items-center justify-between gap-2">
+                            <span className="font-semibold text-sm italic tracking-wide break-keep" style={{ color: ORANGE }}>
+                              {item.result}
+                            </span>
+                            <span className="text-lg group-hover:translate-x-1.5 transition-transform duration-500 opacity-40 shrink-0">→</span>
+                          </div>
+                        </div>
+                      </div>
+                    </Reveal>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </Reveal>
+
+          {/* 6-2. 선택형 창작 프로젝트 안내 (지침 7번) */}
+          <Reveal delayMs={200}>
+            <div className="mt-10 p-8 md:p-12 rounded-[2.5rem] bg-gradient-to-br from-[#171512] via-[#14161A] to-black border border-[#A68253]/25 text-center space-y-5 shadow-2xl">
+              <div className="inline-block px-4 py-1 rounded-full bg-[#A68253]/15 border border-[#A68253]/30 text-[11px] tracking-[0.2em] text-[#A68253] uppercase">
+                Personal Creative Path
+              </div>
+              <h3 className="course-mid-title font-display font-bold text-white italic">
+                모든 사람의 예술 세계는 다릅니다.
+              </h3>
+              <div className="space-y-3 max-w-2xl mx-auto text-xs sm:text-sm md:text-base text-[#BFBFBF] font-light leading-relaxed break-keep">
+                <p className="text-white/90 font-medium">
+                  정해진 하나의 작품을 따라 만드는 교육이 아닙니다.
+                </p>
+                <p>
+                  나의 취향과 관심 분야에 따라 감성 출판, 캐릭터 IP, 아트 굿즈, 판타지 영상, 시네마틱 광고 등 다양한 창작 프로젝트를 선택하고 발전시킬 수 있습니다.
+                </p>
+                <p>
+                  6주 동안 공통 창작 역량을 배우고, 자신만의 작품 세계를 완성해 나갑니다.
+                </p>
+              </div>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -1119,33 +1264,62 @@ export default function FireCoursePage() {
         </div>
       </section>
 
-      {/* 8. 확장 섹션 */}
+      {/* 8. 확장 섹션 (지침 8번: MY CREATIVE WORLD & 7대 확장 요소) */}
       <section className="py-24 md:py-28 bg-black border-t border-white/5 relative overflow-hidden">
         <div className="absolute left-0 bottom-0 w-1/2 h-1/2 bg-[#FF6A3D]/5 blur-[120px] rounded-full pointer-events-none" />
         <div className="site-container flex flex-col lg:flex-row items-center gap-16 md:gap-20">
-          <div className="lg:w-1/2">
+          <div className="lg:w-1/2 space-y-8">
             <Reveal>
-              <h2 className="course-section-title font-display mb-8 leading-tight italic text-white uppercase tracking-tight">
-                Unlimited<br />
-                <span style={{ color: GOLD }}>Expansion</span>
-              </h2>
-              <p className="course-hero-sub font-light text-[#BFBFBF] mb-10 leading-relaxed">
-                이 과정은 여기서 끝나지 않습니다
-              </p>
-              
-              <div className="grid grid-cols-2 gap-4 mb-10">
-                {["콘텐츠 제작", "전자책", "굿즈", "브랜드", "강의"].map((item, i) => (
-                  <div key={i} className="flex items-center gap-3 course-body">
-                    <span className="w-2 h-2 rounded-full bg-[#FF6A3D]" />
-                    <span className="text-white font-medium">{item}</span>
+              <div className="space-y-4">
+                <h2 className="course-section-title font-display leading-tight italic text-white uppercase tracking-tight">
+                  Unlimited<br />
+                  <span style={{ color: GOLD }}>Expansion</span>
+                </h2>
+                <p className="course-hero-sub font-light text-[#BFBFBF] leading-relaxed break-keep">
+                  하나의 세계관에서 시작되는 무한한 창작 가능성
+                </p>
+              </div>
+
+              {/* 중심 요소: MY CREATIVE WORLD */}
+              <div className="p-6 md:p-8 rounded-[2rem] bg-gradient-to-br from-[#1A1815] to-[#14161A] border border-[#A68253]/35 shadow-xl my-8 space-y-2">
+                <span className="text-[11px] font-mono tracking-[0.25em] uppercase text-[#A68253] font-bold block">
+                  CORE WORLD
+                </span>
+                <h3 className="course-mid-title font-display font-bold text-white tracking-wide">
+                  MY CREATIVE WORLD
+                </h3>
+                <p className="text-xs sm:text-sm text-[#D9D9D9] font-light">
+                  나만의 세계관 · 화풍 · 캐릭터 · 창작 IP
+                </p>
+              </div>
+
+              {/* 7대 확장 요소 */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-8">
+                {EXPANSION_PILLARS.map((pillar) => (
+                  <div
+                    key={pillar.eng}
+                    className="flex items-center justify-between gap-3 px-4 py-3 rounded-xl bg-[#14161A] border border-white/[0.06] hover:border-[#A68253]/40 transition-colors"
+                  >
+                    <div className="flex items-center gap-2.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#FF6A3D] shrink-0" />
+                      <span className="text-[11px] font-mono tracking-wider text-[#A68253] font-semibold">
+                        {pillar.eng}
+                      </span>
+                    </div>
+                    <span className="text-xs sm:text-sm text-white font-medium shrink-0">
+                      {pillar.kor}
+                    </span>
                   </div>
                 ))}
               </div>
 
-              <div className="p-8 rounded-[2rem] bg-[#14161A] border border-white/10">
-                <p className="course-mid-title text-white font-light italic">
-                  👉 하나의 시작이<br />
-                  <span className="font-bold" style={{ color: GOLD }}>여러 개의 수익 구조</span>로 확장됩니다
+              <div className="p-7 rounded-[2rem] bg-[#14161A] border border-white/10">
+                <p className="course-body text-white font-light italic leading-relaxed break-keep">
+                  하나의 세계관이 출판, 굿즈, 영상, 전시, 교육 그리고{" "}
+                  <span className="font-semibold" style={{ color: GOLD }}>
+                    지속 가능한 창작 자산과 다양한 확장 기회
+                  </span>
+                  로 이어집니다.
                 </p>
               </div>
             </Reveal>

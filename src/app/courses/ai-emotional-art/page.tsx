@@ -422,23 +422,23 @@ export default function AiEmotionalArtCoursePage() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────────
-          SECTION 04. 무엇을 만들 수 있나요? (6가지 작품 유형)
+          SECTION 04. 무엇을 만들 수 있나요? (9가지 작품 유형)
          ───────────────────────────────────────────────────────────── */}
       <section className="py-20 md:py-28 bg-[#000000] border-b border-white/10">
         <CourseDetailContainer className="space-y-12">
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <span className="text-xs font-bold tracking-[0.25em] text-[#C6A66B] uppercase block">
-              6 Creative Assets
+              9 CREATIVE ASSETS
             </span>
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#FAF7F2] break-keep">
-              한 장의 AI 이미지가 다양한 작품이 됩니다.
+              한 장의 AI 이미지가 하나의 예술 세계로 확장됩니다.
             </h2>
             <p className="text-xs sm:text-sm text-zinc-400 font-light leading-relaxed break-keep">
-              단순한 파일 하나로 끝나지 않고, 일상과 브랜딩, 전시와 굿즈에 직접 활용할 수 있는 6가지 형태로 확장합니다.
+              일러스트와 출판, 아트 굿즈에서 캐릭터 IP, 시네마틱 영상, 브랜드 콘텐츠까지. 나만의 감성을 다양한 창작 자산으로 발전시킵니다.
             </p>
           </div>
 
-          {/* 6종 카드 그리드 (PC 3열 x 2행, 모바일 1열) */}
+          {/* 9종 카드 그리드 (PC 3열 x 3행, 모바일 1열) */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {ART_WORK_TYPES.map((art) => (
               <div
