@@ -8,14 +8,14 @@ import Hero from "@/components/Hero";
 import Reveal from "@/components/Reveal";
 import CreativeGallery from "@/components/CreativeGallery";
 import SectionHeader from "@/components/SectionHeader";
-import PhilosophyJourney from "@/components/PhilosophyJourney";
+import PhilosophyGoldenBrush from "@/components/PhilosophyGoldenBrush";
 
 export default function Home() {
   return (
     <div className="min-h-screen w-full text-white">
       <main>
         <Hero />
-        <PhilosophyJourney />
+        <PhilosophyGoldenBrush />
         <Elements />
         <CommunityBanner />
         <FeaturedLectures />
