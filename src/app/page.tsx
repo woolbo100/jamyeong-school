@@ -6,6 +6,7 @@ import Image from "next/image";
 import { Star } from "lucide-react";
 import Hero from "@/components/Hero";
 import Reveal from "@/components/Reveal";
+import CreativeGallery from "@/components/CreativeGallery";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
         <Elements />
         <CommunityBanner />
         <FeaturedLectures />
+        <CreativeGallery />
         <Testimonials />
         <FaqAndContact />
       </main>
