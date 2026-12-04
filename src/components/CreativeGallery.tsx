@@ -9,16 +9,14 @@ import React, {
   useSyncExternalStore,
 } from "react";
 import Image from "next/image";
-import { X, ChevronLeft, ChevronRight } from "lucide-react";
+import { X, ChevronLeft, ChevronRight, Pause, Play, Maximize2 } from "lucide-react";
 import {
   CREATIVE_GALLERY_ITEMS,
   CREATIVE_GALLERY_META,
   type CreativeGalleryItem,
 } from "@/data/creativeGalleryData";
 
-// 동시에 재생 가능한 영상 수 제한 (성능 최적화)
-const MAX_CONCURRENT_VIDEOS = 2;
-const activePlayingVideos = new Set<string>();
+const AUTO_ADVANCE_MS = 7000;
 
 function subscribeReducedMotion(callback: () => void): () => void {
   if (typeof window === "undefined" || !window.matchMedia) return () => {};
@@ -40,61 +38,37 @@ function usePrefersReducedMotion(): boolean {
   );
 }
 
-interface GalleryMediaProps {
+interface AccordionMediaProps {
   item: CreativeGalleryItem;
-  sizes: string;
+  isActive: boolean;
+  isSectionInView: boolean;
   reducedMotion: boolean;
-  isVisible: boolean;
+  sizes: string;
 }
 
-function GalleryMedia({
+function AccordionMedia({
   item,
-  sizes,
+  isActive,
+  isSectionInView,
   reducedMotion,
-  isVisible,
-}: GalleryMediaProps) {
+  sizes,
+}: AccordionMediaProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
-  // 영상 에셋인 경우: 화면 진입 시에만 재생, 이탈 시 정지, 동시 재생 개수 제한
+  // 영상 에셋: 활성 패널이고 화면 내에 있을 때만 무음 재생, 비활성/화면 이탈 시 정지
   useEffect(() => {
     if (item.mediaType !== "video") return;
     const video = videoRef.current;
     if (!video) return;
 
-    if (reducedMotion) {
+    if (isActive && isSectionInView && !reducedMotion) {
+      video.play().catch(() => {
+        // 자동 재생 제한 시 포스터 유지
+      });
+    } else {
       video.pause();
-      activePlayingVideos.delete(item.id);
-      return;
     }
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          if (
-            activePlayingVideos.size < MAX_CONCURRENT_VIDEOS ||
-            activePlayingVideos.has(item.id)
-          ) {
-            activePlayingVideos.add(item.id);
-            video.play().catch(() => {
-              // 자동 재생 정책 제한 시 포스터 유지
-            });
-          }
-        } else {
-          video.pause();
-          activePlayingVideos.delete(item.id);
-        }
-      },
-      { threshold: 0.25 }
-    );
-
-    observer.observe(video);
-
-    return () => {
-      observer.disconnect();
-      video.pause();
-      activePlayingVideos.delete(item.id);
-    };
-  }, [item.id, item.mediaType, reducedMotion]);
+  }, [item.mediaType, isActive, isSectionInView, reducedMotion]);
 
   if (item.mediaType === "video") {
     return (
@@ -108,7 +82,11 @@ function GalleryMedia({
         preload="metadata"
         aria-label={item.alt}
         style={{ objectPosition: item.objectPosition || "center" }}
-        className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
+        className={`w-full h-full object-cover transition-all duration-[850ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+          isActive
+            ? "scale-100 brightness-105 contrast-[1.02]"
+            : "scale-[1.04] brightness-[0.76] contrast-[0.98]"
+        }`}
       />
     );
   }
@@ -121,190 +99,12 @@ function GalleryMedia({
       sizes={sizes}
       loading="lazy"
       style={{ objectPosition: item.objectPosition || "center" }}
-      className={`object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover:scale-100 ${
-        isVisible ? "opacity-100" : "opacity-95"
+      className={`object-cover transition-all duration-[850ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+        isActive
+          ? "scale-100 brightness-105 contrast-[1.02]"
+          : "scale-[1.04] brightness-[0.76] contrast-[0.98]"
       }`}
     />
-  );
-}
-
-interface GalleryArtworkProps {
-  item: CreativeGalleryItem;
-  index: number;
-  sizes: string;
-  reducedMotion: boolean;
-  onOpen: (item: CreativeGalleryItem) => void;
-  stretchHeight?: boolean;
-  customAspectClass?: string;
-}
-
-function GalleryArtwork({
-  item,
-  index,
-  sizes,
-  reducedMotion,
-  onOpen,
-  stretchHeight = false,
-  customAspectClass,
-}: GalleryArtworkProps) {
-  const containerRef = useRef<HTMLElement | null>(null);
-  const parallaxRef = useRef<HTMLDivElement | null>(null);
-  const [isInView, setIsInView] = useState(false);
-
-  // Scroll Reveal (IntersectionObserver)
-  useEffect(() => {
-    if (reducedMotion) return;
-
-    const el = containerRef.current;
-    if (!el) return;
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsInView(true);
-          observer.unobserve(el);
-        }
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -6% 0px" }
-    );
-
-    observer.observe(el);
-    return () => observer.disconnect();
-  }, [reducedMotion]);
-
-  const isRevealed = reducedMotion || isInView;
-
-  // Subtle Parallax (대형 작품 한정, 데스크톱 1024px 이상 & reducedMotion 아님)
-  useEffect(() => {
-    if (!item.useParallax || reducedMotion) return;
-    if (typeof window === "undefined") return;
-
-    let rafId = 0;
-
-    const updateParallax = () => {
-      rafId = 0;
-      if (window.innerWidth < 1024) {
-        if (parallaxRef.current) {
-          parallaxRef.current.style.transform = "translate3d(0, 0, 0)";
-        }
-        return;
-      }
-
-      const el = containerRef.current;
-      const target = parallaxRef.current;
-      if (!el || !target) return;
-
-      const rect = el.getBoundingClientRect();
-      const viewportH = window.innerHeight || 800;
-
-      if (rect.bottom < 0 || rect.top > viewportH) return;
-
-      // -1 ~ 1 범위의 진행도 계산 후 미세한 ±14px 이동
-      const centerProgress =
-        (rect.top + rect.height / 2 - viewportH / 2) / (viewportH / 2);
-      const clamped = Math.max(-1, Math.min(1, centerProgress));
-      const offsetY = clamped * -14;
-
-      target.style.transform = `translate3d(0, ${offsetY.toFixed(1)}px, 0) scale(1.05)`;
-    };
-
-    const onScroll = () => {
-      if (!rafId) {
-        rafId = window.requestAnimationFrame(updateParallax);
-      }
-    };
-
-    updateParallax();
-    window.addEventListener("scroll", onScroll, { passive: true });
-    window.addEventListener("resize", onScroll, { passive: true });
-
-    return () => {
-      if (rafId) window.cancelAnimationFrame(rafId);
-      window.removeEventListener("scroll", onScroll);
-      window.removeEventListener("resize", onScroll);
-    };
-  }, [item.useParallax, reducedMotion]);
-
-  const staggerMs = reducedMotion ? 0 : Math.min(index * 90, 360);
-  const aspectClass = customAspectClass || item.aspectRatio;
-
-  // 선택적 Image Mask Reveal
-  const maskStyle: React.CSSProperties =
-    item.useMaskReveal && !reducedMotion
-      ? {
-          clipPath: isRevealed
-            ? "inset(0% 0% 0% 0%)"
-            : "inset(6% 0% 6% 0%)",
-          transition:
-            "clip-path 1100ms cubic-bezier(0.22, 1, 0.36, 1), opacity 900ms ease-out",
-          transitionDelay: `${staggerMs}ms`,
-        }
-      : {};
-
-  return (
-    <article
-      ref={containerRef}
-      style={{ transitionDelay: `${staggerMs}ms` }}
-      className={`group flex flex-col transition-all duration-[900ms] ease-out transform-gpu motion-reduce:transition-none ${
-        stretchHeight ? "h-full" : ""
-      } ${
-        isRevealed
-          ? "opacity-100 translate-y-0"
-          : "opacity-0 translate-y-6"
-      }`}
-    >
-      <button
-        type="button"
-        onClick={() => onOpen(item)}
-        aria-label={`${item.title} (${item.categoryLabel}) 크게 보기`}
-        className={`relative w-full overflow-hidden rounded-[4px] bg-[#09090B] border border-white/[0.08] group-hover:border-[#B89B6A]/45 transition-colors duration-500 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B89B6A] cursor-pointer ${
-          stretchHeight
-            ? `flex-1 min-h-[260px] sm:min-h-[340px] ${customAspectClass ? "" : "lg:aspect-auto"} ${aspectClass}`
-            : aspectClass
-        }`}
-      >
-        <div
-          style={maskStyle}
-          className="relative w-full h-full overflow-hidden"
-        >
-          <div
-            ref={parallaxRef}
-            className="relative w-full h-full will-change-transform"
-          >
-            <GalleryMedia
-              item={item}
-              sizes={sizes}
-              reducedMotion={reducedMotion}
-              isVisible={isRevealed}
-            />
-          </div>
-        </div>
-
-        {/* 절제된 호버 비네트 & 미니멀 감상 인디케이터 (모바일 미의존) */}
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"
-        />
-        <span
-          aria-hidden="true"
-          className="pointer-events-none hidden sm:inline-flex items-center gap-1.5 absolute bottom-4 right-4 text-[11px] tracking-[0.22em] uppercase text-[#D6C6A8] opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-500"
-        >
-          VIEW WORK ↗
-        </span>
-      </button>
-
-      {/* 에디토리얼 캡션 (이미지 아래 배치로 터치/모바일 환경에서도 정보 명확) */}
-      <div className="pt-3.5 sm:pt-4 flex items-baseline justify-between gap-4">
-        <div className="min-w-0">
-          <span className="block text-[11px] sm:text-xs font-medium tracking-[0.22em] uppercase text-[#B89B6A]">
-            {item.category}
-          </span>
-          <h3 className="mt-1 text-lg sm:text-xl font-semibold tracking-tight text-white/95 group-hover:text-[#D6C6A8] transition-colors duration-300 break-keep">
-            {item.title}
-          </h3>
-        </div>
-      </div>
-    </article>
   );
 }
 
@@ -342,7 +142,6 @@ function GalleryLightbox({
     onSelect(items[nextIdx]);
   }, [items, currentIndex, onSelect]);
 
-  // 포커스 저장/복원, 스크롤 잠금(위치 유지), 키보드 제어(ESC, 좌우 화살표, Tab 트랩)
   useEffect(() => {
     if (!activeItem) return;
 
@@ -350,7 +149,6 @@ function GalleryLightbox({
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
-    // 모달 열릴 때 닫기 버튼에 포커스
     const focusTimer = window.setTimeout(() => {
       closeButtonRef.current?.focus();
     }, 10);
@@ -453,7 +251,6 @@ function GalleryLightbox({
             />
           )}
 
-          {/* 이전/다음 네비게이션 버튼 */}
           {items.length > 1 && (
             <>
               <button
@@ -490,48 +287,118 @@ function GalleryLightbox({
 
 export default function CreativeGallery() {
   const reducedMotion = usePrefersReducedMotion();
-  const [activeLightboxItem, setActiveLightboxItem] =
-    useState<CreativeGalleryItem | null>(null);
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const mobileTouchStartXRef = useRef<number | null>(null);
 
   const items = useMemo(
     () =>
-      CREATIVE_GALLERY_ITEMS.filter((item) => item.isActive).sort(
-        (a, b) => a.sortOrder - b.sortOrder
-      ),
+      CREATIVE_GALLERY_ITEMS.filter((item) => item.isActive)
+        .sort((a, b) => a.sortOrder - b.sortOrder)
+        .slice(0, 6),
     []
   );
 
-  // 비대칭 에디토리얼 슬롯 매핑 (우선 6개 기준, 향후 추가 시에도 안전)
-  const signatureItem = items[0];
-  const rightTopItem = items[1];
-  const rightBottomItem = items[2];
-  const panoramaItem = items[3];
-  const portraitItem = items[4];
-  const wideDigitalItem = items[5];
-  const extraItems = items.slice(6);
+  // 초기 상태: 중앙에 가까운 대표 작품(4번째, index 3) 확장
+  const [activeIndex, setActiveIndex] = useState<number>(() =>
+    items.length > 3 ? 3 : 0
+  );
+  const [isAutoPlay, setIsAutoPlay] = useState<boolean>(true);
+  const [isSectionInView, setIsSectionInView] = useState<boolean>(false);
+  const [isPointerInside, setIsPointerInside] = useState<boolean>(false);
+  const [isFocusInside, setIsFocusInside] = useState<boolean>(false);
+  const [isTabHidden, setIsTabHidden] = useState<boolean>(false);
+  const [activeLightboxItem, setActiveLightboxItem] =
+    useState<CreativeGalleryItem | null>(null);
+
+  // 뷰포트 진입 감지 (화면 밖이면 자동 순환 및 영상 재생 정지)
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsSectionInView(entry.isIntersecting);
+      },
+      { threshold: 0.2 }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
+  // 브라우저 탭 비활성 감지
+  useEffect(() => {
+    if (typeof document === "undefined") return;
+    const handleVisibility = () => {
+      setIsTabHidden(document.visibilityState !== "visible");
+    };
+    document.addEventListener("visibilitychange", handleVisibility);
+    return () =>
+      document.removeEventListener("visibilitychange", handleVisibility);
+  }, []);
+
+  const isAutoRunning =
+    isAutoPlay &&
+    isSectionInView &&
+    !isPointerInside &&
+    !isFocusInside &&
+    !isTabHidden &&
+    !activeLightboxItem &&
+    !reducedMotion &&
+    items.length > 1;
+
+  // 자동 순환 타이머 (7초 간격)
+  useEffect(() => {
+    if (!isAutoRunning) return;
+
+    const timer = window.setInterval(() => {
+      setActiveIndex((prev) => (prev + 1) % items.length);
+    }, AUTO_ADVANCE_MS);
+
+    return () => window.clearInterval(timer);
+  }, [isAutoRunning, items.length]);
+
+  const handlePanelClick = (idx: number, item: CreativeGalleryItem) => {
+    if (activeIndex === idx) {
+      setActiveLightboxItem(item);
+    } else {
+      setActiveIndex(idx);
+    }
+  };
+
+  const handleMobilePrev = () => {
+    setActiveIndex((prev) => (prev - 1 + items.length) % items.length);
+  };
+
+  const handleMobileNext = () => {
+    setActiveIndex((prev) => (prev + 1) % items.length);
+  };
 
   if (items.length === 0) return null;
 
+  const activeMobileItem = items[activeIndex] ?? items[0];
+
   return (
     <section
+      ref={sectionRef}
       aria-labelledby="creative-gallery-heading"
-      className="relative w-full py-20 md:py-28 lg:py-36 overflow-x-clip"
+      className="relative w-full py-16 md:py-24 overflow-x-clip"
     >
-      {/* 기존 블랙 배경과 자연스럽게 어우러지는 미세 명암 레이어 */}
+      {/* 기존 블랙 배경과 자연스럽게 이어지는 미세 명암 */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            "radial-gradient(1100px circle at 50% 18%, rgba(184, 155, 106, 0.045), transparent 62%)",
+            "radial-gradient(1100px circle at 50% 25%, rgba(184, 155, 106, 0.04), transparent 62%)",
         }}
       />
 
-      <div className="relative z-10 w-full max-w-[1420px] mx-auto px-5 sm:px-8 lg:px-12">
-        {/* ───────────────────────────────────────────────
-            상단 에디토리얼 타이틀 영역
-           ─────────────────────────────────────────────── */}
-        <header className="text-center max-w-2xl mx-auto mb-14 md:mb-20 space-y-5">
+      {/* ───────────────────────────────────────────────
+          상단 타이틀 영역 (기존 1280px 콘텐츠 기준선 유지)
+         ─────────────────────────────────────────────── */}
+      <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 mb-10 md:mb-14">
+        <header className="text-center max-w-2xl mx-auto space-y-4">
           <span className="inline-block text-[11px] sm:text-xs font-medium tracking-[0.28em] uppercase text-[#B89B6A]">
             {CREATIVE_GALLERY_META.engTitle}
           </span>
@@ -543,7 +410,7 @@ export default function CreativeGallery() {
 
           <h2
             id="creative-gallery-heading"
-            className="text-3xl sm:text-4xl lg:text-[44px] font-bold tracking-tight text-white leading-[1.2] break-keep"
+            className="text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-white leading-[1.2] break-keep"
           >
             {CREATIVE_GALLERY_META.mainTitle}
           </h2>
@@ -553,137 +420,291 @@ export default function CreativeGallery() {
           </p>
         </header>
 
-        {/* ───────────────────────────────────────────────
-            전시 구간 컨테이너 (간격 16~24px 유지)
-           ─────────────────────────────────────────────── */}
-        <div className="space-y-8 md:space-y-12 lg:space-y-16">
-          {/* [첫 번째 전시 구간] 왼쪽 약 65%(8col) 대형 시그니처 + 오른쪽 약 35%(4col) 2작품 세로 */}
-          {(signatureItem || rightTopItem || rightBottomItem) && (
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 lg:gap-6 items-stretch">
-              {signatureItem && (
-                <div className="lg:col-span-8">
-                  <GalleryArtwork
-                    item={signatureItem}
-                    index={0}
-                    sizes="(max-width: 1024px) 100vw, 65vw"
-                    reducedMotion={reducedMotion}
-                    onOpen={setActiveLightboxItem}
-                    stretchHeight
-                  />
-                </div>
+        {/* 절제된 자동 순환 제어 컨트롤 (데스크톱/태블릿) */}
+        {!reducedMotion && (
+          <div className="mt-6 hidden md:flex items-center justify-end gap-3 text-[11px] tracking-[0.18em] uppercase text-zinc-400">
+            <span className="font-mono text-[#B89B6A]">
+              {String(activeIndex + 1).padStart(2, "0")} /{" "}
+              {String(items.length).padStart(2, "0")}
+            </span>
+            <button
+              type="button"
+              onClick={() => setIsAutoPlay((prev) => !prev)}
+              aria-pressed={!isAutoPlay}
+              aria-label={isAutoPlay ? "자동 순환 일시정지" : "자동 순환 재생"}
+              className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-[4px] border border-white/10 bg-white/[0.03] hover:border-[#B89B6A]/50 hover:text-[#D6C6A8] transition-colors cursor-pointer"
+            >
+              {isAutoPlay ? (
+                <>
+                  <Pause className="w-3 h-3 text-[#B89B6A]" />
+                  <span>AUTO</span>
+                </>
+              ) : (
+                <>
+                  <Play className="w-3 h-3 text-[#B89B6A]" />
+                  <span>PAUSED</span>
+                </>
               )}
-
-              {(rightTopItem || rightBottomItem) && (
-                <div className="lg:col-span-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5 lg:gap-6">
-                  {rightTopItem && (
-                    <GalleryArtwork
-                      item={rightTopItem}
-                      index={1}
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 35vw"
-                      reducedMotion={reducedMotion}
-                      onOpen={setActiveLightboxItem}
-                    />
-                  )}
-                  {rightBottomItem && (
-                    <GalleryArtwork
-                      item={rightBottomItem}
-                      index={2}
-                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 35vw"
-                      reducedMotion={reducedMotion}
-                      onOpen={setActiveLightboxItem}
-                    />
-                  )}
-                </div>
-              )}
-            </div>
-          )}
-
-          {/* [두 번째 전시 구간] 가로로 넓은 시네마틱 파노라마 (21:9 와이드) */}
-          {panoramaItem && (
-            <div>
-              <GalleryArtwork
-                item={panoramaItem}
-                index={3}
-                sizes="(max-width: 1420px) 100vw, 1420px"
-                reducedMotion={reducedMotion}
-                onOpen={setActiveLightboxItem}
-                customAspectClass="aspect-[16/9] md:aspect-[21/9]"
-              />
-            </div>
-          )}
-
-          {/* [세 번째 전시 구간] 왼쪽 세로형 캐릭터/세계관 + 오른쪽 넓은 디지털 브랜드 작품 */}
-          {(portraitItem || wideDigitalItem) && (
-            <div className="grid grid-cols-1 md:grid-cols-12 gap-5 lg:gap-6 items-stretch">
-              {portraitItem && (
-                <div className="md:col-span-5 lg:col-span-4">
-                  <GalleryArtwork
-                    item={portraitItem}
-                    index={4}
-                    sizes="(max-width: 768px) 100vw, 35vw"
-                    reducedMotion={reducedMotion}
-                    onOpen={setActiveLightboxItem}
-                    customAspectClass="aspect-[3/4]"
-                  />
-                </div>
-              )}
-              {wideDigitalItem && (
-                <div className="md:col-span-7 lg:col-span-8">
-                  <GalleryArtwork
-                    item={wideDigitalItem}
-                    index={5}
-                    sizes="(max-width: 768px) 100vw, 65vw"
-                    reducedMotion={reducedMotion}
-                    onOpen={setActiveLightboxItem}
-                    stretchHeight
-                    customAspectClass="aspect-[16/10] md:aspect-auto"
-                  />
-                </div>
-              )}
-            </div>
-          )}
-
-          {/* 추후 7개 이상의 작품이 추가될 경우 자동 확장 그리드 */}
-          {extraItems.length > 0 && (
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-6">
-              {extraItems.map((extra, idx) => (
-                <GalleryArtwork
-                  key={extra.id}
-                  item={extra}
-                  index={6 + idx}
-                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  reducedMotion={reducedMotion}
-                  onOpen={setActiveLightboxItem}
-                />
-              ))}
-            </div>
-          )}
-        </div>
-
-        {/* ───────────────────────────────────────────────
-            하단 여운 마무리 카피
-           ─────────────────────────────────────────────── */}
-        <footer className="mt-20 md:mt-28 pt-8 text-center space-y-4">
-          <div
-            aria-hidden="true"
-            className="w-12 h-px bg-[#B89B6A]/50 mx-auto"
-          />
-          <span className="block text-[11px] sm:text-xs font-medium tracking-[0.28em] uppercase text-[#B89B6A]">
-            {CREATIVE_GALLERY_META.closingEngCopy}
-          </span>
-          <p className="text-xl sm:text-2xl font-semibold tracking-tight text-white/90">
-            {CREATIVE_GALLERY_META.closingMainCopy}
-          </p>
-        </footer>
+            </button>
+          </div>
+        )}
       </div>
 
-      {/* 작품 감상 라이트박스 모달 */}
+      {/* ───────────────────────────────────────────────
+          [PC & 태블릿] Full Width 시네마틱 아코디언 전시 영역
+          - 좌우 여백 24~32px (px-6 lg:px-8)
+          - 패널 간격 8px (gap-2)
+          - 고정 높이 460~520px (h-[440px] lg:h-[490px] xl:h-[520px])
+         ─────────────────────────────────────────────── */}
+      <div
+        className="relative z-10 hidden md:block w-full px-6 lg:px-8"
+        onMouseEnter={() => setIsPointerInside(true)}
+        onMouseLeave={() => setIsPointerInside(false)}
+        onFocusCapture={() => setIsFocusInside(true)}
+        onBlurCapture={(e) => {
+          if (!e.currentTarget.contains(e.relatedTarget as Node | null)) {
+            setIsFocusInside(false);
+          }
+        }}
+      >
+        <div className="w-full flex gap-2 h-[440px] lg:h-[490px] xl:h-[520px]">
+          {items.map((item, idx) => {
+            const isActive = activeIndex === idx;
+
+            return (
+              <button
+                key={item.id}
+                type="button"
+                onMouseEnter={() => setActiveIndex(idx)}
+                onFocus={() => setActiveIndex(idx)}
+                onClick={() => handlePanelClick(idx, item)}
+                aria-expanded={isActive}
+                aria-label={`${item.categoryLabel} — ${item.title}${
+                  isActive ? " (클릭하여 크게 보기)" : " (선택하기)"
+                }`}
+                className={`group relative h-full overflow-hidden rounded-[4px] border text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B89B6A] cursor-pointer transition-[flex-grow,border-color] duration-[800ms] ease-[cubic-bezier(0.22,1,0.36,1)] motion-reduce:transition-none ${
+                  isActive
+                    ? "flex-[3.8] border-[#B89B6A]/45"
+                    : "flex-[1] border-white/[0.08] hover:border-white/25"
+                }`}
+              >
+                {/* 작품 이미지 / 영상 레이어 */}
+                <div className="relative w-full h-full overflow-hidden bg-[#09090B]">
+                  <AccordionMedia
+                    item={item}
+                    isActive={isActive}
+                    isSectionInView={isSectionInView}
+                    reducedMotion={reducedMotion}
+                    sizes={isActive ? "55vw" : "18vw"}
+                  />
+
+                  {/* 비활성 패널 은은한 어두운 오버레이 (색상/형태 식별 유지) */}
+                  <div
+                    aria-hidden="true"
+                    className={`pointer-events-none absolute inset-0 bg-black/35 transition-opacity duration-[800ms] ease-out ${
+                      isActive ? "opacity-0" : "opacity-100"
+                    }`}
+                  />
+
+                  {/* 활성 패널 하단 텍스트 가독성용 얇은 블랙 그라데이션 */}
+                  <div
+                    aria-hidden="true"
+                    className={`pointer-events-none absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-black/85 via-black/35 to-transparent transition-opacity duration-700 ${
+                      isActive ? "opacity-100" : "opacity-30"
+                    }`}
+                  />
+                </div>
+
+                {/* 비활성 패널: 상단 절제된 작품 번호 표시 */}
+                <span
+                  aria-hidden="true"
+                  className={`pointer-events-none absolute top-4 left-4 text-[11px] font-mono tracking-[0.2em] text-[#B89B6A]/85 transition-opacity duration-500 ${
+                    isActive ? "opacity-0" : "opacity-100"
+                  }`}
+                >
+                  {item.number}
+                </span>
+
+                {/* 활성 패널: 하단 영문 카테고리 & 한글 작품명 Reveal */}
+                <div
+                  className={`pointer-events-none absolute inset-x-0 bottom-0 p-5 lg:p-7 flex items-end justify-between gap-4 transition-all duration-700 ease-out motion-reduce:transition-none ${
+                    isActive
+                      ? "opacity-100 translate-y-0 delay-150"
+                      : "opacity-0 translate-y-3 delay-0"
+                  }`}
+                >
+                  <div className="min-w-0 max-w-xl">
+                    <span className="block text-[11px] lg:text-xs font-medium tracking-[0.24em] uppercase text-[#B89B6A]">
+                      {item.category}
+                    </span>
+                    <h3 className="mt-1.5 text-xl lg:text-2xl font-bold tracking-tight text-white break-keep">
+                      {item.title}
+                    </h3>
+                  </div>
+
+                  <span className="hidden lg:inline-flex items-center gap-1.5 text-[11px] tracking-[0.22em] uppercase text-[#D6C6A8] shrink-0 pb-1">
+                    VIEW WORK ↗
+                  </span>
+                </div>
+
+                {/* 활성 패널 하단 얇은 골드 프로그레스 인디케이터 */}
+                <div
+                  aria-hidden="true"
+                  className={`pointer-events-none absolute inset-x-0 bottom-0 h-[2px] bg-white/10 transition-opacity duration-500 ${
+                    isActive ? "opacity-100" : "opacity-0"
+                  }`}
+                >
+                  {isActive && (
+                    <div
+                      key={`${item.id}-${isAutoRunning ? "run" : "idle"}`}
+                      className="h-full bg-[#B89B6A] origin-left"
+                      style={
+                        isAutoRunning
+                          ? {
+                              animation: `galleryProgress ${AUTO_ADVANCE_MS}ms linear forwards`,
+                            }
+                          : { transform: "scaleX(1)" }
+                      }
+                    />
+                  )}
+                </div>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* ───────────────────────────────────────────────
+          [모바일] 단일 대표 작품 전시형 레이아웃 + 좌우 스와이프
+         ─────────────────────────────────────────────── */}
+      <div className="relative z-10 md:hidden w-full px-5">
+        <div
+          className="relative w-full aspect-[4/5] max-h-[480px] overflow-hidden rounded-[4px] border border-[#B89B6A]/35 bg-[#09090B]"
+          onTouchStart={(e) => {
+            mobileTouchStartXRef.current = e.touches[0]?.clientX ?? null;
+          }}
+          onTouchEnd={(e) => {
+            if (mobileTouchStartXRef.current === null) return;
+            const endX =
+              e.changedTouches[0]?.clientX ?? mobileTouchStartXRef.current;
+            const diff = endX - mobileTouchStartXRef.current;
+            if (diff > 45) handleMobilePrev();
+            else if (diff < -45) handleMobileNext();
+            mobileTouchStartXRef.current = null;
+          }}
+        >
+          <button
+            type="button"
+            onClick={() => setActiveLightboxItem(activeMobileItem)}
+            aria-label={`${activeMobileItem.title} 원본 크게 보기`}
+            className="relative w-full h-full block text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-[#B89B6A]"
+          >
+            <AccordionMedia
+              item={activeMobileItem}
+              isActive
+              isSectionInView={isSectionInView}
+              reducedMotion={reducedMotion}
+              sizes="100vw"
+            />
+            <div
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-black/90 via-black/40 to-transparent"
+            />
+            <div className="absolute inset-x-0 bottom-0 p-5">
+              <span className="block text-[11px] font-medium tracking-[0.22em] uppercase text-[#B89B6A]">
+                {activeMobileItem.category}
+              </span>
+              <h3 className="mt-1 text-xl font-bold tracking-tight text-white break-keep">
+                {activeMobileItem.title}
+              </h3>
+            </div>
+          </button>
+
+          {/* 모바일 좌측 상단 확대 감상 버튼 */}
+          <button
+            type="button"
+            onClick={() => setActiveLightboxItem(activeMobileItem)}
+            aria-label="작품 확대 보기"
+            className="absolute top-3 right-3 w-9 h-9 rounded-full bg-black/60 border border-white/15 text-[#D6C6A8] flex items-center justify-center"
+          >
+            <Maximize2 className="w-4 h-4" />
+          </button>
+        </div>
+
+        {/* 모바일 하단 작품 번호, 좌우 전환 버튼 및 골드 인디케이터 */}
+        <div className="mt-4 flex items-center justify-between gap-3">
+          <button
+            type="button"
+            onClick={handleMobilePrev}
+            aria-label="이전 작품"
+            className="w-9 h-9 rounded-full border border-white/15 bg-white/[0.03] text-white/80 flex items-center justify-center"
+          >
+            <ChevronLeft className="w-4 h-4" />
+          </button>
+
+          <div className="flex items-center gap-2">
+            {items.map((item, idx) => {
+              const active = idx === activeIndex;
+              return (
+                <button
+                  key={item.id}
+                  type="button"
+                  onClick={() => setActiveIndex(idx)}
+                  aria-label={`${item.number}번 작품 ${item.title} 보기`}
+                  className={`h-[3px] rounded-full transition-all duration-300 ${
+                    active ? "w-7 bg-[#B89B6A]" : "w-2.5 bg-white/20"
+                  }`}
+                />
+              );
+            })}
+          </div>
+
+          <button
+            type="button"
+            onClick={handleMobileNext}
+            aria-label="다음 작품"
+            className="w-9 h-9 rounded-full border border-white/15 bg-white/[0.03] text-white/80 flex items-center justify-center"
+          >
+            <ChevronRight className="w-4 h-4" />
+          </button>
+        </div>
+      </div>
+
+      {/* ───────────────────────────────────────────────
+          하단 마무리 카피 (1280px 기준선 유지)
+         ─────────────────────────────────────────────── */}
+      <footer className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 mt-14 md:mt-20 text-center space-y-3.5">
+        <div
+          aria-hidden="true"
+          className="w-12 h-px bg-[#B89B6A]/50 mx-auto"
+        />
+        <span className="block text-[11px] sm:text-xs font-medium tracking-[0.28em] uppercase text-[#B89B6A]">
+          {CREATIVE_GALLERY_META.closingEngCopy}
+        </span>
+        <p className="text-xl sm:text-2xl font-semibold tracking-tight text-white/90">
+          {CREATIVE_GALLERY_META.closingMainCopy}
+        </p>
+      </footer>
+
+      {/* 라이트박스 모달 */}
       <GalleryLightbox
         items={items}
         activeItem={activeLightboxItem}
         onClose={() => setActiveLightboxItem(null)}
         onSelect={setActiveLightboxItem}
       />
+
+      {/* 골드 프로그레스 바 키프레임 */}
+      <style jsx>{`
+        @keyframes galleryProgress {
+          from {
+            transform: scaleX(0);
+          }
+          to {
+            transform: scaleX(1);
+          }
+        }
+      `}</style>
     </section>
   );
 }
