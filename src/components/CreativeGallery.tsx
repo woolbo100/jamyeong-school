@@ -10,6 +10,7 @@ import React, {
 } from "react";
 import Image from "next/image";
 import { X, ChevronLeft, ChevronRight, Pause, Play, Maximize2 } from "lucide-react";
+import SectionHeader from "@/components/SectionHeader";
 import {
   CREATIVE_GALLERY_ITEMS,
   CREATIVE_GALLERY_META,
@@ -213,7 +214,7 @@ function GalleryLightbox({
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
-            <span className="hidden sm:inline text-xs text-zinc-400 mr-2 font-mono">
+            <span className="hidden sm:inline text-xs text-[#B5A58B] mr-2 font-mono">
               {String(currentIndex + 1).padStart(2, "0")} /{" "}
               {String(items.length).padStart(2, "0")}
             </span>
@@ -274,9 +275,9 @@ function GalleryLightbox({
         </div>
 
         {/* 하단 설명 */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm text-zinc-400">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs sm:text-sm text-[#D8C9AD]">
           <p className="break-keep leading-relaxed">{activeItem.description}</p>
-          <span className="text-[11px] text-zinc-500 shrink-0">
+          <span className="text-[11px] text-[#B5A58B] shrink-0">
             ESC 또는 바깥 영역 클릭으로 닫기
           </span>
         </div>
@@ -395,34 +396,19 @@ export default function CreativeGallery() {
       />
 
       {/* ───────────────────────────────────────────────
-          상단 타이틀 영역 (기존 1280px 콘텐츠 기준선 유지)
+          상단 타이틀 영역 (기존 1280px 콘텐츠 기준선 & 공통 SectionHeader 적용)
          ─────────────────────────────────────────────── */}
-      <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 mb-10 md:mb-14">
-        <header className="text-center max-w-2xl mx-auto space-y-4">
-          <span className="inline-block text-[11px] sm:text-xs font-medium tracking-[0.28em] uppercase text-[#B89B6A]">
-            {CREATIVE_GALLERY_META.engTitle}
-          </span>
-
-          <div
-            aria-hidden="true"
-            className="w-10 h-px bg-[#B89B6A]/55 mx-auto"
-          />
-
-          <h2
-            id="creative-gallery-heading"
-            className="text-3xl sm:text-4xl lg:text-[42px] font-bold tracking-tight text-white leading-[1.2] break-keep"
-          >
-            {CREATIVE_GALLERY_META.mainTitle}
-          </h2>
-
-          <p className="text-base sm:text-lg text-zinc-300/90 leading-relaxed whitespace-pre-line break-keep">
-            {CREATIVE_GALLERY_META.subCopy}
-          </p>
-        </header>
+      <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 mb-10 md:mb-12">
+        <SectionHeader
+          eyebrow={CREATIVE_GALLERY_META.engTitle}
+          title={CREATIVE_GALLERY_META.mainTitle}
+          description={CREATIVE_GALLERY_META.subCopy}
+          headingId="creative-gallery-heading"
+        />
 
         {/* 절제된 자동 순환 제어 컨트롤 (데스크톱/태블릿) */}
         {!reducedMotion && (
-          <div className="mt-6 hidden md:flex items-center justify-end gap-3 text-[11px] tracking-[0.18em] uppercase text-zinc-400">
+          <div className="mt-6 hidden md:flex items-center justify-end gap-3 text-[11px] tracking-[0.18em] uppercase text-[#B5A58B]">
             <span className="font-mono text-[#B89B6A]">
               {String(activeIndex + 1).padStart(2, "0")} /{" "}
               {String(items.length).padStart(2, "0")}
@@ -681,7 +667,7 @@ export default function CreativeGallery() {
         <span className="block text-[11px] sm:text-xs font-medium tracking-[0.28em] uppercase text-[#B89B6A]">
           {CREATIVE_GALLERY_META.closingEngCopy}
         </span>
-        <p className="text-xl sm:text-2xl font-semibold tracking-tight text-white/90">
+        <p className="text-xl sm:text-2xl font-semibold tracking-tight text-[#FAF7F2]">
           {CREATIVE_GALLERY_META.closingMainCopy}
         </p>
       </footer>

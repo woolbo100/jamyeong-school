@@ -7,12 +7,15 @@ import { Star } from "lucide-react";
 import Hero from "@/components/Hero";
 import Reveal from "@/components/Reveal";
 import CreativeGallery from "@/components/CreativeGallery";
+import SectionHeader from "@/components/SectionHeader";
+import PhilosophySection from "@/components/PhilosophySection";
 
 export default function Home() {
   return (
     <div className="min-h-screen w-full text-white">
       <main>
         <Hero />
+        <PhilosophySection />
         <Elements />
         <CommunityBanner />
         <FeaturedLectures />
@@ -37,12 +40,13 @@ function Elements() {
   return (
     <section className="max-w-7xl mx-auto pt-10 pb-20 lg:pt-14 lg:pb-28 px-4 lg:px-8">
       <Reveal>
-        <h2 className="text-center text-2xl md:text-3xl font-bold text-white">
-          당신의 여정을 안내할 5가지 원소 에너지
-        </h2>
+        <SectionHeader
+          eyebrow="THE FIVE ELEMENTS"
+          title="당신의 여정을 안내할 5가지 원소 에너지"
+        />
       </Reveal>
 
-      <div className="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 md:gap-10">
+      <div className="mt-10 md:mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 md:gap-10">
         {items.map((it, i) => {
           const isActive = activeIndex === i;
           return (
@@ -74,8 +78,8 @@ function Elements() {
                   }}
                 />
                 <div className="relative z-20">
-                  <div className={`font-bold transition-colors duration-300 ${isActive ? 'text-[#D6C6A8]' : 'text-white'} drop-shadow-lg`}>{it.title}</div>
-                  <div className="text-white/70 text-sm mt-1 drop-shadow-md">{it.desc}</div>
+                  <div className={`font-bold transition-colors duration-300 ${isActive ? 'text-[#D6C6A8]' : 'text-[#FAF7F2]'} drop-shadow-lg`}>{it.title}</div>
+                  <div className="text-[#D8C9AD] text-sm mt-1 drop-shadow-md">{it.desc}</div>
                 </div>
               </button>
             </Reveal>
@@ -116,14 +120,13 @@ function CommunityBanner() {
       <div className="absolute bottom-0 left-0 right-0 h-[1px] bg-[#D6C6A8]/20" />
       <div className="max-w-7xl mx-auto px-4 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
         <Reveal>
-          <div>
-            <h3 className="text-2xl md:text-3xl font-bold text-[#0B0B10]">
-              자명스쿨 성장 커뮤니티
-            </h3>
-            <p className="mt-2 text-[#0B0B10]/90">
-              지금 바로 커뮤니티에 참여해 같은 분야의 사람들과 함께 고민을 나누고 성장해요
-            </p>
-          </div>
+          <SectionHeader
+            eyebrow="GROW TOGETHER"
+            title="자명스쿨 성장 커뮤니티"
+            description="지금 바로 커뮤니티에 참여해 같은 분야의 사람들과 함께 고민을 나누고 성장해요"
+            align="responsive-left"
+            variant="gold"
+          />
         </Reveal>
         <Reveal delayMs={200}>
           <button className="group relative overflow-visible rounded-xl h-12 px-6 bg-black/20 text-white font-bold transition-all duration-300 ease-out transform-gpu hover:bg-black/30 hover:-translate-y-[1px]">
@@ -158,12 +161,13 @@ function FeaturedLectures() {
   return (
     <section className="max-w-7xl mx-auto py-32 lg:py-48 px-4 lg:px-8">
       <Reveal>
-        <h2 className="text-center text-2xl md:text-3xl font-bold text-white">
-          자명스쿨의 대표 강의 카테고리
-        </h2>
+        <SectionHeader
+          eyebrow="SIGNATURE COURSES"
+          title="자명스쿨의 대표 강의 카테고리"
+        />
       </Reveal>
 
-      <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-10">
+      <div className="mt-10 md:mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-10">
         {cards.map((c, i) => {
           const isActive = activeIndex === i;
           return (
@@ -312,11 +316,15 @@ function Testimonials() {
 
       <div className="max-w-7xl mx-auto">
         <Reveal>
-          <div className="px-4 md:px-8 mb-16 lg:mb-20 text-center flex flex-col items-center">
-            <h2 className="text-2xl md:text-3xl font-bold tracking-tight">
-              실질적인 <span className="text-[#B89B6A]">성과</span> 사례
-            </h2>
-            <div className="mt-4 h-1 w-20 bg-[#B89B6A]/50 rounded-full mx-auto" />
+          <div className="px-4 md:px-8 mb-10 md:mb-12">
+            <SectionHeader
+              eyebrow="SUCCESS STORIES"
+              title={
+                <>
+                  실질적인 <span className="text-[#B89B6A]">성과</span> 사례
+                </>
+              }
+            />
           </div>
         </Reveal>
 
@@ -334,12 +342,12 @@ function Testimonials() {
                 </div>
 
                 {/* Title */}
-                <h3 className="mt-4 text-[1.45rem] leading-[1.35] font-bold tracking-[-0.02em] text-white line-clamp-2 transition-colors group-hover:text-white/95">
+                <h3 className="mt-4 text-[1.45rem] leading-[1.35] font-bold tracking-[-0.02em] text-[#FAF7F2] line-clamp-2 transition-colors group-hover:text-white">
                   {item.title}
                 </h3>
 
                 {/* Description */}
-                <p className="mt-4 text-[1rem] leading-[1.75] text-zinc-300">
+                <p className="mt-4 text-[1rem] leading-[1.75] text-[#D8C9AD]">
                   {item.desc}
                 </p>
 
@@ -354,7 +362,7 @@ function Testimonials() {
 
                   {/* Footer Info */}
                   <div className="mt-6">
-                    <p className="text-[0.92rem] text-zinc-400 font-medium tracking-wide">
+                    <p className="text-[0.92rem] text-[#B5A58B] font-medium tracking-wide">
                       {item.user}
                     </p>
                   </div>
@@ -397,10 +405,14 @@ function FaqAndContact() {
       <div className="max-w-7xl mx-auto px-4 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
         <Reveal>
           <div className="h-full flex flex-col">
-            <h2 className="text-3xl md:text-4xl font-bold bg-gradient-to-br from-[#E2D4BE] via-[#D6C6A8] to-[#B89B6A] bg-clip-text text-transparent inline-block uppercase italic pr-4">자주 묻는 질문</h2>
-            <p className="mt-4 text-zinc-400">자명스쿨 강의 신청부터 진행 방식까지, 자주 묻는 질문을 먼저 확인해보세요.</p>
+            <SectionHeader
+              eyebrow="FAQ"
+              title="자주 묻는 질문"
+              description="자명스쿨 강의 신청부터 진행 방식까지, 자주 묻는 질문을 먼저 확인해보세요."
+              align="left"
+            />
 
-            <div className="mt-10 space-y-4 flex-grow">
+            <div className="mt-10 md:mt-12 space-y-4 flex-grow">
               {[
                 {
                   q: "강의는 어떻게 신청하나요?",
@@ -429,11 +441,11 @@ function FaqAndContact() {
               ].map((item) => (
                 <div key={item.q} className="transition-all duration-300">
                   <details className="group rounded-xl bg-white/5 border border-white/10 p-5 hover:bg-white/[0.08] transition-colors">
-                    <summary className="cursor-pointer text-zinc-200 font-medium list-none flex justify-between items-center group-open:text-[#B89B6A]">
+                    <summary className="cursor-pointer text-[#FAF7F2] font-medium list-none flex justify-between items-center group-open:text-[#B89B6A]">
                       {item.q}
                       <span className="text-xl transition-transform duration-300 group-open:rotate-180">↓</span>
                     </summary>
-                    <p className="mt-4 text-zinc-400 text-sm leading-relaxed whitespace-pre-wrap border-t border-white/5 pt-4">
+                    <p className="mt-4 text-[#D8C9AD] text-sm leading-relaxed whitespace-pre-wrap border-t border-white/5 pt-4">
                       {item.a}
                     </p>
                   </details>
@@ -450,8 +462,8 @@ function FaqAndContact() {
                 <div className="w-16 h-16 bg-[#B89B6A]/20 rounded-full flex items-center justify-center mb-6">
                   <Star fill="#B89B6A" className="text-[#B89B6A]" size={32} />
                 </div>
-                <h2 className="text-2xl font-bold text-white mb-4">문의가 접수되었습니다.</h2>
-                <p className="text-zinc-400 leading-relaxed">
+                <h2 className="text-2xl font-bold text-[#FAF7F2] mb-4">문의가 접수되었습니다.</h2>
+                <p className="text-[#D8C9AD] leading-relaxed">
                   남겨주신 소중한 내용을 확인한 후<br />
                   순차적으로 답변드리겠습니다. 감사합니다.
                 </p>
@@ -464,16 +476,23 @@ function FaqAndContact() {
               </div>
             ) : (
               <div className="bg-white/[0.03] border border-white/10 rounded-[32px] p-8 md:p-10 backdrop-blur-md">
-                <h2 className="text-3xl font-bold bg-gradient-to-br from-[#E2D4BE] via-[#D6C6A8] to-[#B89B6A] bg-clip-text text-transparent inline-block italic pr-4">문의하기</h2>
-                <p className="mt-4 text-zinc-400 leading-relaxed">
-                  자명스쿨 강의, 커리큘럼, 협업, 강연 관련 문의를 남겨주세요.<br />
-                  확인 후 순차적으로 답변드립니다.
-                </p>
+                <SectionHeader
+                  eyebrow="CONTACT US"
+                  title="문의하기"
+                  description={
+                    <>
+                      자명스쿨 강의, 커리큘럼, 협업, 강연 관련 문의를 남겨주세요.
+                      <br />
+                      확인 후 순차적으로 답변드립니다.
+                    </>
+                  }
+                  align="left"
+                />
 
-                <form onSubmit={handleSubmit} className="mt-10 space-y-5">
+                <form onSubmit={handleSubmit} className="mt-10 md:mt-12 space-y-5">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div className="space-y-2">
-                      <label className="text-xs font-bold text-zinc-500 uppercase tracking-widest ml-1">이름 *</label>
+                      <label className="text-xs font-bold text-[#B5A58B] uppercase tracking-widest ml-1">이름 *</label>
                       <input 
                         required
                         name="name"
@@ -484,7 +503,7 @@ function FaqAndContact() {
                       />
                     </div>
                     <div className="space-y-2">
-                      <label className="text-xs font-bold text-zinc-500 uppercase tracking-widest ml-1">연락처 *</label>
+                      <label className="text-xs font-bold text-[#B5A58B] uppercase tracking-widest ml-1">연락처 *</label>
                       <input 
                         required
                         name="contact"
@@ -498,7 +517,7 @@ function FaqAndContact() {
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                     <div className="space-y-2">
-                      <label className="text-xs font-bold text-zinc-500 uppercase tracking-widest ml-1">이메일 *</label>
+                      <label className="text-xs font-bold text-[#B5A58B] uppercase tracking-widest ml-1">이메일 *</label>
                       <input 
                         required
                         type="email"
@@ -510,7 +529,7 @@ function FaqAndContact() {
                       />
                     </div>
                     <div className="space-y-2">
-                      <label className="text-xs font-bold text-zinc-500 uppercase tracking-widest ml-1">문의 유형 *</label>
+                      <label className="text-xs font-bold text-[#B5A58B] uppercase tracking-widest ml-1">문의 유형 *</label>
                       <select 
                         required
                         name="type"
@@ -529,7 +548,7 @@ function FaqAndContact() {
                   </div>
 
                   <div className="space-y-2">
-                    <label className="text-xs font-bold text-zinc-500 uppercase tracking-widest ml-1">관심 과정 (선택)</label>
+                    <label className="text-xs font-bold text-[#B5A58B] uppercase tracking-widest ml-1">관심 과정 (선택)</label>
                     <input 
                       name="course"
                       value={formData.course}
@@ -540,7 +559,7 @@ function FaqAndContact() {
                   </div>
 
                   <div className="space-y-2">
-                    <label className="text-xs font-bold text-zinc-500 uppercase tracking-widest ml-1">문의 내용 *</label>
+                    <label className="text-xs font-bold text-[#B5A58B] uppercase tracking-widest ml-1">문의 내용 *</label>
                     <textarea 
                       required
                       name="message"
