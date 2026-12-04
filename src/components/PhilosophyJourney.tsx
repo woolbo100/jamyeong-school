@@ -107,27 +107,27 @@ export default function PhilosophyJourney() {
     <section
       ref={sectionRef}
       aria-labelledby="philosophy-journey-heading"
-      className="relative w-full py-16 md:py-24 overflow-x-clip"
+      className="relative w-full py-14 md:py-20 overflow-x-clip"
     >
-      {/* 1 & 2. 상단 섹션 헤더 (1280px 기준선 유지) */}
-      <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 mb-10 md:mb-12">
-        <SectionHeader
-          eyebrow="THE JOURNEY OF CREATION"
-          title="모든 가능성은 내 안에서 시작됩니다."
-          headingId="philosophy-journey-heading"
-        />
-      </div>
+      <div className="relative z-10 max-w-7xl mx-auto px-4 lg:px-8">
+        {/* 1 & 2. 상단 섹션 헤더 (기존 1280px 기준선 통일) */}
+        <div className="mb-8 md:mb-10">
+          <SectionHeader
+            eyebrow="THE JOURNEY OF CREATION"
+            title="모든 가능성은 내 안에서 시작됩니다."
+            headingId="philosophy-journey-heading"
+          />
+        </div>
 
-      {/* 3. 풀폭 모션아트 영상 전시 영역 (8:3 원본 비율 유지, PC 최대 높이 600px) */}
-      <div className="relative z-10 w-full">
+        {/* 3. 1280px 기준 모션아트 영상 전시 영역 (8:3 원본 비율 유지, 최대 높이 480px) */}
         <div
-          className="relative w-full max-w-[1600px] mx-auto aspect-[8/3] max-h-[600px] bg-black overflow-hidden"
+          className="relative w-full aspect-[8/3] max-h-[480px] bg-black overflow-hidden"
           style={{
             WebkitMaskImage:
-              "linear-gradient(to right, transparent 0%, black 4%, black 96%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 6%, black 94%, transparent 100%)",
+              "linear-gradient(to right, transparent 0%, black 3.5%, black 96.5%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%)",
             WebkitMaskComposite: "source-in",
             maskImage:
-              "linear-gradient(to right, transparent 0%, black 4%, black 96%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 6%, black 94%, transparent 100%)",
+              "linear-gradient(to right, transparent 0%, black 3.5%, black 96.5%, transparent 100%), linear-gradient(to bottom, transparent 0%, black 5%, black 95%, transparent 100%)",
             maskComposite: "intersect",
           }}
         >
@@ -143,58 +143,58 @@ export default function PhilosophyJourney() {
             className="w-full h-full object-contain block pointer-events-none select-none"
           />
         </div>
-      </div>
 
-      {/* 4. 세 단계별 제목 및 설명 문구 (PC/태블릿: 영상 속 꽃의 실제 중심 좌표 기준 정렬) */}
-      <div className="relative z-10 w-full max-w-[1600px] mx-auto mt-6 md:mt-8 px-5 md:px-0">
-        {/* 데스크톱/태블릿(md+): 영상의 15.8% / 47.5% / 81.9% 중심 좌표에 1:1 정렬 */}
-        <div className="hidden md:block relative w-full min-h-[124px]">
-          {JOURNEY_STAGES.map((stage) => (
-            <div
-              key={stage.id}
-              style={{ left: stage.centerPercent }}
-              className="absolute top-0 -translate-x-1/2 w-[210px] lg:w-[250px] xl:w-[280px] text-center"
-            >
-              <span className="block text-xs font-medium tracking-[0.2em] uppercase text-[#B89B6A]">
-                {stage.eyebrow}
-              </span>
-              <h3 className="mt-2.5 text-xl lg:text-2xl font-bold tracking-tight text-[#FAF7F2] break-keep">
-                {stage.title}
-              </h3>
-              <p className="mt-2 text-sm lg:text-base text-[#D8C9AD] leading-relaxed break-keep">
-                {stage.description}
-              </p>
-            </div>
-          ))}
+        {/* 4. 세 단계별 제목 및 설명 문구 (영상과 동일한 1280px 폭 안에서 꽃 중심 좌표와 1:1 일치) */}
+        <div className="mt-5 md:mt-7">
+          {/* 데스크톱/태블릿(md+): 영상의 15.8% / 47.5% / 81.9% 중심 좌표에 1:1 정렬 */}
+          <div className="hidden md:block relative w-full min-h-[116px]">
+            {JOURNEY_STAGES.map((stage) => (
+              <div
+                key={stage.id}
+                style={{ left: stage.centerPercent }}
+                className="absolute top-0 -translate-x-1/2 w-[196px] lg:w-[230px] xl:w-[250px] text-center"
+              >
+                <span className="block text-[11px] lg:text-xs font-medium tracking-[0.2em] uppercase text-[#B89B6A]">
+                  {stage.eyebrow}
+                </span>
+                <h3 className="mt-2 text-lg lg:text-2xl font-bold tracking-tight text-[#FAF7F2] break-keep">
+                  {stage.title}
+                </h3>
+                <p className="mt-1.5 text-sm lg:text-base text-[#D8C9AD] leading-relaxed break-keep">
+                  {stage.description}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          {/* 모바일(< md): 3단계 세로 에디토리얼 정렬 */}
+          <div className="md:hidden grid grid-cols-1 gap-6 text-center pt-2">
+            {JOURNEY_STAGES.map((stage) => (
+              <div key={stage.id} className="space-y-1.5">
+                <span className="block text-[11px] font-medium tracking-[0.2em] uppercase text-[#B89B6A]">
+                  {stage.eyebrow}
+                </span>
+                <h3 className="text-xl font-bold tracking-tight text-[#FAF7F2] break-keep">
+                  {stage.title}
+                </h3>
+                <p className="text-[15px] text-[#D8C9AD] leading-relaxed break-keep">
+                  {stage.description}
+                </p>
+              </div>
+            ))}
+          </div>
         </div>
 
-        {/* 모바일(< md): 3단계 세로 에디토리얼 정렬 */}
-        <div className="md:hidden grid grid-cols-1 gap-7 text-center pt-2">
-          {JOURNEY_STAGES.map((stage) => (
-            <div key={stage.id} className="space-y-1.5">
-              <span className="block text-[11px] font-medium tracking-[0.2em] uppercase text-[#B89B6A]">
-                {stage.eyebrow}
-              </span>
-              <h3 className="text-xl font-bold tracking-tight text-[#FAF7F2] break-keep">
-                {stage.title}
-              </h3>
-              <p className="text-[15px] text-[#D8C9AD] leading-relaxed break-keep">
-                {stage.description}
-              </p>
-            </div>
-          ))}
+        {/* 5. 브랜드 슬로건 */}
+        <div className="mt-10 md:mt-12 text-center space-y-3.5">
+          <div
+            aria-hidden="true"
+            className="w-10 h-px bg-[#B89B6A]/55 mx-auto"
+          />
+          <p className="text-xl md:text-2xl font-semibold tracking-tight text-[#D6C6A8]">
+            마음에서 시작하는 AI
+          </p>
         </div>
-      </div>
-
-      {/* 5. 브랜드 슬로건 */}
-      <div className="relative z-10 max-w-[1280px] mx-auto px-5 sm:px-8 lg:px-12 mt-12 md:mt-16 text-center space-y-4">
-        <div
-          aria-hidden="true"
-          className="w-10 h-px bg-[#B89B6A]/55 mx-auto"
-        />
-        <p className="text-xl md:text-2xl font-semibold tracking-tight text-[#D6C6A8]">
-          마음에서 시작하는 AI
-        </p>
       </div>
     </section>
   );
