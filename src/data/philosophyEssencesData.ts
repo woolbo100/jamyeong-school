@@ -17,8 +17,9 @@ export const PHILOSOPHY_ESSENCES_META = {
   eyebrow: "THE FIVE ESSENCES",
   title: "마음에서 시작되는 다섯 가지 여정",
   signature: "마음에서 시작하는 AI",
-  videoSrc: "/videos/philosophy/jamyeong-elements-home-web.mp4",
-  posterSrc: "/images/philosophy/jamyeong-elements-final.webp",
+  webmSrc: "/videos/philosophy/jamyeong-golden-essence-flow-web.webm",
+  videoSrc: "/videos/philosophy/jamyeong-golden-essence-flow-web.mp4",
+  posterSrc: "/images/philosophy/jamyeong-golden-essence-flow-poster.webp",
   signatureRevealStartSec: 12.5,
   signatureRevealEndSec: 13.4,
 };
