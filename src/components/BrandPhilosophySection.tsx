@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import Reveal from "@/components/Reveal";
 
 interface CorePhilosophyItem {
@@ -23,7 +24,7 @@ const CORE_PHILOSOPHIES: CorePhilosophyItem[] = [
         viewBox="0 0 32 32"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="w-7 h-7"
+        className="w-8 h-8 md:w-9 md:h-9"
         aria-hidden="true"
       >
         <circle cx="16" cy="16" r="10.5" stroke="#C7A97A" strokeWidth="1.2" strokeOpacity="0.65" />
@@ -50,7 +51,7 @@ const CORE_PHILOSOPHIES: CorePhilosophyItem[] = [
         viewBox="0 0 32 32"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="w-7 h-7"
+        className="w-8 h-8 md:w-9 md:h-9"
         aria-hidden="true"
       >
         <circle cx="12" cy="16" r="7.5" stroke="#C7A97A" strokeWidth="1.2" strokeOpacity="0.85" />
@@ -78,7 +79,7 @@ const CORE_PHILOSOPHIES: CorePhilosophyItem[] = [
         viewBox="0 0 32 32"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="w-7 h-7"
+        className="w-8 h-8 md:w-9 md:h-9"
         aria-hidden="true"
       >
         <path
@@ -137,9 +138,25 @@ export default function BrandPhilosophySection() {
         </Reveal>
 
         {/* ───────────────────────────────────────────────
+            1-1. 브랜드 철학 시그니처 이미지 (16:9, 1280px, 테두리/오버레이 없음)
+           ─────────────────────────────────────────────── */}
+        <Reveal delayMs={120}>
+          <div className="mt-10 w-full max-w-[1280px] mx-auto rounded-2xl overflow-hidden">
+            <Image
+              src="/images/main/jamyeong-philosophy.webp"
+              alt="한옥 서재에서 시작된 금빛이 세상으로 퍼져 나가는 모습, 자명스쿨의 마음 인문학과 AI 교육 철학"
+              width={1672}
+              height={941}
+              sizes="(max-width: 1280px) 100vw, 1280px"
+              className="w-full h-auto aspect-video object-contain block rounded-2xl"
+            />
+          </div>
+        </Reveal>
+
+        {/* ───────────────────────────────────────────────
             2. 자명스쿨의 세 가지 철학 (PC: 오픈형 가로 3열 / 모바일: 세로 1열)
            ─────────────────────────────────────────────── */}
-        <div className="mt-20 md:mt-28">
+        <div className="mt-16 md:mt-20">
           <Reveal>
             <div className="text-center max-w-2xl mx-auto">
               <span className="block text-xs md:text-sm font-medium tracking-[0.22em] uppercase text-[#C7A97A]">
@@ -151,35 +168,40 @@ export default function BrandPhilosophySection() {
             </div>
           </Reveal>
 
-          <div className="mt-12 md:mt-16 grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-0 lg:divide-x lg:divide-[#C7A97A]/20">
+          <div className="mt-12 md:mt-16 grid grid-cols-1 lg:grid-cols-3 divide-y divide-[#C7A97A]/20 lg:divide-y-0 lg:divide-x">
             {CORE_PHILOSOPHIES.map((item, idx) => (
-              <Reveal key={item.number} delayMs={idx * 100}>
-                <article className="flex flex-col h-full lg:px-9 xl:px-12 lg:first:pl-0 lg:last:pr-0">
-                  {/* 상단 번호·아이콘·영문·한글 제목: 중앙 정렬로 높이·위치 통일 */}
-                  <div className="flex flex-col items-center text-center">
-                    <span className="text-xs font-mono tracking-[0.24em] text-[#C7A97A]">
-                      {item.number}
-                    </span>
+              <div
+                key={item.number}
+                className="py-10 first:pt-0 last:pb-0 lg:py-0 lg:px-7 xl:px-8"
+              >
+                <Reveal delayMs={idx * 100}>
+                  <article className="flex flex-col h-full">
+                    {/* 상단 번호·아이콘·영문·한글 제목: 중앙 정렬로 높이·위치 통일 */}
+                    <div className="flex flex-col items-center text-center">
+                      <span className="text-xs font-mono tracking-[0.24em] text-[#C7A97A]">
+                        {item.number}
+                      </span>
 
-                    <div className="mt-3.5">{item.icon}</div>
+                      <div className="mt-4">{item.icon}</div>
 
-                    <span className="mt-4 text-xs tracking-[0.2em] uppercase text-[#C7A97A] font-medium">
-                      {item.eyebrow}
-                    </span>
+                      <span className="mt-4 text-xs tracking-[0.2em] uppercase text-[#C7A97A] font-medium">
+                        {item.eyebrow}
+                      </span>
 
-                    <h4 className="mt-2.5 text-[22px] md:text-2xl font-bold tracking-tight text-[#FAF7F2] leading-[1.35] break-keep">
-                      {item.title}
-                    </h4>
-                  </div>
+                      <h4 className="mt-2.5 text-[22px] md:text-2xl font-bold tracking-tight text-[#FAF7F2] leading-[1.35] break-keep">
+                        {item.title}
+                      </h4>
+                    </div>
 
-                  {/* 본문: 편안한 가독성을 위한 좌측 정렬, 줄간격 1.8 */}
-                  <div className="mt-6 space-y-4 text-left text-[17px] leading-[1.8] text-[#D8C9AD] font-light break-keep">
-                    {item.paragraphs.map((paragraph, pIdx) => (
-                      <p key={pIdx}>{paragraph}</p>
-                    ))}
-                  </div>
-                </article>
-              </Reveal>
+                    {/* 본문: 편안한 가독성을 위한 좌측 정렬, 줄간격 1.8, 문단 간격 20~24px */}
+                    <div className="mt-7 space-y-5 md:space-y-6 text-left text-[17px] leading-[1.8] text-[#E4D7BE] font-normal break-keep">
+                      {item.paragraphs.map((paragraph, pIdx) => (
+                        <p key={pIdx}>{paragraph}</p>
+                      ))}
+                    </div>
+                  </article>
+                </Reveal>
+              </div>
             ))}
           </div>
         </div>
