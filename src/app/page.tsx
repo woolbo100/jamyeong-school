@@ -9,12 +9,14 @@ import Reveal from "@/components/Reveal";
 import CreativeGallery from "@/components/CreativeGallery";
 import SectionHeader from "@/components/SectionHeader";
 import PhilosophyGoldenBrush from "@/components/PhilosophyGoldenBrush";
+import BrandPhilosophySection from "@/components/BrandPhilosophySection";
 
 export default function Home() {
   return (
     <div className="min-h-screen w-full text-white">
       <main>
         <Hero />
+        <BrandPhilosophySection />
         <PhilosophyGoldenBrush />
         <Elements />
         <CommunityBanner />

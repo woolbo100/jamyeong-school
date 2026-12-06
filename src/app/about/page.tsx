@@ -676,7 +676,7 @@ export default function AboutPage() {
                 <div className="flex items-center justify-center gap-3 mb-4 sm:mb-5">
                   <span className="w-6 sm:w-8 h-px bg-antiqueGold/40" />
                   <span className="text-antiqueGold tracking-[0.3em] text-xs sm:text-sm font-bold uppercase">
-                    FROM MIND TO CREATION
+                    FROM MIND TO HEALING
                   </span>
                   <span className="w-6 sm:w-8 h-px bg-antiqueGold/40" />
                 </div>
@@ -684,7 +684,7 @@ export default function AboutPage() {
                   마음에서 시작된 창작,
                   <br />
                   <span className="bg-gradient-to-br from-[#E2D4BE] via-[#D6C6A8] to-[#B89B6A] bg-clip-text text-transparent">
-                    삶의 가치로 이어지다
+                    타인의 마음을 비추다
                   </span>
                 </h2>
               </div>
@@ -710,26 +710,28 @@ export default function AboutPage() {
             <Reveal delayMs={250}>
               <div className="max-w-[1100px] mx-auto mt-8 sm:mt-10 space-y-2.5 sm:space-y-3 text-center text-white/80 text-base md:text-lg leading-[1.7] font-light break-keep">
                 <p>
-                  나의 경험을 <strong className="text-antiqueGold font-semibold">한 권의 책</strong>으로 쓰고, 말로 표현하기 어려웠던 감정을 <strong className="text-antiqueGold font-semibold">그림</strong>으로 그리며, 원하는 미래를 <strong className="text-antiqueGold font-semibold">영상</strong>으로 시각화합니다.
+                  나의 경험을 <strong className="text-antiqueGold font-semibold">한 권의 책</strong>으로 쓰고, 말로 표현하기 어려웠던 감정을 <strong className="text-antiqueGold font-semibold">그림</strong>으로 그리며, 마음의 평온과 희망을 <strong className="text-antiqueGold font-semibold">음악과 영상</strong>에 담아냅니다.
                 </p>
                 <p>
-                  AI는 이 과정에서 단순한 기술을 넘어, <strong className="text-white font-semibold">내면의 이야기를 발견하고 표현하도록 돕는 창작의 도구</strong>가 됩니다.
+                  나를 이해하는 과정에서 얻은 깨달음은 <strong className="text-white font-semibold">타인의 마음을 이해하고 공감하는 힘</strong>이 됩니다.
                 </p>
                 <p>
-                  우리는 창작하면서 자신을 이해하고, 기술을 배우면서 <strong className="text-white font-semibold">새로운 가능성</strong>을 발견합니다.
+                  AI는 단순한 창작의 도구를 넘어, 보이지 않는 마음의 가치를 표현하고 누군가에게 <strong className="text-white font-semibold">위로와 용기, 새로운 가능성</strong>을 전하는 도구가 됩니다.
                 </p>
                 <p>
-                  그리고 그렇게 쌓인 경험과 통찰은 다른 사람과 나누는 지식이 되고, 누군가를 이끄는 교육이 되며, <strong className="text-antiqueGold font-semibold">새로운 일과 경제적 가치</strong>로 확장될 수 있습니다.
+                  나의 경험과 지혜가 누군가에게는 위로가 되는 그림책으로, 마음을 어루만지는 예술로, <strong className="text-antiqueGold font-semibold">삶의 방향을 발견하도록 돕는 교육과 코칭</strong>으로 이어집니다.
                 </p>
               </div>
             </Reveal>
 
-            {/* 4. 하단 브랜드 슬로건 (마지막 본문과 간격 24~32px, 32px 한 줄 배치) */}
+            {/* 4. 하단 브랜드 슬로건 (마지막 본문과 간격 24~32px) */}
             <Reveal delayMs={350}>
               <div className="mt-6 sm:mt-8 max-w-[1100px] mx-auto text-center">
-                <h3 className="text-2xl sm:text-3xl md:text-[32px] font-display font-bold leading-[1.4] tracking-tight break-keep">
+                <h3 className="text-xl sm:text-2xl md:text-[28px] font-display font-bold leading-[1.5] tracking-tight break-keep">
                   <span className="bg-gradient-to-br from-[#E2D4BE] via-[#D6C6A8] to-[#B89B6A] bg-clip-text text-transparent">
-                    자기발견에서 창조로, 창조에서 성장과 풍요로.
+                    나를 이해하는 지혜에서 타인을 치유하는 힘으로,
+                    <br />
+                    치유에서 가치 창조와 함께하는 풍요로.
                   </span>
                 </h3>
               </div>
@@ -784,7 +786,9 @@ export default function AboutPage() {
                   고객에게 전하는 약속
                 </span>
                 <p className="text-base sm:text-lg text-white/95 font-medium leading-[1.75] break-keep">
-                  나의 이야기를 발견하고, AI로 표현하며, 새로운 가능성을 만들다
+                  나를 이해하고, 타인의 마음을 어루만지며,
+                  <br className="hidden sm:inline" />{" "}
+                  AI로 세상에 새로운 가치를 창조하다.
                 </p>
               </div>
 
@@ -798,13 +802,13 @@ export default function AboutPage() {
                 {/* Pillar 1 */}
                 <div className="p-6 rounded-2xl border border-[#B89B6A]/20 bg-[#141211]/75 backdrop-blur-sm text-center space-y-2 hover:border-[#B89B6A]/40 hover:bg-[#181513]/90 transition-all duration-300">
                   <h4 className="text-lg sm:text-xl font-bold text-[#B89B6A] font-display">자기이해</h4>
-                  <p className="text-sm md:text-base text-antiqueGold/90 font-medium leading-[1.7]">마음공부·코칭</p>
+                  <p className="text-sm md:text-base text-antiqueGold/90 font-medium leading-[1.7]">마음공부·내면성장</p>
                 </div>
 
                 {/* Pillar 2 */}
                 <div className="p-6 rounded-2xl border border-[#B89B6A]/20 bg-[#141211]/75 backdrop-blur-sm text-center space-y-2 hover:border-[#B89B6A]/40 hover:bg-[#181513]/90 transition-all duration-300">
-                  <h4 className="text-lg sm:text-xl font-bold text-[#B89B6A] font-display">창작과 표현</h4>
-                  <p className="text-sm md:text-base text-antiqueGold/90 font-medium leading-[1.7]">책·아트·영상</p>
+                  <h4 className="text-lg sm:text-xl font-bold text-[#B89B6A] font-display">창작과 치유</h4>
+                  <p className="text-sm md:text-base text-antiqueGold/90 font-medium leading-[1.7]">감성창작·공감·코칭</p>
                 </div>
 
                 {/* Pillar 3 */}
@@ -1078,9 +1082,9 @@ export default function AboutPage() {
                 </h2>
                 <div className="w-20 h-1 bg-antiqueGold mx-auto rounded-full mb-8" />
                 <div className="text-base md:text-lg text-white/80 font-light leading-[1.75] max-w-3xl mx-auto break-keep space-y-1.5">
-                  <p>자명스쿨은 단순한 AI 기술 교육을 넘어,</p>
-                  <p>마음을 이해하고 그것을 콘텐츠로 표현하며</p>
-                  <p>삶의 성장과 새로운 가치로 연결하는 교육을 합니다.</p>
+                  <p>
+                    자명스쿨은 단순한 AI 기술 교육을 넘어, 나를 이해하는 것을 뿌리로 삼아 마음 인문학과 AI 기술을 결합하고, 타인의 마음을 어루만지며 세상에 이로운 가치를 창조하는 교육을 지향합니다.
+                  </p>
                 </div>
               </div>
             </Reveal>
@@ -1122,13 +1126,10 @@ export default function AboutPage() {
                     icon: <Palette className="w-11 h-11 sm:w-12 sm:h-12 text-[#B89B6A] stroke-[1.5] mx-auto" />,
                   },
                   {
-                    title: "각자의 속도와 방향",
+                    title: "타인의 마음을 비추는 치유",
                     desc: (
                       <>
-                        모두에게 같은 성공을<br className="hidden xl:inline" />{" "}
-                        요구하지 않습니다.<br className="hidden xl:inline" />{" "}
-                        자신만의 속도와 방향으로<br className="hidden xl:inline" />{" "}
-                        의미 있는 삶을 만들어갑니다.
+                        나로부터 시작된 치유와 성장은 타인의 마음을 이해하고 공감하는 힘으로 확장됩니다. 각자의 속도와 삶의 방향을 존중하며, 자신의 경험과 깨달음을 통해 타인에게 위로와 희망을 전하는 배움을 추구합니다.
                       </>
                     ),
                     icon: <Flower2 className="w-11 h-11 sm:w-12 sm:h-12 text-[#B89B6A] stroke-[1.5] mx-auto" />,
@@ -1137,10 +1138,7 @@ export default function AboutPage() {
                     title: "나의 빛이 세상의 가치로",
                     desc: (
                       <>
-                        내 안에서 발견한 가능성과<br className="hidden xl:inline" />{" "}
-                        지식, 경험, 창조성을 나누며<br className="hidden xl:inline" />{" "}
-                        자신과 타인의 삶에<br className="hidden xl:inline" />{" "}
-                        새로운 가치를 더합니다.
+                        자신의 경험과 지혜, 창조성을 세상에 이로운 콘텐츠와 교육 자산으로 나누며, 정신적 풍요와 경제적 풍요를 함께 이루어가는 삶을 지향합니다.
                       </>
                     ),
                     icon: <Sparkles className="w-11 h-11 sm:w-12 sm:h-12 text-[#B89B6A] stroke-[1.5] mx-auto" />,
@@ -1184,18 +1182,18 @@ export default function AboutPage() {
             <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
               {[
                 {
-                  title: "마음을 구조화하는 힘",
-                  desc: "추상적인 감정과 무의식을 구체적인 이야기의 틀로 정제합니다.",
+                  title: "마음을 이해하고 공감하는 힘",
+                  desc: "심리·명상·철학을 바탕으로 자신의 내면을 이해하고 타인의 마음을 깊이 바라보는 힘을 기릅니다.",
                   icon: <Brain className="w-12 h-12 text-[#B89B6A] drop-shadow-[0_0_12px_rgba(184,155,106,0.4)] mx-auto" strokeWidth={1.5} />,
                 },
                 {
-                  title: "감정을 콘텐츠로 바꾸는 힘",
-                  desc: "내면의 에너지를 AI라는 도구를 통해 세상에 없는 작품으로 창조합니다.",
+                  title: "내면의 가치를 창작으로 표현하는 힘",
+                  desc: "보이지 않는 감정과 경험, 지혜를 AI라는 도구를 통해 글과 그림, 음악과 영상으로 표현합니다.",
                   icon: <Palette className="w-12 h-12 text-[#B89B6A] drop-shadow-[0_0_12px_rgba(184,155,106,0.4)] mx-auto" strokeWidth={1.5} />,
                 },
                 {
-                  title: "AI로 표현하고 확장하는 힘",
-                  desc: "기술을 넘어 나만의 브랜드를 구축하고 영향력을 확장해 나갑니다.",
+                  title: "치유와 창작을 세상의 가치로 확장하는 힘",
+                  desc: "자신의 경험과 창조성을 콘텐츠, 교육, 코칭, 브랜드로 발전시켜 타인의 성장을 돕고 함께하는 풍요를 만들어갑니다.",
                   icon: <Rocket className="w-12 h-12 text-[#B89B6A] drop-shadow-[0_0_12px_rgba(184,155,106,0.4)] mx-auto" strokeWidth={1.5} />,
                 },
               ].map((item, idx) => (
@@ -1243,20 +1241,26 @@ export default function AboutPage() {
 
                 {/* 핵심 강조 문구: 24px */}
                 <p className="text-xl sm:text-2xl font-display font-bold text-white/95 leading-[1.4] mb-6">
-                  마음을 이해하고, AI로 표현하며,
+                  나를 이해하고, 타인의 마음을 어루만지며,
                   <br className="hidden sm:inline" />{" "}
-                  삶을 창작하는 배움의 방식
+                  AI로 세상에 가치를 전하는 새로운 배움의 방식
                 </p>
 
                 {/* 은은한 골드 구분선 */}
                 <div className="w-16 h-px bg-antiqueGold/30 mx-auto mb-6 sm:mb-8" />
 
                 {/* 설명 문구: 18px, 줄간격 1.75, 최대 너비 1100px */}
-                <p className="max-w-[1100px] mx-auto text-base md:text-lg text-white/80 font-light leading-[1.75] break-keep">
-                  디지털마인드코칭은 자기이해와 마음공부를 바탕으로 AI 및 디지털 창작 도구를 활용하여 자신의 감정, 생각, 재능과 가능성을
-                  <br className="hidden sm:inline" />{" "}
-                  구체적인 결과물로 표현하고, 이를 자기성장과 삶의 실천으로 연결하는 교육 및 코칭 방법입니다.
-                </p>
+                <div className="max-w-[1100px] mx-auto space-y-3 text-base md:text-lg text-white/80 font-light leading-[1.75] break-keep">
+                  <p>
+                    디지털마인드코칭은 자기이해와 마음공부를 뿌리로 삼아 심리·명상·철학과 AI 및 디지털 창작 기술을 결합하는 교육 및 코칭 방법입니다.
+                  </p>
+                  <p>
+                    자신의 감정과 생각, 경험과 가능성을 구체적인 창작물로 표현하고, 그 과정에서 얻은 지혜를 타인의 마음 돌봄과 성장, 삶의 가치 창조로 확장합니다.
+                  </p>
+                  <p className="text-antiqueGold/95 font-normal pt-1">
+                    자명스쿨은 이러한 마음 인문학과 디지털 기술의 융합을 통해 새로운 시대에 필요한 디지털 마인드 코치를 양성하는 교육기관으로 나아가고자 합니다.
+                  </p>
+                </div>
               </div>
             </Reveal>
           </div>
@@ -2258,7 +2262,7 @@ export default function AboutPage() {
                   실질적인 창작 역량을 기르는 과정입니다.
                 </p>
                 <p className="text-white/85 font-normal">
-                  자기이해와 창작에서 출발하여 자신의 관심과 목적에 따라 전문 강사, 창작자, 지식창업가, 디지털마인드코치로 성장할 수 있는 교육 방향을 추구합니다.
+                  자기이해와 마음 치유에서 출발해, 마음 인문학과 AI를 결합하여 타인의 마음을 돌보고 세상에 가치를 전하는 전문 강사, 창작자, 나아가 미래 시대를 이끌어갈 디지털 마인드 코치를 양성하는 장기적 교육 비전을 지향합니다.
                 </p>
                 <p className="text-antiqueGold text-sm md:text-base pt-2 font-medium">
                   한국디지털마인드코칭협회 공식 인증 커리큘럼 기반 5개 전문 자격과정
