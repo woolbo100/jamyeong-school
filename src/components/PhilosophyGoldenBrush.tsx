@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect, useRef, useState, useSyncExternalStore } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Pause, Play, RotateCcw } from "lucide-react";
 import SectionHeader from "@/components/SectionHeader";
@@ -8,26 +8,6 @@ import {
   PHILOSOPHY_ESSENCES,
   PHILOSOPHY_ESSENCES_META,
 } from "@/data/philosophyEssencesData";
-
-function subscribeReducedMotion(callback: () => void): () => void {
-  if (typeof window === "undefined" || !window.matchMedia) return () => {};
-  const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-  mq.addEventListener("change", callback);
-  return () => mq.removeEventListener("change", callback);
-}
-
-function getReducedMotionSnapshot(): boolean {
-  if (typeof window === "undefined" || !window.matchMedia) return false;
-  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-}
-
-function usePrefersReducedMotion(): boolean {
-  return useSyncExternalStore(
-    subscribeReducedMotion,
-    getReducedMotionSnapshot,
-    () => false
-  );
-}
 
 /** Smoothstep 보간 함수 (영상 재생 시간에 맞춰 문구를 부드럽게 등장시킴) */
 function smoothProgress(sec: number, start: number, end: number): number {
@@ -47,7 +27,6 @@ function smoothProgress(sec: number, start: number, end: number): number {
 export default function PhilosophyGoldenBrush() {
   const sectionRef = useRef<HTMLElement | null>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const reducedMotion = usePrefersReducedMotion();
 
   const [isInView, setIsInView] = useState<boolean | null>(null);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -74,7 +53,7 @@ export default function PhilosophyGoldenBrush() {
   // 화면 내 진입 시 자동 재생, 화면 밖 이탈 시 일시정지 (실패해도 <video>를 제거하지 않음)
   useEffect(() => {
     const video = videoRef.current;
-    if (!video || reducedMotion || useStaticFallback || isInView === null) return;
+    if (!video || useStaticFallback || isInView === null) return;
 
     if (isInView) {
       video.playbackRate = 1.0;
@@ -96,12 +75,12 @@ export default function PhilosophyGoldenBrush() {
     } else {
       video.pause();
     }
-  }, [isInView, reducedMotion, useStaticFallback]);
+  }, [isInView, useStaticFallback]);
 
   // video.currentTime과 텍스트 등장 동기화 (단조 증가로 한 번 등장한 문구는 반복 재생 중에도 유지)
   useEffect(() => {
     const video = videoRef.current;
-    if (!video || reducedMotion || useStaticFallback) return;
+    if (!video || useStaticFallback) return;
 
     let rafId = 0;
 
@@ -143,7 +122,7 @@ export default function PhilosophyGoldenBrush() {
       video.removeEventListener("pause", onPause);
       video.removeEventListener("timeupdate", onTimeUpdate);
     };
-  }, [reducedMotion, useStaticFallback]);
+  }, [useStaticFallback]);
 
   const handleTogglePlay = () => {
     const video = videoRef.current;
@@ -180,7 +159,7 @@ export default function PhilosophyGoldenBrush() {
       });
   };
 
-  const showAllText = reducedMotion || useStaticFallback || autoplayBlocked;
+  const showAllText = useStaticFallback || autoplayBlocked;
   const effectiveSec = showAllText ? 15 : highWaterSec;
 
   const signatureProgress = showAllText
@@ -209,7 +188,7 @@ export default function PhilosophyGoldenBrush() {
 
         {/* 2. 신규 오원소 금빛 순환 모션그래픽 (1280x426 원본 비율, rounded-2xl, 테두리·그림자·오버레이 없음) */}
         <div className="relative w-full aspect-[1280/426] rounded-2xl overflow-hidden">
-          {reducedMotion || useStaticFallback ? (
+          {useStaticFallback ? (
             <Image
               src={PHILOSOPHY_ESSENCES_META.posterSrc}
               alt="흙, 불, 공기, 물, 에테르 자명스쿨 오원소 금빛 순환 모션그래픽"
@@ -243,7 +222,7 @@ export default function PhilosophyGoldenBrush() {
         </div>
 
         {/* 접근 가능한 재생 / 일시정지 / 처음부터 다시보기 컨트롤 */}
-        {!reducedMotion && !useStaticFallback && (
+        {!useStaticFallback && (
           <div className="mt-2.5 flex justify-end gap-2">
             <button
               type="button"
