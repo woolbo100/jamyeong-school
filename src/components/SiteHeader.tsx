@@ -133,7 +133,7 @@ export default function SiteHeader() {
           />
         </Link>
         <Link className={getMenuClass('/ebooks')} href="/ebooks">
-          전자책
+          자명서재
         </Link>
         <Link className={getMenuClass('/resources')} href="/resources">
           자명자료실
@@ -262,7 +262,7 @@ export default function SiteHeader() {
               }`}
             href="/ebooks"
           >
-            전자책
+            자명서재
           </Link>
           <Link
             className={`py-2 border-b ${isLightSticky

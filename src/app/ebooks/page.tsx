@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import { BookOpen, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "전자책 | 자명스쿨",
-  description: "AI를 활용한 창작과 지식창업, 새로운 수익화의 가능성을 담은 자명스쿨의 실전 전자책을 만나보세요.",
+  title: "자명서재 | 자명스쿨",
+  description: "나를 이해하고 새로운 가능성을 발견하며, 배움과 창작을 삶의 가치로 이어가는 지식의 공간. 전자책부터 실전 강의, 창작 도구와 디지털 자산까지 자명스쿨 자명서재에서 만나보세요.",
 };
 
 export interface EbookItem {
@@ -57,24 +57,33 @@ export default function EbooksPage() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#C6A66B]/10 border border-[#C6A66B]/25 mb-6">
               <span className="w-1.5 h-1.5 rounded-full bg-[#C6A66B]" />
               <span className="text-[11px] md:text-xs font-semibold tracking-[0.25em] text-[#8E6D38] uppercase">
-                JAMYEONG EBOOKS
+                JAMYEONG LIBRARY
               </span>
             </div>
 
             {/* 메인 제목 */}
             <h1 className="text-3xl md:text-5xl font-bold tracking-tight text-[#2E2723] mb-4 leading-tight break-keep">
-              전자책
+              자명서재
             </h1>
 
-            {/* 서브 카피 */}
-            <p className="text-base md:text-xl font-medium text-[#4A3F35] max-w-2xl mx-auto mb-3 leading-relaxed break-keep">
-              나의 가능성을 새로운 지식과 가치로.
+            {/* 핵심 슬로건 */}
+            <p className="text-base md:text-xl font-semibold text-[#8E6D38] max-w-2xl mx-auto mb-5 leading-relaxed break-keep">
+              배움은 지혜로, 지혜는 삶의 가치로.
             </p>
 
             {/* 설명 문구 */}
-            <p className="text-sm md:text-base text-[#7C6656] max-w-2xl mx-auto leading-relaxed break-keep">
-              AI를 활용한 창작과 지식창업, 새로운 수익화의 가능성을 담은 자명스쿨의 실전 전자책을 만나보세요.
-            </p>
+            <div className="max-w-2xl mx-auto space-y-3 text-sm md:text-base text-[#5C4C40] leading-relaxed break-keep">
+              <p>
+                나를 이해하고 새로운 가능성을 발견하며,
+                <br className="hidden sm:inline" />{" "}
+                배움과 창작을 삶의 가치로 이어가는 지식의 공간.
+              </p>
+              <p>
+                전자책부터 실전 강의, 창작 도구와 디지털 자산까지,
+                <br className="hidden sm:inline" />{" "}
+                당신의 성장과 가치 창조를 위한 지식 콘텐츠를 만나보세요.
+              </p>
+            </div>
           </div>
         </div>
       </section>
