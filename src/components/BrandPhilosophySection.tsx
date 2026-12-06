@@ -102,7 +102,7 @@ export default function BrandPhilosophySection() {
   return (
     <section
       aria-labelledby="brand-philosophy-heading"
-      className="relative w-full bg-gradient-to-b from-[#0C0C0C] via-[#13100D]/90 to-[#0C0C0C] border-y border-[#C7A97A]/10 py-20 md:py-28 lg:py-32 overflow-x-clip"
+      className="relative w-full py-20 md:py-28 lg:py-32 overflow-x-clip"
     >
       <div className="max-w-7xl mx-auto px-4 lg:px-8">
         {/* ───────────────────────────────────────────────

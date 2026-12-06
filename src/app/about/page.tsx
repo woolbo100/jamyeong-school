@@ -1044,12 +1044,17 @@ export default function AboutPage() {
 
           {/* Description Below Diagram: 골드 강조 문구 32px 한 줄 배치 (다이어그램과 간격 32~40px) */}
           <Reveal delayMs={250}>
-            <div className="mt-8 sm:mt-10 max-w-[1280px] mx-auto text-center break-keep">
+            <div className="mt-8 sm:mt-10 max-w-[1280px] mx-auto text-center break-keep space-y-2.5 sm:space-y-3">
               <h3 className="text-2xl sm:text-3xl md:text-[32px] font-display font-bold leading-[1.4] tracking-tight">
                 <span className="bg-gradient-to-r from-[#E2D4BE] via-[#D6C6A8] to-[#B89B6A] bg-clip-text text-transparent">
                   나를 알아가기 위해 창작하고, 창작하면서 다시 나를 발견합니다.
                 </span>
               </h3>
+              <p className="text-2xl sm:text-3xl md:text-[32px] font-display font-bold leading-[1.4] tracking-tight">
+                <span className="bg-gradient-to-r from-[#E2D4BE] via-[#D6C6A8] to-[#B89B6A] bg-clip-text text-transparent">
+                  내 안의 빛으로 타인의 마음을 밝히고 세상을 비춥니다.
+                </span>
+              </p>
             </div>
           </Reveal>
         </div>
@@ -1083,7 +1088,11 @@ export default function AboutPage() {
                 <div className="w-20 h-1 bg-antiqueGold mx-auto rounded-full mb-8" />
                 <div className="text-base md:text-lg text-white/80 font-light leading-[1.75] max-w-3xl mx-auto break-keep space-y-1.5">
                   <p>
-                    자명스쿨은 단순한 AI 기술 교육을 넘어, 나를 이해하는 것을 뿌리로 삼아 마음 인문학과 AI 기술을 결합하고, 타인의 마음을 어루만지며 세상에 이로운 가치를 창조하는 교육을 지향합니다.
+                    자명스쿨은 단순한 AI 기술 교육을 넘어, 나를 이해하는 것을 뿌리로 삼아
+                    <br className="hidden md:inline" />{" "}
+                    마음 인문학과 AI 기술을 결합하고, 타인의 마음을 어루만지며
+                    <br className="hidden md:inline" />{" "}
+                    세상에 이로운 가치를 창조하는 교육을 지향합니다.
                   </p>
                 </div>
               </div>
@@ -1099,15 +1108,16 @@ export default function AboutPage() {
                 </div>
               </Reveal>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-5">
                 {[
                   {
                     title: "스스로 밝아지는 배움",
                     desc: (
                       <>
-                        내 안의 가능성을 발견하고<br className="hidden xl:inline" />{" "}
-                        스스로 삶의 방향을 선택하며<br className="hidden xl:inline" />{" "}
-                        자신만의 답을 찾아가는<br className="hidden xl:inline" />{" "}
+                        내 안의 깊은 가능성을 발견하고<br className="hidden lg:inline" />{" "}
+                        흔들림 없이 삶의 방향을 선택하며<br className="hidden lg:inline" />{" "}
+                        외부의 기준이 아닌 나만의 답을<br className="hidden lg:inline" />{" "}
+                        스스로 찾아가는 주체적인<br className="hidden lg:inline" />{" "}
                         배움을 추구합니다.
                       </>
                     ),
@@ -1117,10 +1127,11 @@ export default function AboutPage() {
                     title: "창작은 마음의 언어",
                     desc: (
                       <>
-                        자신을 이해하기 위해 창작하고<br className="hidden xl:inline" />{" "}
-                        마음을 자유롭게 표현하며<br className="hidden xl:inline" />{" "}
-                        창작하는 과정 속에서<br className="hidden xl:inline" />{" "}
-                        다시 자신을 발견합니다.
+                        온전히 자신을 이해하기 위해 창작하고<br className="hidden lg:inline" />{" "}
+                        보이지 않는 마음을 자유롭게 표현하며<br className="hidden lg:inline" />{" "}
+                        AI와 예술로 내면을 그려내는<br className="hidden lg:inline" />{" "}
+                        창작의 과정 속에서<br className="hidden lg:inline" />{" "}
+                        진정한 자신을 발견합니다.
                       </>
                     ),
                     icon: <Palette className="w-11 h-11 sm:w-12 sm:h-12 text-[#B89B6A] stroke-[1.5] mx-auto" />,
@@ -1129,7 +1140,11 @@ export default function AboutPage() {
                     title: "타인의 마음을 비추는 치유",
                     desc: (
                       <>
-                        나로부터 시작된 치유와 성장은 타인의 마음을 이해하고 공감하는 힘으로 확장됩니다. 각자의 속도와 삶의 방향을 존중하며, 자신의 경험과 깨달음을 통해 타인에게 위로와 희망을 전하는 배움을 추구합니다.
+                        나로부터 시작된 치유와 성장은<br className="hidden lg:inline" />{" "}
+                        타인의 마음을 어루만지는 힘으로 확장됩니다.<br className="hidden lg:inline" />{" "}
+                        각자의 속도와 삶의 방향을 존중하며,<br className="hidden lg:inline" />{" "}
+                        나의 경험과 깨달음으로<br className="hidden lg:inline" />{" "}
+                        위로와 희망을 전합니다.
                       </>
                     ),
                     icon: <Flower2 className="w-11 h-11 sm:w-12 sm:h-12 text-[#B89B6A] stroke-[1.5] mx-auto" />,
@@ -1138,14 +1153,18 @@ export default function AboutPage() {
                     title: "나의 빛이 세상의 가치로",
                     desc: (
                       <>
-                        자신의 경험과 지혜, 창조성을 세상에 이로운 콘텐츠와 교육 자산으로 나누며, 정신적 풍요와 경제적 풍요를 함께 이루어가는 삶을 지향합니다.
+                        자신의 경험과 지혜, 창조성을<br className="hidden lg:inline" />{" "}
+                        세상에 이로운 콘텐츠와 교육 자산으로 나누며,<br className="hidden lg:inline" />{" "}
+                        내면의 깊은 정신적 풍요와<br className="hidden lg:inline" />{" "}
+                        지속 가능한 경제적 풍요를 함께<br className="hidden lg:inline" />{" "}
+                        이루어가는 삶을 지향합니다.
                       </>
                     ),
                     icon: <Sparkles className="w-11 h-11 sm:w-12 sm:h-12 text-[#B89B6A] stroke-[1.5] mx-auto" />,
                   },
                 ].map((item, idx) => (
                   <Reveal key={idx} delayMs={idx * 100}>
-                    <div className="h-full p-7 sm:p-8 rounded-[2rem] border border-[#B89B6A]/20 bg-[#141211]/60 backdrop-blur-sm hover:border-[#B89B6A]/50 hover:bg-[#141211]/80 hover:-translate-y-1 hover:scale-[1.01] transition-all duration-300 text-center flex flex-col justify-start break-keep group">
+                    <div className="h-full px-6 sm:px-7 lg:px-4 xl:px-5 py-7 sm:py-8 rounded-[2rem] border border-[#B89B6A]/20 bg-[#141211]/60 backdrop-blur-sm hover:border-[#B89B6A]/50 hover:bg-[#141211]/80 hover:-translate-y-1 hover:scale-[1.01] transition-all duration-300 text-center flex flex-col justify-start break-keep group">
                       <div>
                         {/* 상단 아이콘 (높이 및 위치 통일) */}
                         <div className="mb-6 transition-transform duration-300 group-hover:scale-105 flex items-center justify-center min-h-[48px]">
@@ -1179,34 +1198,52 @@ export default function AboutPage() {
             </div>
 
             {/* 세 가지 교육 철학 카드 (최대 1280px, 균등 배열) */}
-            <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
               {[
                 {
                   title: "마음을 이해하고 공감하는 힘",
-                  desc: "심리·명상·철학을 바탕으로 자신의 내면을 이해하고 타인의 마음을 깊이 바라보는 힘을 기릅니다.",
+                  desc: (
+                    <>
+                      심리·명상·철학을 바탕으로 자신의 내면을<br className="hidden xl:inline" />{" "}
+                      깊이 이해하고 타인의 마음을<br className="hidden xl:inline" />{" "}
+                      따뜻하게 바라보는 힘을 기릅니다.
+                    </>
+                  ),
                   icon: <Brain className="w-12 h-12 text-[#B89B6A] drop-shadow-[0_0_12px_rgba(184,155,106,0.4)] mx-auto" strokeWidth={1.5} />,
                 },
                 {
                   title: "내면의 가치를 창작으로 표현하는 힘",
-                  desc: "보이지 않는 감정과 경험, 지혜를 AI라는 도구를 통해 글과 그림, 음악과 영상으로 표현합니다.",
+                  desc: (
+                    <>
+                      보이지 않는 감정과 경험, 지혜를<br className="hidden xl:inline" />{" "}
+                      AI라는 도구를 통해 글과 그림,<br className="hidden xl:inline" />{" "}
+                      음악과 영상으로 자유롭게 표현합니다.
+                    </>
+                  ),
                   icon: <Palette className="w-12 h-12 text-[#B89B6A] drop-shadow-[0_0_12px_rgba(184,155,106,0.4)] mx-auto" strokeWidth={1.5} />,
                 },
                 {
-                  title: "치유와 창작을 세상의 가치로 확장하는 힘",
-                  desc: "자신의 경험과 창조성을 콘텐츠, 교육, 코칭, 브랜드로 발전시켜 타인의 성장을 돕고 함께하는 풍요를 만들어갑니다.",
+                  title: "치유와 창작을 세상의 가치로 나누는 힘",
+                  desc: (
+                    <>
+                      자신의 경험과 창조성을 콘텐츠, 교육,<br className="hidden xl:inline" />{" "}
+                      코칭, 브랜드로 발전시켜 타인의 성장을 돕고<br className="hidden xl:inline" />{" "}
+                      함께하는 풍요를 만들어갑니다.
+                    </>
+                  ),
                   icon: <Rocket className="w-12 h-12 text-[#B89B6A] drop-shadow-[0_0_12px_rgba(184,155,106,0.4)] mx-auto" strokeWidth={1.5} />,
                 },
               ].map((item, idx) => (
                 <Reveal key={idx} delayMs={idx * 150}>
-                  <div className="h-full p-8 sm:p-10 rounded-[2rem] border border-white/10 bg-white/[0.03] backdrop-blur-sm hover:border-antiqueGold/40 hover:-translate-y-1 hover:scale-[1.01] hover:bg-white/[0.05] hover:shadow-[0_20px_40px_rgba(184,155,106,0.1)] transition-all duration-500 text-center group flex flex-col justify-between break-keep">
+                  <div className="h-full px-6 sm:px-8 lg:px-3.5 xl:px-4 py-8 sm:py-10 rounded-[2rem] border border-white/10 bg-white/[0.03] backdrop-blur-sm hover:border-antiqueGold/40 hover:-translate-y-1 hover:scale-[1.01] hover:bg-white/[0.05] hover:shadow-[0_20px_40px_rgba(184,155,106,0.1)] transition-all duration-500 text-center group flex flex-col justify-between break-keep">
                     <div>
                       <div className="mb-6 group-hover:scale-110 group-hover:drop-shadow-[0_0_20px_rgba(184,155,106,0.6)] transition-all duration-500">
                         {item.icon}
                       </div>
-                      <h3 className="text-lg sm:text-xl font-bold mb-3 text-[#B89B6A] transition-colors duration-300">
+                      <h3 className="text-lg sm:text-xl font-bold mb-3 text-[#B89B6A] transition-colors duration-300 lg:whitespace-nowrap">
                         {item.title}
                       </h3>
-                      <p className="text-sm md:text-base text-white/70 leading-[1.7]">
+                      <p className="text-sm md:text-base text-white/70 leading-[1.7] max-w-[330px] mx-auto">
                         {item.desc}
                       </p>
                     </div>
@@ -1249,17 +1286,37 @@ export default function AboutPage() {
                 {/* 은은한 골드 구분선 */}
                 <div className="w-16 h-px bg-antiqueGold/30 mx-auto mb-6 sm:mb-8" />
 
-                {/* 설명 문구: 18px, 줄간격 1.75, 최대 너비 1100px */}
-                <div className="max-w-[1100px] mx-auto space-y-3 text-base md:text-lg text-white/80 font-light leading-[1.75] break-keep">
+                {/* 설명 문구: 최대 너비 800px, 18px, 줄간격 1.85, 문단 간격 24px */}
+                <div className="max-w-[800px] mx-auto space-y-6 text-base md:text-lg text-white/80 font-light leading-[1.85] break-keep">
                   <p>
-                    디지털마인드코칭은 자기이해와 마음공부를 뿌리로 삼아 심리·명상·철학과 AI 및 디지털 창작 기술을 결합하는 교육 및 코칭 방법입니다.
+                    디지털마인드코칭은 자기이해와 마음공부를 뿌리로 삼아
+                    <br className="hidden md:inline" />{" "}
+                    심리·명상·철학과 AI 및 디지털 창작 기술을 결합하는
+                    <br className="hidden md:inline" />{" "}
+                    교육 및 코칭 방법입니다.
                   </p>
                   <p>
-                    자신의 감정과 생각, 경험과 가능성을 구체적인 창작물로 표현하고, 그 과정에서 얻은 지혜를 타인의 마음 돌봄과 성장, 삶의 가치 창조로 확장합니다.
+                    자신의 감정과 생각, 경험과 가능성을 구체적인 창작물로 표현하고,
+                    <br className="hidden md:inline" />{" "}
+                    그 과정에서 얻은 지혜를 타인의 마음 돌봄과 성장,
+                    <br className="hidden md:inline" />{" "}
+                    삶의 가치 창조로 확장합니다.
                   </p>
-                  <p className="text-antiqueGold/95 font-normal pt-1">
-                    자명스쿨은 이러한 마음 인문학과 디지털 기술의 융합을 통해 새로운 시대에 필요한 디지털 마인드 코치를 양성하는 교육기관으로 나아가고자 합니다.
-                  </p>
+                </div>
+
+                {/* 하단 비전 영역 */}
+                <div className="max-w-[800px] mx-auto mt-9 sm:mt-10">
+                  <div className="w-11 h-px bg-[#B89B6A]/45 mx-auto" />
+                  <span className="mt-5 block text-xs tracking-[0.26em] uppercase text-[#B89B6A] font-bold">
+                    OUR VISION
+                  </span>
+                  <div className="mt-4 space-y-1.5 text-base md:text-lg text-white/80 font-light leading-[1.85] break-keep">
+                    <p>자명스쿨은 이러한 마음 인문학과 디지털 기술의 융합을 통해</p>
+                    <p className="text-[20px] sm:text-[22px] md:text-2xl font-display font-bold text-[#D6C6A8] leading-[1.45] py-0.5">
+                      새로운 시대에 필요한 디지털 마인드 코치를 양성하는
+                    </p>
+                    <p>교육기관으로 나아가고자 합니다.</p>
+                  </div>
                 </div>
               </div>
             </Reveal>
@@ -2046,15 +2103,15 @@ export default function AboutPage() {
             <ArrowDown className="w-6 h-6 animate-pulse" />
           </div>
 
-          {/* 통합 카드: 성장 방향 A·B 및 브랜드 철학 (최대 1280px 전폭 카드, 3단 선 작업 구조화) */}
+          {/* 통합 카드: 성장 방향 A·B·C 및 브랜드 철학 (최대 1280px 전폭 카드, 3단 선 작업 구조화) */}
           <Reveal delayMs={300}>
-            <div className="w-full max-w-[1280px] mx-auto pt-10 sm:pt-14 pb-12 sm:pb-16 px-6 sm:px-12 md:px-16 rounded-3xl bg-[#141211]/90 backdrop-blur-sm border border-[#B89B6A]/30 shadow-[0_15px_40px_rgba(0,0,0,0.4)]">
+            <div className="w-full max-w-[1280px] mx-auto pt-10 sm:pt-14 pb-12 sm:pb-16 px-6 sm:px-10 lg:px-10 rounded-3xl bg-[#141211]/90 backdrop-blur-sm border border-[#B89B6A]/30 shadow-[0_15px_40px_rgba(0,0,0,0.4)]">
               {/* 1. 상단: 라벨 + 메인 제목 */}
               <div className="text-center space-y-3">
                 <div className="flex items-center justify-center gap-3 mb-2">
                   <span className="w-5 h-px bg-antiqueGold/40" />
                   <span className="text-antiqueGold tracking-[0.3em] text-xs sm:text-sm font-bold uppercase">
-                    TWO PATHS OF GROWTH
+                    THREE PATHS OF GROWTH
                   </span>
                   <span className="w-5 h-px bg-antiqueGold/40" />
                 </div>
@@ -2066,16 +2123,16 @@ export default function AboutPage() {
               {/* 1-1. 메인 제목 아래 가로선 (중앙 기준 약 74% 너비, 여백: 상 28~32px / 하 36~40px) */}
               <div className="w-[74%] max-w-[840px] mx-auto h-px bg-gradient-to-r from-transparent via-[#B89B6A]/35 to-transparent mt-7 sm:mt-8 mb-9 sm:mb-10" />
 
-              {/* 2. 중단: 성장 방향 A / 성장 방향 B (좌우 컬럼 간격 56~72px) */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-14 lg:gap-16 relative text-left items-center">
-                {/* 성장 방향 A (왼쪽) */}
-                <div className="space-y-3.5 pr-0 md:pr-2">
+              {/* 2. 중단: 성장 방향 A / B / C (균등 3열 레이아웃, 얇은 세로 구분선 2개) */}
+              <div className="grid grid-cols-1 lg:grid-cols-3 gap-0 relative text-left items-start">
+                {/* 성장 방향 A */}
+                <div className="space-y-3.5 lg:pr-6 xl:pr-8">
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-antiqueGold/10 border border-[#B89B6A]/25 text-antiqueGold text-xs font-medium">
                     <span>성장 방향 A</span>
                     <span>·</span>
                     <span>자기실현</span>
                   </div>
-                  <h4 className="text-xl sm:text-2xl font-display font-bold text-antiqueGold leading-snug break-keep">
+                  <h4 className="text-xl sm:text-[22px] font-display font-bold text-antiqueGold leading-snug break-keep lg:whitespace-nowrap">
                     내면의 성장과 창작의 기쁨
                   </h4>
                   <p className="text-base md:text-lg text-white/80 font-light leading-[1.7] break-keep">
@@ -2083,29 +2140,50 @@ export default function AboutPage() {
                   </p>
                 </div>
 
-                {/* PC 환경 세로 구분선 (높이 160px, 은은한 샴페인 골드) */}
-                <div className="hidden md:block absolute left-1/2 top-1/2 -translate-y-1/2 -translate-x-1/2 w-px h-[160px] bg-gradient-to-b from-transparent via-[#B89B6A]/35 to-transparent pointer-events-none" />
+                {/* PC 환경 첫 번째 세로 구분선 */}
+                <div className="hidden lg:block absolute left-1/3 top-1/2 -translate-y-1/2 -translate-x-1/2 w-px h-[160px] bg-gradient-to-b from-transparent via-[#B89B6A]/35 to-transparent pointer-events-none" />
 
-                {/* 모바일 환경 가로 구분선 (세로로 쌓일 때 A와 B 사이) */}
-                <div className="block md:hidden w-full h-px bg-gradient-to-r from-transparent via-[#B89B6A]/30 to-transparent my-2" />
+                {/* 모바일/태블릿 가로 구분선 (A와 B 사이) */}
+                <div className="block lg:hidden w-full h-px bg-gradient-to-r from-transparent via-[#B89B6A]/30 to-transparent my-7" />
 
-                {/* 성장 방향 B (오른쪽) */}
-                <div className="space-y-3.5 pl-0 md:pl-2">
+                {/* 성장 방향 B */}
+                <div className="space-y-3.5 lg:px-6 xl:px-8">
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-antiqueGold/10 border border-[#B89B6A]/25 text-antiqueGold text-xs font-medium">
                     <span>성장 방향 B</span>
                     <span>·</span>
                     <span>가치 창출</span>
                   </div>
-                  <h4 className="text-xl sm:text-2xl font-display font-bold text-antiqueGold leading-snug break-keep">
+                  <h4 className="text-xl sm:text-[22px] font-display font-bold text-antiqueGold leading-snug break-keep lg:whitespace-nowrap">
                     전문성과 지식 자산화
                   </h4>
                   <p className="text-base md:text-lg text-white/80 font-light leading-[1.7] break-keep">
                     축적된 경험과 재능을 책·콘텐츠·퍼스널 브랜드로 발전시키고, 교육 및 코칭 전문가로서 새로운 기회와 가치를 만듭니다.
                   </p>
                 </div>
+
+                {/* PC 환경 두 번째 세로 구분선 */}
+                <div className="hidden lg:block absolute left-2/3 top-1/2 -translate-y-1/2 -translate-x-1/2 w-px h-[160px] bg-gradient-to-b from-transparent via-[#B89B6A]/35 to-transparent pointer-events-none" />
+
+                {/* 모바일/태블릿 가로 구분선 (B와 C 사이) */}
+                <div className="block lg:hidden w-full h-px bg-gradient-to-r from-transparent via-[#B89B6A]/30 to-transparent my-7" />
+
+                {/* 성장 방향 C */}
+                <div className="space-y-3.5 lg:pl-6 xl:pl-8">
+                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-antiqueGold/10 border border-[#B89B6A]/25 text-antiqueGold text-xs font-medium">
+                    <span>성장 방향 C</span>
+                    <span>·</span>
+                    <span>가치 나눔</span>
+                  </div>
+                  <h4 className="text-xl sm:text-[22px] font-display font-bold text-antiqueGold leading-snug break-keep lg:whitespace-nowrap">
+                    타인의 치유와 세상의 가치
+                  </h4>
+                  <p className="text-base md:text-lg text-white/80 font-light leading-[1.7] break-keep">
+                    자신의 경험과 지혜, 창조를 통해 타인의 마음을 어루만지고, 세상에 이로운 가치를 전하며 함께 성장하는 삶을 실현합니다.
+                  </p>
+                </div>
               </div>
 
-              {/* 3-1. 통합 메시지 위 가로선 (상단 제목 아래 선과 동일한 74% 길이, A/B 아래 여백 44px, 선 아래 여백 32px) */}
+              {/* 3-1. 통합 메시지 위 가로선 (상단 제목 아래 선과 동일한 74% 길이, 여백 통일) */}
               <div className="w-[74%] max-w-[840px] mx-auto h-px bg-gradient-to-r from-transparent via-[#B89B6A]/35 to-transparent mt-11 sm:mt-12 mb-8 sm:mb-9" />
 
               {/* 3. 하단: 통합 메시지 + 보조 설명 문장 */}
@@ -2114,7 +2192,7 @@ export default function AboutPage() {
                   <span className="bg-gradient-to-r from-[#E2D4BE] via-[#D6C6A8] to-[#B89B6A] bg-clip-text text-transparent">
                     자기이해에서 시작하여, 창작을 통해 가능성을 발견하고,
                     <br className="hidden sm:inline" />{" "}
-                    자신만의 삶과 가치로 확장합니다.
+                    나의 빛으로 타인의 마음과 세상을 비춥니다.
                   </span>
                 </p>
                 <div className="space-y-2 text-base md:text-lg text-white/80 font-light leading-[1.7]">
@@ -2122,8 +2200,10 @@ export default function AboutPage() {
                     자명스쿨은 모든 사람에게 획일적인 창업이나 수익을 요구하지 않습니다.
                   </p>
                   <p>
-                    자신의 목적에 따라 창작과 자기성장에 집중하거나, 이를 사회적·경제적 가치로 확장해 나가는
-                    <br className="hidden sm:inline" />{" "}
+                    자신의 목적에 따라 내면의 성장과 창작에 집중하거나,
+                    <br className="hidden md:inline" />{" "}
+                    전문성을 키워 새로운 가치를 창조하고 타인과 세상에 나누는
+                    <br className="hidden md:inline" />{" "}
                     모든 여정을 존중하고 함께합니다.
                   </p>
                 </div>
@@ -2643,17 +2723,18 @@ export default function AboutPage() {
                 <h3 className="text-3xl sm:text-4xl md:text-5xl font-display font-bold leading-[1.4] tracking-tight text-white break-keep">
                   나로부터 시작하는 미래,
                   <br />
+                  세상을 비추는 나만의 빛.
+                  <br />
                   <span className="bg-gradient-to-br from-[#E2D4BE] via-[#D6C6A8] to-[#B89B6A] bg-clip-text text-transparent">
                     자명스쿨에서 열어보세요.
                   </span>
                 </h3>
 
-                {/* 설명 문구 (CTA 제목과 간격 24px) */}
+                {/* 설명 문구 (CTA 제목과 간격 24px, PC 기준 3줄) */}
                 <div className="max-w-3xl mx-auto space-y-1.5 text-base md:text-lg text-white/80 font-light leading-[1.75] break-keep">
-                  <p>자기이해에서 시작해 표현과 창작, 그리고 현실화로 이어지는 배움.</p>
-                  <p>
-                    당신만의 가능성을 발견하고, 원하는 삶을 만들어가는 여정을 자명스쿨과 함께 시작해 보세요.
-                  </p>
+                  <p>자기이해에서 시작해 표현과 창작, 그리고 자기실현으로 이어지는 배움.</p>
+                  <p>당신만의 가능성을 발견하고, 타인의 마음과 세상에 이로운 가치를 전하는 여정.</p>
+                  <p>자명스쿨과 함께 시작해 보세요.</p>
                 </div>
 
                 {/* 4. CTA 버튼 2개 (설명 문구와 간격 32px) */}
