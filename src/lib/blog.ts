@@ -57,6 +57,26 @@ function normalizeCategory(category: string, title: string): string {
   return getCategoryByTitle(title);
 }
 
+function normalizeTags(raw: unknown): string[] {
+  const list = Array.isArray(raw)
+    ? raw.map((item) => String(item ?? ""))
+    : typeof raw === "string"
+      ? raw.replace(/^\[|\]$/g, "").split(",")
+      : [];
+  const seen = new Set<string>();
+  const result: string[] = [];
+  for (const item of list) {
+    const tag = item.trim().replace(/^['"]|['"]$/g, "").trim();
+    if (!tag) continue;
+    const key = tag.toLowerCase();
+    if (seen.has(key)) continue;
+    seen.add(key);
+    result.push(tag);
+    if (result.length >= 10) break;
+  }
+  return result;
+}
+
 export function getAllPosts(): BlogPostMeta[] {
   const fileNames = getMarkdownFiles();
 
@@ -85,7 +105,7 @@ export function getAllPosts(): BlogPostMeta[] {
       category: normalizeCategory(data.category ?? "", data.title ?? ""),
       excerpt: data.excerpt ?? "",
       coverImage: data.coverImage ?? "",
-      tags: data.tags ?? [],
+      tags: normalizeTags(data.tags),
       featured: data.featured ?? false,
     };
   });
@@ -127,7 +147,7 @@ export async function getPostBySlug(slug: string): Promise<BlogPost> {
     category: normalizeCategory(data.category ?? "", data.title ?? ""),
     excerpt: data.excerpt ?? "",
     coverImage: data.coverImage ?? "",
-    tags: data.tags ?? [],
+    tags: normalizeTags(data.tags),
     featured: data.featured ?? false,
     contentHtml,
   };

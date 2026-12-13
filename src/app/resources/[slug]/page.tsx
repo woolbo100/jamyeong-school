@@ -4,6 +4,8 @@ import { notFound } from 'next/navigation';
 import { createClient } from '@/utils/supabase/server';
 import ResourceDetailClient from './ResourceDetailClient';
 import type { ResourceItem } from '../ResourcesClient';
+import JsonLd from '@/components/seo/JsonLd';
+import { buildBreadcrumbJsonLd, buildResourceCreativeWorkJsonLd } from '@/lib/jsonld';
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -82,11 +84,29 @@ export default async function ResourceDetailPage({ params }: Props) {
   }
 
   return (
-    <ResourceDetailClient
-      resource={currentResource}
-      relatedResources={relatedResources}
-      isLoggedIn={Boolean(user)}
-    />
+    <>
+      <JsonLd
+        data={buildResourceCreativeWorkJsonLd({
+          title: currentResource.title,
+          description: currentResource.description || '자명스쿨의 실전 교육자료',
+          slug: currentResource.slug || slug,
+          category: currentResource.category,
+          createdAt: currentResource.created_at,
+        })}
+      />
+      <JsonLd
+        data={buildBreadcrumbJsonLd([
+          { name: '홈', path: '/' },
+          { name: '자명자료실', path: '/resources' },
+          { name: currentResource.title, path: `/resources/${currentResource.slug || slug}` },
+        ])}
+      />
+      <ResourceDetailClient
+        resource={currentResource}
+        relatedResources={relatedResources}
+        isLoggedIn={Boolean(user)}
+      />
+    </>
   );
 }
 

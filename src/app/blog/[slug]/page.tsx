@@ -4,6 +4,8 @@ import Link from "next/link";
 import { getAllPosts, getAllSlugs, getPostBySlug } from "@/lib/blog";
 import { blogCategories } from "@/constants/blog";
 import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/seo";
+import JsonLd from "@/components/seo/JsonLd";
+import { buildBlogPostingJsonLd, buildBreadcrumbJsonLd } from "@/lib/jsonld";
 import { notFound } from "next/navigation";
 
 type Props = {
@@ -78,6 +80,18 @@ export default async function BlogDetailPage({ params }: Props) {
 
   return (
     <main className="min-h-screen bg-gradient-to-b from-black via-zinc-950 to-black pb-32">
+      {post.seoIndexable !== false && (
+        <>
+          <JsonLd data={buildBlogPostingJsonLd(post)} />
+          <JsonLd
+            data={buildBreadcrumbJsonLd([
+              { name: "홈", path: "/" },
+              { name: "자명노트", path: "/blog" },
+              { name: post.title, path: `/blog/${slug}` },
+            ])}
+          />
+        </>
+      )}
       <section className="mx-auto max-w-6xl px-6 py-16">
         {/* Blog Header Info */}
         <div className="mb-12 text-center text-white">
