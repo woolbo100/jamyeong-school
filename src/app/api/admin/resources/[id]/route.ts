@@ -1,6 +1,8 @@
-import { NextRequest, NextResponse } from 'next/server';
+import { NextRequest, NextResponse, after } from 'next/server';
+import { revalidatePath } from 'next/cache';
 import { createClient } from '@/utils/supabase/server';
 import { isAdminUser } from '@/lib/auth/admin';
+import { notifyIndexNow } from '@/lib/indexnow';
 
 // 1. 단건 조회 (GET)
 export async function GET(
@@ -172,6 +174,18 @@ export async function PATCH(
       return NextResponse.json({ error: `DB 업데이트 실패: ${updateError.message}` }, { status: 500 });
     }
 
+    const wasPublic = existing.status === 'published';
+    const isNowPublic = status === 'published';
+    const targetSlug = updated?.slug || existing.slug;
+    if ((wasPublic || isNowPublic) && targetSlug) {
+      revalidatePath('/resources');
+      revalidatePath(`/resources/${targetSlug}`);
+      revalidatePath('/sitemap.xml');
+      after(async () => {
+        await notifyIndexNow([`/resources/${targetSlug}`, '/resources']);
+      });
+    }
+
     return NextResponse.json({ success: true, resource: updated });
   } catch (err: any) {
     console.error('Admin Resource PATCH error:', err);
@@ -198,6 +212,12 @@ export async function DELETE(
       return NextResponse.json({ error: '관리자 권한 필요' }, { status: 403 });
     }
 
+    const { data: beforeDelete } = await supabase
+      .from('jamyung_resources')
+      .select('slug, status, file_path, thumbnail_path')
+      .eq('id', id)
+      .single();
+
     if (!hardDelete) {
       // 기본값: 보관(archived) 처리로 실수 방지
       const { error: archiveError } = await supabase
@@ -209,18 +229,21 @@ export async function DELETE(
         return NextResponse.json({ error: archiveError.message }, { status: 500 });
       }
 
+      if (beforeDelete?.status === 'published' && beforeDelete.slug) {
+        revalidatePath('/resources');
+        revalidatePath(`/resources/${beforeDelete.slug}`);
+        revalidatePath('/sitemap.xml');
+        after(async () => {
+          await notifyIndexNow([`/resources/${beforeDelete.slug}`, '/resources']);
+        });
+      }
+
       return NextResponse.json({ success: true, message: '자료가 보관 처리되었습니다.' });
     }
 
     // Hard Delete: 실제 Storage 파일 및 DB 데이터 완전 삭제
-    const { data: existing } = await supabase
-      .from('jamyung_resources')
-      .select('file_path, thumbnail_path')
-      .eq('id', id)
-      .single();
-
-    if (existing) {
-      const filesToRemove = [existing.file_path, existing.thumbnail_path].filter(Boolean) as string[];
+    if (beforeDelete) {
+      const filesToRemove = [beforeDelete.file_path, beforeDelete.thumbnail_path].filter(Boolean) as string[];
       if (filesToRemove.length > 0) {
         await supabase.storage.from('jamyung-resources').remove(filesToRemove);
       }
@@ -233,6 +256,15 @@ export async function DELETE(
 
     if (deleteError) {
       return NextResponse.json({ error: deleteError.message }, { status: 500 });
+    }
+
+    if (beforeDelete?.status === 'published' && beforeDelete.slug) {
+      revalidatePath('/resources');
+      revalidatePath(`/resources/${beforeDelete.slug}`);
+      revalidatePath('/sitemap.xml');
+      after(async () => {
+        await notifyIndexNow([`/resources/${beforeDelete.slug}`, '/resources']);
+      });
     }
 
     return NextResponse.json({ success: true, message: '자료가 완전히 삭제되었습니다.' });

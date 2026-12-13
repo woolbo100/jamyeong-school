@@ -1,4 +1,4 @@
-import { NextRequest, NextResponse } from 'next/server';
+import { NextRequest, NextResponse, after } from 'next/server';
 import { revalidatePath } from 'next/cache';
 import { createClient } from '@/utils/supabase/server';
 import { isAdminUser } from '@/lib/auth/admin';
@@ -215,7 +215,9 @@ export async function POST(request: NextRequest) {
       revalidatePath('/resources');
       revalidatePath(`/resources/${inserted.slug}`);
       revalidatePath('/sitemap.xml');
-      void notifyIndexNow([`/resources/${inserted.slug}`, '/resources']);
+      after(async () => {
+        await notifyIndexNow([`/resources/${inserted.slug}`, '/resources']);
+      });
     }
 
     return NextResponse.json({ success: true, resource: inserted });
