@@ -18,8 +18,25 @@ const geistMono = Geist_Mono({
 
 import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/seo";
 
+const naverVerification =
+  process.env.NEXT_PUBLIC_NAVER_SITE_VERIFICATION?.trim() ||
+  "3fd7b6cee7dbc0419bec8bb046c2a09d400798fc";
+const bingVerification = process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION?.trim();
+const googleVerification = process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
+const verificationOther: Record<string, string> = {};
+if (naverVerification) verificationOther["naver-site-verification"] = naverVerification;
+if (bingVerification) verificationOther["msvalidate.01"] = bingVerification;
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  ...(googleVerification || Object.keys(verificationOther).length > 0
+    ? {
+        verification: {
+          ...(googleVerification ? { google: googleVerification } : {}),
+          ...(Object.keys(verificationOther).length > 0 ? { other: verificationOther } : {}),
+        },
+      }
+    : {}),
   alternates: {
     types: {
       "application/rss+xml": `${SITE_URL}/rss.xml`,
