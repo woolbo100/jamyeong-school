@@ -7,6 +7,10 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
+  outputFileTracingIncludes: {
+    '/sitemap.xml': ['./content/blog/**/*'],
+    '/rss.xml': ['./content/blog/**/*'],
+  },
   async redirects() {
     return [
       {

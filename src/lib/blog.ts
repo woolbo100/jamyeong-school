@@ -11,6 +11,9 @@ export type BlogPostMeta = {
   slug: string;
   title: string;
   date: string;
+  updatedAt?: string;
+  status: string;
+  seoIndexable: boolean;
   category: string;
   excerpt: string;
   coverImage?: string;
@@ -63,10 +66,22 @@ export function getAllPosts(): BlogPostMeta[] {
     const fileContents = fs.readFileSync(fullPath, "utf8");
     const { data } = matter(fileContents);
 
+    const status = String(data.status ?? "published").toLowerCase();
+    const seoIndexable =
+      data.seoIndexable === false ||
+      String(data.seoIndexable ?? "").toLowerCase() === "false" ||
+      data.noindex === true ||
+      String(data.noindex ?? "").toLowerCase() === "true"
+        ? false
+        : true;
+
     return {
       slug,
       title: data.title ?? "",
       date: data.date ?? "",
+      updatedAt: data.updatedAt ?? undefined,
+      status,
+      seoIndexable,
       category: normalizeCategory(data.category ?? "", data.title ?? ""),
       excerpt: data.excerpt ?? "",
       coverImage: data.coverImage ?? "",
@@ -75,7 +90,13 @@ export function getAllPosts(): BlogPostMeta[] {
     };
   });
 
-  return posts.sort((a, b) => (a.date < b.date ? 1 : -1));
+  return posts
+    .filter((post) => post.status !== "draft")
+    .sort((a, b) => (a.date < b.date ? 1 : -1));
+}
+
+export function getIndexablePosts(): BlogPostMeta[] {
+  return getAllPosts().filter((post) => post.seoIndexable !== false);
 }
 
 export async function getPostBySlug(slug: string): Promise<BlogPost> {
@@ -87,10 +108,22 @@ export async function getPostBySlug(slug: string): Promise<BlogPost> {
   const processedContent = await remark().use(html).process(content);
   const contentHtml = processedContent.toString();
 
+  const status = String(data.status ?? "published").toLowerCase();
+  const seoIndexable =
+    data.seoIndexable === false ||
+    String(data.seoIndexable ?? "").toLowerCase() === "false" ||
+    data.noindex === true ||
+    String(data.noindex ?? "").toLowerCase() === "true"
+      ? false
+      : true;
+
   return {
     slug,
     title: data.title ?? "",
     date: data.date ?? "",
+    updatedAt: data.updatedAt ?? undefined,
+    status,
+    seoIndexable,
     category: normalizeCategory(data.category ?? "", data.title ?? ""),
     excerpt: data.excerpt ?? "",
     coverImage: data.coverImage ?? "",

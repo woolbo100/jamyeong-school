@@ -1,7 +1,9 @@
 import type { MetadataRoute } from "next";
 import { createClient } from "@supabase/supabase-js";
-import { getAllPosts } from "@/lib/blog";
+import { getIndexablePosts } from "@/lib/blog";
 import { SITE_URL } from "@/lib/seo";
+
+export const revalidate = 3600;
 
 const staticPublicRoutes: ReadonlyArray<{
   path: string;
@@ -90,16 +92,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   for (const route of staticPublicRoutes) {
     pushUnique({
       url: new URL(route.path, SITE_URL).toString(),
-      lastModified: now,
       changeFrequency: route.changeFrequency,
       priority: route.priority,
     });
   }
 
-  for (const post of getAllPosts()) {
+  for (const post of getIndexablePosts()) {
+    const modDate = post.updatedAt || post.date;
     pushUnique({
       url: new URL(`/blog/${encodeURIComponent(post.slug)}`, SITE_URL).toString(),
-      lastModified: post.date ? new Date(post.date) : now,
+      ...(modDate ? { lastModified: new Date(modDate) } : {}),
       changeFrequency: "monthly",
       priority: 0.7,
     });
