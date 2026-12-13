@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { revalidatePath } from 'next/cache';
 import { createClient } from '@/utils/supabase/server';
 import { isAdminUser } from '@/lib/auth/admin';
+import { notifyIndexNow } from '@/lib/indexnow';
 
 // 허용 확장자 목록
 const ALLOWED_EXTENSIONS = [
@@ -207,6 +209,13 @@ export async function POST(request: NextRequest) {
         { error: `DB 저장 실패: ${dbError.message}` },
         { status: 500 }
       );
+    }
+
+    if (status === 'published' && inserted?.slug) {
+      revalidatePath('/resources');
+      revalidatePath(`/resources/${inserted.slug}`);
+      revalidatePath('/sitemap.xml');
+      void notifyIndexNow([`/resources/${inserted.slug}`, '/resources']);
     }
 
     return NextResponse.json({ success: true, resource: inserted });
