@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { ONEDAY_CLASSES, OnedayClassItem } from "@/data/onedayClasses";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/oneday" },
   title: "원데이클래스 | 자명스쿨",
   description: "배우는 것에서 끝나지 않고, AI와 디지털 도구를 활용해 직접 하나의 결과물을 완성하는 자명스쿨 원데이 클래스",
 };

@@ -1,12 +1,54 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { getAllPosts, getAllSlugs, getPostBySlug } from "@/lib/blog";
 import { blogCategories } from "@/constants/blog";
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/seo";
 import { notFound } from "next/navigation";
 
 type Props = {
   params: Promise<{ slug: string }>;
 };
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+
+  try {
+    const post = await getPostBySlug(slug);
+    const title = `${post.title} | 자명노트`;
+    const description =
+      post.excerpt?.trim() ||
+      "AI로 마음을 이해하고 콘텐츠로 표현하는 자명스쿨 공식 아티클입니다.";
+    const ogImage = post.coverImage?.trim() || DEFAULT_OG_IMAGE;
+
+    return {
+      title,
+      description,
+      alternates: {
+        canonical: `/blog/${slug}`,
+      },
+      openGraph: {
+        title,
+        description,
+        url: `${SITE_URL}/blog/${slug}`,
+        siteName: SITE_NAME,
+        type: "article",
+        locale: "ko_KR",
+        images: [{ url: ogImage, alt: post.title }],
+      },
+      twitter: {
+        card: "summary_large_image",
+        title,
+        description,
+        images: [ogImage],
+      },
+    };
+  } catch {
+    return {
+      title: "자명노트 | 자명스쿨",
+    };
+  }
+}
 
 export async function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));

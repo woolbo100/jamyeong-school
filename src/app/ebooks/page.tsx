@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { BookOpen, Sparkles } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/ebooks" },
   title: "자명서재 | 자명스쿨",
   description: "나를 이해하고 새로운 가능성을 발견하며, 배움과 창작을 삶의 가치로 이어가는 지식의 공간. 전자책부터 실전 강의, 창작 도구와 디지털 자산까지 자명스쿨 자명서재에서 만나보세요.",
 };

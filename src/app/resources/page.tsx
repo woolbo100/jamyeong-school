@@ -4,6 +4,7 @@ import { createClient } from '@/utils/supabase/server';
 import ResourcesClient, { ResourceItem } from './ResourcesClient';
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/resources" },
   title: '자명자료실 | 자명스쿨',
   description: 'AI, 브랜딩, 캔바, 출판, 마인드 등 자명스쿨의 실전 무료 교육자료를 한곳에서 확인하세요.',
 };

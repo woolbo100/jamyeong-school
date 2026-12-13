@@ -1,3 +1,11 @@
+import type { Metadata } from "next";
+import { NOINDEX_METADATA } from "@/lib/seo";
+
+export const metadata: Metadata = {
+  title: "내강의실 | 자명스쿨",
+  ...NOINDEX_METADATA,
+};
+
 export default function MyPage() {
   return (
     <div className="min-h-screen w-full bg-trueBlack text-white">

@@ -25,6 +25,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       title: `${resource.title} | 자명자료실`,
       description: resource.description || '자명스쿨의 실전 교육자료',
+      alternates: {
+        canonical: `/resources/${slug}`,
+      },
     };
   }
 

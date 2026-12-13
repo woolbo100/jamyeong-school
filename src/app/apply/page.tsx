@@ -4,6 +4,7 @@ import Image from "next/image";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/apply" },
   title: "정규과정 | 자명스쿨",
   description: "나를 이해하고, 가능성을 설계하고, 디지털로 현실화하는 자명스쿨의 전문 교육과정(정규과정) 안내 및 신청 허브",
 };

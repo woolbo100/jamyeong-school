@@ -22,6 +22,7 @@ import {
 import { CanvaContentMasterFaqAccordion } from "@/components/courses/canva-content-master/CanvaContentMasterInteractive";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/courses/canva-content-master" },
   title: "캔바 콘텐츠 마스터 강사 1급 실전 VOD 자격과정 | 자명스쿨",
   description:
     "캔바를 잘 쓰는 사람을 넘어, 캔바를 가르치는 전문가로. 실무 디지털 콘텐츠 제작부터 강의안 기획, 캔바콘텐츠마스터강사 1급 자격 취득까지 연결하는 실전형 VOD 자격과정",

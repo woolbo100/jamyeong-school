@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Reveal from "@/components/Reveal";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
   title: "고객센터 | 자명스쿨",
   description: "자명스쿨 교육, 협업, 콘텐츠 제작 및 강연 문의를 하실 수 있는 공간입니다.",
 };

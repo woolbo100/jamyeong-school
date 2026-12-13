@@ -3,6 +3,10 @@ import SocialLoginButtons from './SocialLoginButtons'
 
 export const metadata = {
     title: '로그인 - 자명스쿨',
+    robots: {
+        index: false,
+        follow: false,
+    },
 }
 
 export default async function LoginPage(props: {

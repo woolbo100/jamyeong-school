@@ -14,9 +14,34 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from "@/lib/seo";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "자명스쿨 | AI로 마음을 그리다",
   description: "AI로 마음을 이해하고 콘텐츠로 표현하며 삶의 성장과 새로운 가치로 연결하는 혁신 교육 플랫폼",
+  openGraph: {
+    title: "자명스쿨 | AI로 마음을 그리다",
+    description: "AI로 마음을 이해하고 콘텐츠로 표현하며 삶의 성장과 새로운 가치로 연결하는 혁신 교육 플랫폼",
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    type: "website",
+    locale: "ko_KR",
+    images: [
+      {
+        url: DEFAULT_OG_IMAGE,
+        width: 1672,
+        height: 941,
+        alt: "자명스쿨 | AI로 마음을 그리다",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "자명스쿨 | AI로 마음을 그리다",
+    description: "AI로 마음을 이해하고 콘텐츠로 표현하며 삶의 성장과 새로운 가치로 연결하는 혁신 교육 플랫폼",
+    images: [DEFAULT_OG_IMAGE],
+  },
 };
 
 export default function RootLayout({

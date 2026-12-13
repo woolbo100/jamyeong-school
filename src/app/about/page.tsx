@@ -7,6 +7,7 @@ import { QuietCreation } from "@/components/QuietCreation/QuietCreation";
 import { Brain, Palette, Rocket, ArrowRight, ShieldCheck, ArrowDown, RefreshCw, Compass, Sparkles, PenTool, Share2, TrendingUp, BookOpen, Users, Heart, Music, Eye, Sunrise, Flower2 } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
   title: "자명스쿨 소개 | AI로 마음을 그리다",
   description: "AI로 마음을 이해하고 콘텐츠로 표현하며 삶의 성장과 새로운 가치로 연결하는 교육을 합니다.",
 };

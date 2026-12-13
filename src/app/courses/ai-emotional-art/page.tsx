@@ -28,6 +28,7 @@ import {
 import { AiEmotionalArtFaqAccordion } from "@/components/courses/ai-emotional-art/AiEmotionalArtInteractive";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/courses/ai-emotional-art" },
   title: "AI 감성아트 지도사 1급 실전 VOD 자격과정 | 자명스쿨",
   description:
     "AI로 감성을 표현하고, 나만의 작품을 완성하는 시간. AI 이미지 생성과 디지털 디자인 도구로 아트 콘텐츠를 완성하고 AI감성아트지도사 자격을 취득하는 실습 중심 VOD 과정",

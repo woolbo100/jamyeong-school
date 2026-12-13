@@ -4,6 +4,10 @@ import { LogOut, User as UserIcon, BookOpen, Calendar, ShieldCheck } from 'lucid
 
 export const metadata = {
     title: 'My Page - 자명스쿨',
+    robots: {
+        index: false,
+        follow: false,
+    },
 }
 
 export default async function MyPage() {

@@ -22,6 +22,7 @@ import {
 import { EmotionalPublishingFaqAccordion } from "@/components/courses/emotional-publishing/EmotionalPublishingInteractive";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/courses/emotional-publishing" },
   title: "감성출판지도사 1급 실전 VOD 자격과정 | 자명스쿨",
   description:
     "내 이야기가 한 권의 책이 되고, 배움은 하나의 자격이 됩니다. AI와 캔바로 나만의 책을 완성하고 감성출판지도사 자격을 취득하는 자기주도형 VOD 민간자격과정",

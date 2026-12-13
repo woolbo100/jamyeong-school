@@ -26,6 +26,7 @@ import {
 import { AiBrandingMasterFaqAccordion } from "@/components/courses/ai-branding-master/AiBrandingMasterInteractive";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/courses/ai-branding-master" },
   title: "AI 브랜딩 마스터 강사 1급 실전 VOD 자격과정 | 자명스쿨",
   description:
     "나만의 브랜드를 만들고, 실제 작동하는 AI 서비스로 완성하다. 1인 브랜드를 위한 AI 디지털 서비스 기획·제작부터 강의안 완성, AI브랜딩마스터 강사 1급 자격 취득까지 연결하는 실전형 VOD 자격과정",

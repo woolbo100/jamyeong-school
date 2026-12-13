@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import CourseRefundPolicySection from "@/components/CourseRefundPolicySection";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/miniapp" },
   title: "마음을 담은 AI 미니앱 만들기 | 자명스쿨 원데이 클래스",
   description:
     "나의 생각과 감성을 작은 디지털 서비스로 표현해 봅니다. 명상·긍정확언·감성일기·힐링 배경화면 등 일상에 따뜻함을 더하는 미니앱을 직접 기획하고 만들어 보는 시간입니다.",
