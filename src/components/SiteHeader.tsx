@@ -2,12 +2,17 @@
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
+import type { User } from "@supabase/supabase-js";
+import { createClient } from "@/utils/supabase/client";
 
 export default function SiteHeader() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [user, setUser] = useState<User | null>(null);
+  const [isSigningOut, setIsSigningOut] = useState(false);
   const pathname = usePathname();
+  const router = useRouter();
 
   // 라이트/베이지 배경 페이지 판별 (/apply, /oneday, /ebooks, /resources, /brand-page 등)
   const isLightPage =
@@ -33,6 +38,49 @@ export default function SiteHeader() {
   useEffect(() => {
     setIsMobileMenuOpen(false);
   }, [pathname]);
+
+  // Supabase 로그인 상태 조회 및 실시간 변경 구독
+  useEffect(() => {
+    const supabase = createClient();
+    let mounted = true;
+
+    supabase.auth.getUser().then(({ data }) => {
+      if (mounted) {
+        setUser(data.user ?? null);
+      }
+    });
+
+    const {
+      data: { subscription },
+    } = supabase.auth.onAuthStateChange((_event, session) => {
+      if (mounted) {
+        setUser(session?.user ?? null);
+      }
+    });
+
+    return () => {
+      mounted = false;
+      subscription.unsubscribe();
+    };
+  }, []);
+
+  const handleSignOut = async () => {
+    if (isSigningOut) return;
+    setIsSigningOut(true);
+    try {
+      const supabase = createClient();
+      await supabase.auth.signOut();
+      setUser(null);
+      setIsMobileMenuOpen(false);
+      if (pathname.startsWith('/mypage') || pathname.startsWith('/admin') || pathname.startsWith('/my')) {
+        router.push('/');
+      } else {
+        router.refresh();
+      }
+    } finally {
+      setIsSigningOut(false);
+    }
+  };
 
   // 메뉴별 링크 클래스 헬퍼
   const getMenuClass = (href: string, isSpecial: boolean = false) => {
@@ -163,26 +211,60 @@ export default function SiteHeader() {
         >
           상담하기
         </a>
-        <Link
-          href="/login"
-          className="group relative overflow-visible flex items-center h-9 px-5 text-sm font-bold rounded-lg bg-gradient-to-br from-[#B89B6A] to-[#9E7C47] text-[#0B0B10] shadow transition-all duration-300 ease-out transform-gpu hover:-translate-y-[1px]"
-        >
-          {/* External Aura Glow */}
-          <span
-            aria-hidden="true"
-            className="pointer-events-none absolute -inset-1 rounded-[inherit] opacity-0 transition-opacity duration-300 group-hover:opacity-100 blur-lg"
-            style={{
-              background:
-                'radial-gradient(1200px 120px at 50% 50%, rgba(184,155,106,0.38), transparent 55%)',
-            }}
-          />
-          {/* Sharp Ring Highlight */}
-          <span
-            aria-hidden="true"
-            className="pointer-events-none absolute -inset-[1px] rounded-[inherit] opacity-0 transition-all duration-300 group-hover:opacity-100 ring-1 ring-[#8A6A3F]/45"
-          />
-          <span className="relative z-10">로그인</span>
-        </Link>
+        {user ? (
+          <div className="flex items-center gap-2">
+            <Link
+              href="/mypage"
+              className="group relative overflow-visible flex items-center h-9 px-4 text-sm font-bold rounded-lg bg-gradient-to-br from-[#B89B6A] to-[#9E7C47] text-[#0B0B10] shadow transition-all duration-300 ease-out transform-gpu hover:-translate-y-[1px]"
+            >
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-1 rounded-[inherit] opacity-0 transition-opacity duration-300 group-hover:opacity-100 blur-lg"
+                style={{
+                  background:
+                    'radial-gradient(1200px 120px at 50% 50%, rgba(184,155,106,0.38), transparent 55%)',
+                }}
+              />
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-[1px] rounded-[inherit] opacity-0 transition-all duration-300 group-hover:opacity-100 ring-1 ring-[#8A6A3F]/45"
+              />
+              <span className="relative z-10">마이페이지</span>
+            </Link>
+            <button
+              type="button"
+              onClick={handleSignOut}
+              disabled={isSigningOut}
+              className={`flex items-center justify-center h-9 px-3.5 text-sm font-medium rounded-lg border transition-colors cursor-pointer disabled:opacity-60 ${isLightSticky
+                ? 'border-[#785F41]/25 text-[#3F342B] hover:bg-[#785F41]/10'
+                : 'border-white/15 text-white/85 hover:bg-white/10 hover:text-white'
+                }`}
+            >
+              {isSigningOut ? '처리중' : '로그아웃'}
+            </button>
+          </div>
+        ) : (
+          <Link
+            href="/login"
+            className="group relative overflow-visible flex items-center h-9 px-5 text-sm font-bold rounded-lg bg-gradient-to-br from-[#B89B6A] to-[#9E7C47] text-[#0B0B10] shadow transition-all duration-300 ease-out transform-gpu hover:-translate-y-[1px]"
+          >
+            {/* External Aura Glow */}
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute -inset-1 rounded-[inherit] opacity-0 transition-opacity duration-300 group-hover:opacity-100 blur-lg"
+              style={{
+                background:
+                  'radial-gradient(1200px 120px at 50% 50%, rgba(184,155,106,0.38), transparent 55%)',
+              }}
+            />
+            {/* Sharp Ring Highlight */}
+            <span
+              aria-hidden="true"
+              className="pointer-events-none absolute -inset-[1px] rounded-[inherit] opacity-0 transition-all duration-300 group-hover:opacity-100 ring-1 ring-[#8A6A3F]/45"
+            />
+            <span className="relative z-10">로그인</span>
+          </Link>
+        )}
 
         {/* Mobile Hamburger Button */}
         <button
@@ -300,6 +382,34 @@ export default function SiteHeader() {
             >
               카카오 상담
             </a>
+            {user ? (
+              <>
+                <Link
+                  href="/mypage"
+                  className="flex-1 flex items-center justify-center h-10 text-sm font-bold rounded-lg bg-gradient-to-br from-[#B89B6A] to-[#9E7C47] text-[#0B0B10]"
+                >
+                  마이페이지
+                </Link>
+                <button
+                  type="button"
+                  onClick={handleSignOut}
+                  disabled={isSigningOut}
+                  className={`px-4 flex items-center justify-center h-10 text-sm font-medium rounded-lg border cursor-pointer disabled:opacity-60 ${isLightSticky
+                    ? 'border-[#785F41]/25 text-[#3F342B]'
+                    : 'border-white/15 text-white/90'
+                    }`}
+                >
+                  {isSigningOut ? '처리중' : '로그아웃'}
+                </button>
+              </>
+            ) : (
+              <Link
+                href="/login"
+                className="flex-1 flex items-center justify-center h-10 text-sm font-bold rounded-lg bg-gradient-to-br from-[#B89B6A] to-[#9E7C47] text-[#0B0B10]"
+              >
+                로그인
+              </Link>
+            )}
           </div>
         </div>
       )}
