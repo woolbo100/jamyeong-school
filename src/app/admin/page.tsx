@@ -148,12 +148,33 @@ export default async function AdminDashboardPage() {
     console.error('Free class query error:', err);
   }
 
+  // 4. 판매·교육 운영 지표 (상품 / 활성 수강권 / 결제완료 매출)
+  let activeProductsCount = 0;
+  let activeEnrollmentsCount = 0;
+  let totalPaidRevenue = 0;
+
+  try {
+    const [{ count: prodCount }, { count: enrCount }, { data: paidOrders }] = await Promise.all([
+      adminSupabase.from('products').select('*', { count: 'exact', head: true }).eq('is_active', true),
+      adminSupabase.from('course_enrollments').select('*', { count: 'exact', head: true }).eq('status', 'active'),
+      adminSupabase.from('orders').select('total_amount').eq('payment_status', '결제완료'),
+    ]);
+    activeProductsCount = prodCount || 0;
+    activeEnrollmentsCount = enrCount || 0;
+    totalPaidRevenue = (paidOrders || []).reduce((sum, o) => sum + Number(o.total_amount || 0), 0);
+  } catch (err) {
+    console.error('Commerce stats query error:', err);
+  }
+
   const stats: DashboardStats = {
     totalMembers,
     newMembersThisMonth,
     downloadsThisMonth,
     totalFreeClassApplicants,
     newApplicantsLast7Days,
+    activeProductsCount,
+    activeEnrollmentsCount,
+    totalPaidRevenue,
   };
 
   return (

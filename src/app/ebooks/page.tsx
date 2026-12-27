@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata } from "next";
 import { BookOpen, Sparkles } from "lucide-react";
+import LiveCatalogStrip from "@/components/commerce/LiveCatalogStrip";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/ebooks" },
@@ -200,6 +201,8 @@ export default function EbooksPage() {
           </div>
         </div>
       </section>
+
+      <LiveCatalogStrip productType="digital_ebook" heading="지금 바로 구매 가능한 자명서재 콘텐츠" />
     </main>
   );
 }

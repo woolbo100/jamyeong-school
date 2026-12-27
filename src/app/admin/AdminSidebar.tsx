@@ -9,6 +9,14 @@ import {
   Download,
   GraduationCap,
   FolderArchive,
+  Package,
+  BookOpen,
+  PlaySquare,
+  Ticket,
+  Handshake,
+  ShoppingBag,
+  Sparkles,
+  Mail,
   ExternalLink,
   LogOut,
   Menu,
@@ -47,6 +55,49 @@ const NAV_ITEMS = [
   },
 ];
 
+const COMMERCE_NAV_ITEMS = [
+  {
+    name: '주문 · 매출 관리',
+    href: '/admin/orders',
+    icon: ShoppingBag,
+  },
+  {
+    name: '상품 관리',
+    href: '/admin/products',
+    icon: Package,
+  },
+  {
+    name: '기수·수강권 관리',
+    href: '/admin/cohorts',
+    icon: BookOpen,
+  },
+  {
+    name: '커리큘럼·VOD 관리',
+    href: '/admin/curriculum',
+    icon: PlaySquare,
+  },
+  {
+    name: '보충·원데이 혜택',
+    href: '/admin/benefits',
+    icon: Sparkles,
+  },
+  {
+    name: '쿠폰 관리',
+    href: '/admin/coupons',
+    icon: Ticket,
+  },
+  {
+    name: '추천인·파트너',
+    href: '/admin/partners',
+    icon: Handshake,
+  },
+  {
+    name: '이메일 Outbox',
+    href: '/admin/emails',
+    icon: Mail,
+  },
+];
+
 interface Props {
   userEmail?: string;
 }
@@ -62,7 +113,7 @@ export default function AdminSidebar({ userEmail }: Props) {
     router.push('/login');
   };
 
-  const isActive = (item: typeof NAV_ITEMS[0]) => {
+  const isActive = (item: { href: string; exact?: boolean }) => {
     if (item.exact) {
       return pathname === item.href;
     }
@@ -121,6 +172,32 @@ export default function AdminSidebar({ userEmail }: Props) {
               </Link>
             );
           })}
+
+          <div className="pt-4 mt-4 border-t border-[#2C2622] space-y-1.5">
+            <span className="px-3.5 text-[10px] font-bold tracking-widest uppercase text-[#8C7B6E] block mb-1">
+              판매 · 교육 운영
+            </span>
+            {COMMERCE_NAV_ITEMS.map((item) => {
+              const Icon = item.icon;
+              const active = isActive(item);
+
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  onClick={() => setMobileOpen(false)}
+                  className={`flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all duration-200 ${
+                    active
+                      ? 'bg-[#C6A66B] text-[#141210] shadow-md font-bold'
+                      : 'text-[#C5B8AA] hover:bg-white/[0.06] hover:text-white'
+                  }`}
+                >
+                  <Icon className={`w-4 h-4 ${active ? 'text-[#141210]' : 'text-[#8C7B6E]'}`} />
+                  <span>{item.name}</span>
+                </Link>
+              );
+            })}
+          </div>
         </nav>
       </div>
 

@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";
+import LiveCatalogStrip from "@/components/commerce/LiveCatalogStrip";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/apply" },
@@ -379,6 +380,8 @@ export default function ApplyPage() {
           </div>
         </div>
       </section>
+
+      <LiveCatalogStrip productType="course" heading="현재 모집 중인 정규 교육과정" />
     </main>
   );
 }

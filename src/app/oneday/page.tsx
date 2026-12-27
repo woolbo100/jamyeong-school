@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { ONEDAY_CLASSES, OnedayClassItem } from "@/data/onedayClasses";
+import LiveCatalogStrip from "@/components/commerce/LiveCatalogStrip";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/oneday" },
@@ -323,6 +324,8 @@ export default function OnedayPage() {
           </div>
         </div>
       </section>
+
+      <LiveCatalogStrip productType="oneday" heading="현재 신청 가능한 원데이 클래스" />
     </main>
   );
 }

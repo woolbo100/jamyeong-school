@@ -19,6 +19,9 @@ export interface DashboardStats {
   downloadsThisMonth: number;
   totalFreeClassApplicants: number;
   newApplicantsLast7Days: number;
+  activeProductsCount?: number;
+  activeEnrollmentsCount?: number;
+  totalPaidRevenue?: number;
 }
 
 export interface RecentMember {
@@ -117,6 +120,30 @@ export default function AdminDashboardClient({
             </div>
           );
         })}
+      </div>
+
+      {/* 판매 · 교육 운영 요약 */}
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <Link href="/admin/products" className="p-5 rounded-2xl bg-white border border-[#E8DFD3] hover:border-[#C6A66B] transition-colors flex items-center justify-between">
+          <div>
+            <span className="text-xs font-semibold text-[#7C6656] block">판매중 상품</span>
+            <span className="text-xl font-black text-[#2E2723] mt-1 block">{(stats.activeProductsCount ?? 0).toLocaleString()}개</span>
+          </div>
+          <ArrowRight className="w-4 h-4 text-[#C6A66B]" />
+        </Link>
+        <Link href="/admin/cohorts" className="p-5 rounded-2xl bg-white border border-[#E8DFD3] hover:border-[#C6A66B] transition-colors flex items-center justify-between">
+          <div>
+            <span className="text-xs font-semibold text-[#7C6656] block">활성 수강권</span>
+            <span className="text-xl font-black text-[#2E2723] mt-1 block">{(stats.activeEnrollmentsCount ?? 0).toLocaleString()}건</span>
+          </div>
+          <ArrowRight className="w-4 h-4 text-[#C6A66B]" />
+        </Link>
+        <div className="p-5 rounded-2xl bg-white border border-[#E8DFD3] flex items-center justify-between">
+          <div>
+            <span className="text-xs font-semibold text-[#7C6656] block">누적 결제완료 매출</span>
+            <span className="text-xl font-black text-[#8E6D38] mt-1 block">{(stats.totalPaidRevenue ?? 0).toLocaleString()}원</span>
+          </div>
+        </div>
       </div>
 
       {/* 최근 활동 3영역 (최근 회원, 최근 다운로드, 최근 특강 신청) */}
