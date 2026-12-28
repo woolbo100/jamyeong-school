@@ -13,6 +13,7 @@ import {
   BookOpen,
   PlaySquare,
   CalendarDays,
+  LayoutGrid,
   Ticket,
   Handshake,
   ShoppingBag,
@@ -81,6 +82,11 @@ const COMMERCE_NAV_ITEMS = [
     name: '교육 일정 달력',
     href: '/admin/schedules',
     icon: CalendarDays,
+  },
+  {
+    name: '교육 콘텐츠 보드',
+    href: '/admin/boards',
+    icon: LayoutGrid,
   },
   {
     name: '보충·원데이 혜택',
