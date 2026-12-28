@@ -14,6 +14,7 @@ import {
   PlaySquare,
   CalendarDays,
   LayoutGrid,
+  Trophy,
   Ticket,
   Handshake,
   ShoppingBag,
@@ -87,6 +88,11 @@ const COMMERCE_NAV_ITEMS = [
     name: '교육 콘텐츠 보드',
     href: '/admin/boards',
     icon: LayoutGrid,
+  },
+  {
+    name: '챌린지 관리',
+    href: '/admin/challenges',
+    icon: Trophy,
   },
   {
     name: '보충·원데이 혜택',
