@@ -11,23 +11,31 @@ interface Props {
   resource: ResourceItem;
   relatedResources: ResourceItem[];
   isLoggedIn: boolean;
+  isStudentOrAdmin?: boolean;
 }
 
 export default function ResourceDetailClient({
   resource,
   relatedResources,
   isLoggedIn,
+  isStudentOrAdmin = false,
 }: Props) {
   const router = useRouter();
   const [isDownloading, setIsDownloading] = useState(false);
   const [copied, setCopied] = useState(false);
 
   const isMemberOnly = resource.visibility === 'member';
+  const isStudentOnly = resource.visibility === 'student';
 
   const handleDownload = async () => {
-    if (isMemberOnly && !isLoggedIn) {
+    if ((isMemberOnly || isStudentOnly) && !isLoggedIn) {
       const returnUrl = `/resources/${resource.slug}`;
       router.push(`/login?redirect=${encodeURIComponent(returnUrl)}`);
+      return;
+    }
+
+    if (isStudentOnly && !isStudentOrAdmin) {
+      alert('정회원 전용 자료입니다. 정회원 등급 회원만 다운로드할 수 있습니다.');
       return;
     }
 

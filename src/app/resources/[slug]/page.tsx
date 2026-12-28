@@ -42,10 +42,20 @@ export default async function ResourceDetailPage({ params }: Props) {
   const { slug } = await params;
   const supabase = await createClient();
 
-  // 사용자 세션 확인
+  // 사용자 세션 및 정회원 여부 확인
   const {
     data: { user },
   } = await supabase.auth.getUser();
+
+  let isStudentOrAdmin = false;
+  if (user) {
+    const { data: profile } = await supabase
+      .from('profiles')
+      .select('role, member_grade')
+      .eq('id', user.id)
+      .maybeSingle();
+    isStudentOrAdmin = profile?.role === 'admin' || profile?.member_grade === 'student';
+  }
 
   // 1. 해당 자료 조회
   const { data: resource, error } = await supabase
@@ -55,7 +65,9 @@ export default async function ResourceDetailPage({ params }: Props) {
     .eq('status', 'published')
     .single();
 
-  let currentResource: ResourceItem | null = resource as ResourceItem | null;
+  let currentResource: ResourceItem | null = resource
+    ? { ...(resource as ResourceItem), file_path: '' }
+    : null;
 
   // DB에 없을 경우 샘플 데이터에서 조회 (데모 호환)
   if (error || !currentResource) {
@@ -78,7 +90,7 @@ export default async function ResourceDetailPage({ params }: Props) {
     .limit(3);
 
   if (related && related.length > 0) {
-    relatedResources = related as ResourceItem[];
+    relatedResources = (related as ResourceItem[]).map((r) => ({ ...r, file_path: '' }));
   } else {
     relatedResources = SAMPLE_RESOURCES_DETAIL.filter((r) => r.slug !== slug).slice(0, 3);
   }
@@ -105,6 +117,7 @@ export default async function ResourceDetailPage({ params }: Props) {
         resource={currentResource}
         relatedResources={relatedResources}
         isLoggedIn={Boolean(user)}
+        isStudentOrAdmin={isStudentOrAdmin}
       />
     </>
   );

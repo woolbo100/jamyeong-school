@@ -14,6 +14,7 @@ export interface MemberItem {
   has_applied_free_class: boolean;
   status: string;
   role?: string;
+  member_grade: 'general' | 'student';
 }
 
 interface Props {
@@ -21,10 +22,44 @@ interface Props {
 }
 
 export default function MembersClient({ initialMembers }: Props) {
-  const [members] = useState<MemberItem[]>(initialMembers);
+  const [members, setMembers] = useState<MemberItem[]>(initialMembers);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedSource, setSelectedSource] = useState('all');
+  const [selectedGrade, setSelectedGrade] = useState<'all' | 'general' | 'student'>('all');
   const [selectedMember, setSelectedMember] = useState<MemberItem | null>(null);
+  const [updatingId, setUpdatingId] = useState<string | null>(null);
+  const [notice, setNotice] = useState<string | null>(null);
+
+  const handleChangeGrade = async (member: MemberItem, nextGrade: 'general' | 'student') => {
+    if (member.member_grade === nextGrade || updatingId) return;
+    const label = nextGrade === 'student' ? '정회원' : '일반회원';
+    if (!confirm(`"${member.name}" (${member.email}) 회원의 등급을 '${label}'(으)로 변경할까요?`)) {
+      return;
+    }
+    setUpdatingId(member.id);
+    setNotice(null);
+    try {
+      const res = await fetch(`/api/admin/members/${member.id}/grade`, {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ member_grade: nextGrade }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        setNotice(data.message || '회원 등급 변경에 실패했습니다.');
+        return;
+      }
+      setMembers((prev) =>
+        prev.map((m) => (m.id === member.id ? { ...m, member_grade: nextGrade } : m))
+      );
+      setSelectedMember((prev) =>
+        prev && prev.id === member.id ? { ...prev, member_grade: nextGrade } : prev
+      );
+      setNotice(`"${member.name}" 회원의 등급이 '${label}'(으)로 변경되었습니다. (감사 로그 기록 완료)`);
+    } finally {
+      setUpdatingId(null);
+    }
+  };
 
   // 유입 경로 목록
   const sources = useMemo(() => {
@@ -38,15 +73,18 @@ export default function MembersClient({ initialMembers }: Props) {
       const matchSource =
         selectedSource === 'all' || m.signup_source === selectedSource;
 
+      const matchGrade =
+        selectedGrade === 'all' || m.member_grade === selectedGrade;
+
       const q = searchQuery.toLowerCase().trim();
       const matchSearch =
         !q ||
         m.name.toLowerCase().includes(q) ||
         m.email.toLowerCase().includes(q);
 
-      return matchSource && matchSearch;
+      return matchSource && matchGrade && matchSearch;
     });
-  }, [members, selectedSource, searchQuery]);
+  }, [members, selectedSource, selectedGrade, searchQuery]);
 
   return (
     <div className="p-6 md:p-10 space-y-8 selection:bg-[#C6A66B]/20">
@@ -74,22 +112,42 @@ export default function MembersClient({ initialMembers }: Props) {
           />
         </div>
 
-        {/* 가입경로 필터 */}
-        <div className="flex items-center gap-2 self-start sm:self-auto">
-          <span className="text-xs font-semibold text-[#7C6656]">가입 경로:</span>
-          <select
-            value={selectedSource}
-            onChange={(e) => setSelectedSource(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-white border border-[#E8DFD3] text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#C6A66B]"
-          >
-            {sources.map((src) => (
-              <option key={src} value={src}>
-                {src === 'all' ? '전체 경로' : src}
-              </option>
-            ))}
-          </select>
+        {/* 등급 및 가입경로 필터 */}
+        <div className="flex flex-wrap items-center gap-3 self-start sm:self-auto">
+          <div className="flex items-center gap-2">
+            <span className="text-xs font-semibold text-[#7C6656]">회원 등급:</span>
+            <select
+              value={selectedGrade}
+              onChange={(e) => setSelectedGrade(e.target.value as 'all' | 'general' | 'student')}
+              className="px-3 py-2 rounded-xl bg-white border border-[#E8DFD3] text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#C6A66B]"
+            >
+              <option value="all">전체 등급</option>
+              <option value="general">일반회원</option>
+              <option value="student">정회원</option>
+            </select>
+          </div>
+          <div className="flex items-center gap-2">
+            <span className="text-xs font-semibold text-[#7C6656]">가입 경로:</span>
+            <select
+              value={selectedSource}
+              onChange={(e) => setSelectedSource(e.target.value)}
+              className="px-3 py-2 rounded-xl bg-white border border-[#E8DFD3] text-xs font-medium focus:outline-none focus:ring-2 focus:ring-[#C6A66B]"
+            >
+              {sources.map((src) => (
+                <option key={src} value={src}>
+                  {src === 'all' ? '전체 경로' : src}
+                </option>
+              ))}
+            </select>
+          </div>
         </div>
       </div>
+
+      {notice && (
+        <div className="p-3.5 rounded-2xl bg-[#FAF2E6] border border-[#D8C39E] text-xs text-[#6E5225] font-medium">
+          {notice}
+        </div>
+      )}
 
       {/* 회원 테이블 */}
       <div className="bg-white rounded-3xl border border-[#E8DFD3] shadow-[0_4px_20px_rgba(46,39,35,0.03)] overflow-hidden">
@@ -99,6 +157,7 @@ export default function MembersClient({ initialMembers }: Props) {
               <tr className="bg-[#FAF7F2] border-b border-[#E8DFD3] text-[#7C6656] uppercase tracking-wider font-bold">
                 <th className="py-4 px-6">이름</th>
                 <th className="py-4 px-6">이메일</th>
+                <th className="py-4 px-6">회원 등급</th>
                 <th className="py-4 px-6">가입일</th>
                 <th className="py-4 px-6">최근 로그인</th>
                 <th className="py-4 px-6">가입 경로</th>
@@ -110,7 +169,7 @@ export default function MembersClient({ initialMembers }: Props) {
             <tbody className="divide-y divide-[#F2EAE0]">
               {filtered.length === 0 ? (
                 <tr>
-                  <td colSpan={8} className="py-16 text-center text-[#8C7B6E]">
+                  <td colSpan={9} className="py-16 text-center text-[#8C7B6E]">
                     조건에 일치하는 회원이 없습니다.
                   </td>
                 </tr>
@@ -129,6 +188,36 @@ export default function MembersClient({ initialMembers }: Props) {
                     </td>
                     <td className="py-4 px-6 text-[#5C4C40]">
                       {m.email}
+                    </td>
+                    <td className="py-4 px-6">
+                      <div className="flex items-center gap-2">
+                        <span
+                          className={`text-[11px] px-2 py-0.5 rounded-full font-bold border ${
+                            m.member_grade === 'student'
+                              ? 'bg-[#FAF2E6] text-[#8A6A3F] border-[#D6B87E]'
+                              : 'bg-zinc-100 text-zinc-600 border-zinc-200'
+                          }`}
+                        >
+                          {m.member_grade === 'student' ? '정회원' : '일반회원'}
+                        </span>
+                        <button
+                          type="button"
+                          disabled={updatingId === m.id}
+                          onClick={() =>
+                            handleChangeGrade(
+                              m,
+                              m.member_grade === 'student' ? 'general' : 'student'
+                            )
+                          }
+                          className="text-[11px] px-2 py-0.5 rounded-lg border border-[#E8DFD3] bg-white hover:bg-[#FAF7F2] text-[#5C4C40] font-semibold disabled:opacity-50 cursor-pointer"
+                        >
+                          {updatingId === m.id
+                            ? '변경중...'
+                            : m.member_grade === 'student'
+                            ? '일반으로 변경'
+                            : '정회원 승격'}
+                        </button>
+                      </div>
                     </td>
                     <td className="py-4 px-6 text-[#7C6656] text-[11px]">
                       {new Date(m.created_at).toLocaleDateString()}
@@ -194,6 +283,27 @@ export default function MembersClient({ initialMembers }: Props) {
               <div className="flex justify-between py-2 border-b border-[#F9F6F0]">
                 <span className="text-[#7C6656]">이메일</span>
                 <span className="font-bold text-[#2E2723]">{selectedMember.email}</span>
+              </div>
+              <div className="flex justify-between items-center py-2 border-b border-[#F9F6F0]">
+                <span className="text-[#7C6656]">회원 등급</span>
+                <div className="flex items-center gap-2">
+                  <span className="font-bold text-[#8E6D38]">
+                    {selectedMember.member_grade === 'student' ? '정회원' : '일반회원'}
+                  </span>
+                  <button
+                    type="button"
+                    disabled={updatingId === selectedMember.id}
+                    onClick={() =>
+                      handleChangeGrade(
+                        selectedMember,
+                        selectedMember.member_grade === 'student' ? 'general' : 'student'
+                      )
+                    }
+                    className="px-2.5 py-1 rounded-lg bg-[#FAF2E6] border border-[#D8C39E] text-[#7A5D31] text-[11px] font-bold hover:bg-[#F3E5CE] disabled:opacity-50 cursor-pointer"
+                  >
+                    {selectedMember.member_grade === 'student' ? '일반회원으로 회수' : '정회원으로 변경'}
+                  </button>
+                </div>
               </div>
               <div className="flex justify-between py-2 border-b border-[#F9F6F0]">
                 <span className="text-[#7C6656]">가입 일시</span>

@@ -147,7 +147,8 @@ export default async function ResourcesPage() {
       .order('created_at', { ascending: false });
 
     if (!error && data && data.length > 0) {
-      resources = data as ResourceItem[];
+      // 비회원/클라이언트 HTML에 내부 스토리지 파일 경로(file_path) 노출 차단
+      resources = (data as ResourceItem[]).map((r) => ({ ...r, file_path: '' }));
     } else {
       // 테이블이 아직 비어있거나 생성 전인 경우 초기 샘플 데이터 노출
       resources = SAMPLE_RESOURCES;

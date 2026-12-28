@@ -71,6 +71,8 @@ export default async function AdminMembersPage() {
         const name = (profile?.name || u.user_metadata?.full_name || u.user_metadata?.name || email.split('@')[0]) as string;
         const source = (u.user_metadata?.signup_source || u.app_metadata?.provider || 'direct') as string;
         const role = profile?.role || (u.app_metadata?.role as string) || 'user';
+        const member_grade: 'general' | 'student' =
+          profile?.member_grade === 'student' ? 'student' : 'general';
 
         return {
           id: u.id,
@@ -83,6 +85,7 @@ export default async function AdminMembersPage() {
           has_applied_free_class: applicantEmails.has(email.toLowerCase()),
           status: 'active',
           role,
+          member_grade,
         };
       });
     } else if (profileList && profileList.length > 0) {
@@ -98,6 +101,7 @@ export default async function AdminMembersPage() {
         has_applied_free_class: applicantEmails.has((p.email || '').toLowerCase()),
         status: 'active',
         role: p.role || 'user',
+        member_grade: (p.member_grade === 'student' ? 'student' : 'general') as 'general' | 'student',
       }));
     }
   } catch (err) {
