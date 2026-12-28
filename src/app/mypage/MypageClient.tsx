@@ -11,6 +11,7 @@ import {
   Download,
   ExternalLink,
   RotateCcw,
+  CalendarDays,
 } from 'lucide-react';
 
 export interface MypageData {
@@ -132,6 +133,9 @@ export default function MypageClient({
           <div className="flex flex-wrap gap-2.5">
             <Link href="/my" className="px-4 py-2 rounded-xl bg-[#C6A66B] text-[#0B0B10] text-sm font-bold flex items-center gap-1.5">
               <BookOpen className="w-4 h-4" /> 내강의실 입장
+            </Link>
+            <Link href="/schedule" className="px-4 py-2 rounded-xl border border-[#C6A66B]/45 text-sm text-[#E5D3B3] hover:bg-[#C6A66B]/15 flex items-center gap-1.5 transition-colors">
+              <CalendarDays className="w-4 h-4 text-[#C6A66B]" /> 교육 일정
             </Link>
             <a
               href="https://cafe.naver.com"

@@ -90,7 +90,7 @@ function Elements() {
       </div>
 
       <Reveal delayMs={400}>
-        <div className="mt-14 flex justify-center">
+        <div className="mt-14 flex flex-wrap justify-center items-center gap-4">
           <Link href="/courses">
             <button className="group relative overflow-visible rounded-xl h-12 px-6 text-base font-bold bg-gradient-to-br from-[#B89B6A] to-[#9E7C47] text-[#0B0B10] shadow transition-all duration-300 ease-out transform-gpu hover:-translate-y-[1px]">
               {/* External Aura Glow */}
@@ -106,6 +106,12 @@ function Elements() {
               />
               <span className="relative z-10">모든 강의 살펴보기</span>
             </button>
+          </Link>
+          <Link
+            href="/schedule"
+            className="inline-flex items-center justify-center rounded-xl h-12 px-6 text-base font-semibold border border-[#B89B6A]/45 text-[#E5D3B3] hover:bg-[#B89B6A]/15 hover:border-[#B89B6A] transition-all duration-300"
+          >
+            전체 교육 일정 보기
           </Link>
         </div>
       </Reveal>

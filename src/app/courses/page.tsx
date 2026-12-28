@@ -29,6 +29,15 @@ export default function CoursesPage() {
                             마음공부부터 수익화, 그리고 리더십까지 <br />
                             단계별로 성장하는 통합 교육 시스템
                         </p>
+                        <div className="mt-8">
+                            <Link
+                                href="/schedule"
+                                className="inline-flex items-center gap-2 px-6 py-3 rounded-full border border-[#B89B6A]/45 text-sm font-semibold text-[#E5D3B3] hover:bg-[#B89B6A]/15 hover:border-[#B89B6A] transition-all duration-300"
+                            >
+                                <span>전체 교육 일정 보기</span>
+                                <span aria-hidden="true">→</span>
+                            </Link>
+                        </div>
                     </Reveal>
                 </div>
                 <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-px h-32 bg-gradient-to-b from-transparent via-antiqueGold/40 to-transparent"></div>

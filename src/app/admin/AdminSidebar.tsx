@@ -12,6 +12,7 @@ import {
   Package,
   BookOpen,
   PlaySquare,
+  CalendarDays,
   Ticket,
   Handshake,
   ShoppingBag,
@@ -75,6 +76,11 @@ const COMMERCE_NAV_ITEMS = [
     name: '커리큘럼·VOD 관리',
     href: '/admin/curriculum',
     icon: PlaySquare,
+  },
+  {
+    name: '교육 일정 달력',
+    href: '/admin/schedules',
+    icon: CalendarDays,
   },
   {
     name: '보충·원데이 혜택',
